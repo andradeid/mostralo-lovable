@@ -1,0 +1,410 @@
+{
+  "slug": "loja-virtual-de-roupas",
+  "title": "Loja virtual de roupas: grade de tamanhos, reserva e Pix",
+  "h1": "Loja virtual de roupas: como montar com grade de tamanhos, reserva da peça e Pix",
+  "description": "Loja virtual de roupas para loja de bairro: página com tabela de medidas, grade de tamanhos, pedido que reserva a peça, Pix, entrega na cidade e troca.",
+  "excerpt": "Como montar uma loja virtual de roupas que vende sem confusão: tabela de medidas, grade de tamanhos com esgotado, pedido que segura a peça, Pix, entrega na cidade e a regra de troca.",
+  "date": "2026-11-29",
+  "readMinutes": 8,
+  "category": "Por segmento",
+  "keywords": [
+    "loja virtual de roupas",
+    "como montar loja virtual de roupas",
+    "site para loja de roupas",
+    "tabela de medidas loja virtual",
+    "reservar peça loja virtual",
+    "pix na loja virtual"
+  ],
+  "image": "/images/guias/loja-virtual-de-roupas.jpg",
+  "imageAlt": "Dona de loja de roupas embalando um pedido da loja virtual no balcão, com o celular na mão e araras de roupas ao fundo",
+  "audio": {
+    "src": "/audio/guias/loja-virtual-de-roupas.mp3",
+    "duration": 681.0,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 45.35,
+        "target": "s1"
+      },
+      {
+        "t": 116.5,
+        "target": "s2"
+      },
+      {
+        "t": 199.25,
+        "target": "s3"
+      },
+      {
+        "t": 293.88,
+        "target": "s4"
+      },
+      {
+        "t": 385.43,
+        "target": "s5"
+      },
+      {
+        "t": 433.98,
+        "target": "s6"
+      },
+      {
+        "t": 531.61,
+        "target": "s7"
+      },
+      {
+        "t": 617.4,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "**Loja virtual de roupas** é o endereço próprio da sua loja na internet, onde o cliente vê as peças com foto e preço, escolhe cor e tamanho, paga no Pix e recebe em casa ou busca na loja, sem precisar perguntar tudo no direct ou no WhatsApp.",
+    "Para loja de bairro, ela não substitui a loja física: ela tira o trabalho repetido do atendimento e vende à noite e no domingo. Este guia mostra o que a página do produto precisa ter, como a grade de tamanhos evita vender peça que acabou, como o pedido segura a peça enquanto o cliente paga, os jeitos de receber no Pix, a entrega na cidade e o que a lei pede na troca."
+  ],
+  "sections": [
+    {
+      "h2": "O que uma loja virtual de roupas precisa ter",
+      "blocks": [
+        {
+          "p": "Vender roupa pelo Instagram e pelo WhatsApp funciona, mas cada venda passa pelas mesmas perguntas: tem M? Qual o preço? Entrega no meu bairro? Aceita Pix? A loja virtual responde isso antes da conversa. O mínimo que ela precisa ter:"
+        },
+        {
+          "table": {
+            "head": [
+              "O que ter",
+              "Por que importa"
+            ],
+            "rows": [
+              [
+                "Fotos da frente, de costas e de perto",
+                "O cliente não pode tocar no tecido. A foto de perto mostra a trama e a cor real."
+              ],
+              [
+                "Tabela de medidas em centímetros",
+                "P, M e G mudam de marca para marca. Medida em centímetro é o que evita troca."
+              ],
+              [
+                "Cor e tamanho com estoque de cada um",
+                "O cliente só escolhe o que existe. Esgotado aparece riscado, não some."
+              ],
+              [
+                "Preço e taxa de entrega antes de pagar",
+                "Taxa que aparece só no fim derruba a compra e a lei pede que ela seja mostrada."
+              ],
+              [
+                "Pix e retirada na loja",
+                "Para loja de bairro, Pix e busca no balcão são o caminho mais rápido."
+              ],
+              [
+                "Regra de troca escrita",
+                "Diminui a dúvida antes da compra e a discussão depois."
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Se você ainda vende só pelo catálogo do WhatsApp Business, veja [quando vale dar o passo para a loja virtual](/guia/catalogo-whatsapp-para-loja-virtual)."
+        }
+      ]
+    },
+    {
+      "h2": "A página do produto: fotos, tabela de medidas e grade de tamanhos",
+      "blocks": [
+        {
+          "p": "A pergunta que mais vira troca em roupa é o tamanho. Coloque na descrição de cada peça a tabela de medidas da própria peça (ou da modelagem do fornecedor) e diga como medir. Exemplo de uma blusa:"
+        },
+        {
+          "table": {
+            "head": [
+              "Tamanho",
+              "Busto (cm)",
+              "Cintura (cm)",
+              "Comprimento (cm)"
+            ],
+            "rows": [
+              [
+                "P",
+                "86 a 90",
+                "68 a 72",
+                "60"
+              ],
+              [
+                "M",
+                "90 a 94",
+                "72 a 76",
+                "62"
+              ],
+              [
+                "G",
+                "94 a 100",
+                "76 a 82",
+                "64"
+              ],
+              [
+                "GG",
+                "100 a 106",
+                "82 a 88",
+                "66"
+              ]
+            ]
+          }
+        },
+        {
+          "ul": [
+            "Diga como medir: fita no ponto mais largo do busto e na cintura, sem apertar.",
+            "Diga o tamanho que a modelo veste e a altura dela.",
+            "Diga se a peça veste justa, normal ou larga, e o tecido (tem elastano ou não).",
+            "Uma foto por cor. Cor de tela engana: escreva o nome da cor como você chama na loja."
+          ]
+        },
+        {
+          "p": "Depois, cada combinação de cor e tamanho precisa ter o próprio estoque. É a grade: se a blusa preta M acabou, ela aparece riscada e o cliente escolhe outra. O passo a passo para montar e quanto comprar de cada tamanho está no guia de [grade de estoque por cor e tamanho](/guia/grade-de-estoque-cor-e-tamanho)."
+        }
+      ]
+    },
+    {
+      "h2": "Reserva da peça: o pedido segura o estoque enquanto o cliente paga",
+      "blocks": [
+        {
+          "p": "No WhatsApp, \"guarda para mim?\" vira peça presa no balcão por dias. Na loja virtual, a reserva é o próprio pedido: quando o cliente finaliza, a combinação que ele escolheu sai do estoque na hora. Ninguém mais consegue comprar aquela peça, nem na loja virtual nem no caixa."
+        },
+        {
+          "img": "/images/guias/loja-virtual-de-roupas-2.jpg",
+          "alt": "Diagrama da loja virtual de roupas: cliente escolhe cor e tamanho, o pedido reserva a peça no estoque, pagamento no Pix e entrega ou retirada, com a conta do pedido que fecha",
+          "caption": "Loja virtual de roupas: o pedido reserva a peça e, sem Pix no prazo, ela volta sozinha para o estoque."
+        },
+        {
+          "p": "Se o cliente não pagar, a loja cancela o pedido e a peça volta para o estoque sozinha. O que falta é a regra do prazo, e ela é sua. Exemplo de uma loja com Pix pago direto na chave da loja:"
+        },
+        {
+          "table": {
+            "head": [
+              "Situação",
+              "Sem prazo para pagar",
+              "Com prazo de 2 horas"
+            ],
+            "rows": [
+              [
+                "Pedidos da semana",
+                "40",
+                "40"
+              ],
+              [
+                "Pedidos que não pagam",
+                "5",
+                "5"
+              ],
+              [
+                "Peça média",
+                "R$ 120,00",
+                "R$ 120,00"
+              ],
+              [
+                "Mercadoria presa",
+                "R$ 600,00 por 2 ou 3 dias",
+                "R$ 600,00 por no máximo 2 horas"
+              ],
+              [
+                "O que acontece no sábado",
+                "Peças fora da venda no dia mais forte",
+                "Peças de volta à venda no mesmo dia"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Escreva o prazo na descrição da loja e mande no WhatsApp quando o pedido chegar: \"Seu pedido está reservado por 2 horas, esperando o Pix\". Passou o prazo, cancele. Se o cliente prefere fechar a compra conversando, veja também como [vender roupas pelo WhatsApp](https://siva.ia.br/guia/vender-roupas-pelo-whatsapp) com reserva e etiqueta."
+        },
+        {
+          "tip": "Pagamento online resolve a maior parte disso: o cliente paga na hora e a confirmação é automática, então você só separa pedido pago. A regra do prazo fica para o Pix pago na chave da loja."
+        }
+      ]
+    },
+    {
+      "h2": "Pix na loja virtual: três jeitos de receber",
+      "blocks": [
+        {
+          "p": "Para loja de roupas de bairro, o Pix costuma ser a forma preferida de quem compra pela internet. Há três jeitos de receber, e dá para ligar mais de um:"
+        },
+        {
+          "table": {
+            "head": [
+              "Jeito",
+              "Como funciona",
+              "Taxa",
+              "Quem confere"
+            ],
+            "rows": [
+              [
+                "Pix na chave da loja",
+                "O cliente vê a chave Pix na finalização e paga direto para a sua conta",
+                "não",
+                "A loja, pelo extrato"
+              ],
+              [
+                "Pix online pelo Mostralo",
+                "O cliente paga um QR Code gerado na hora",
+                "sim, por pagamento",
+                "Automático"
+              ],
+              [
+                "Mercado Pago da loja",
+                "O cliente paga com Pix ou cartão de crédito na conta Mercado Pago da loja",
+                "a do Mercado Pago",
+                "Automático"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Na chave da loja, confira o valor no extrato do banco antes de separar a peça. Comprovante enviado por foto não é prova de que o dinheiro caiu. Nos pagamentos online, a confirmação é automática e o pedido aparece como pago, então ninguém precisa conferir comprovante."
+        },
+        {
+          "p": "Exemplo de pedido que fecha: vestido M R$ 159,90 + blusa P R$ 69,90 = R$ 229,80 em produtos. Com entrega de R$ 10,00 no bairro, o Pix é de R$ 239,80. Se o cliente escolhe buscar na loja, fica R$ 229,80."
+        }
+      ]
+    },
+    {
+      "h2": "Entrega na cidade e retirada na loja",
+      "blocks": [
+        {
+          "p": "Loja de bairro vende mais perto de casa. Duas formas cobrem quase todo pedido:"
+        },
+        {
+          "ul": [
+            "**Entrega:** a taxa sai pela região do cliente (um raio em quilômetros ou uma área desenhada no mapa), cada uma com o seu valor. Veja como chegar no valor certo em [como calcular a taxa de entrega](/guia/como-calcular-taxa-de-entrega).",
+            "**Retirada na loja:** sem taxa, e o cliente ainda pode provar na hora. Avise quando a peça estiver separada. O passo a passo está em [pedido para retirada no balcão](/guia/pedido-para-retirada-no-balcao).",
+            "**Frete grátis a partir de um valor:** ajuda a levar a segunda peça. Faça a conta antes em [frete grátis a partir de um valor](/guia/frete-gratis-a-partir-de-um-valor)."
+          ]
+        },
+        {
+          "p": "Para cidade vizinha, combine a entrega pelo WhatsApp com o cliente antes de prometer prazo na página."
+        }
+      ]
+    },
+    {
+      "h2": "Troca e devolução na loja virtual de roupas: o que a lei pede",
+      "blocks": [
+        {
+          "p": "Na compra pela internet, o cliente pode desistir em até 7 dias depois de receber a peça, sem precisar de defeito (art. 49 do Código de Defesa do Consumidor). A devolução é do valor pago, com o frete, e a regra vale também para peça em promoção. Na compra feita dentro da loja física, a troca sem defeito só é obrigatória se a loja prometeu."
+        },
+        {
+          "p": "O Decreto 7.962/2013 diz o que a loja virtual precisa mostrar e fazer:"
+        },
+        {
+          "table": {
+            "head": [
+              "O decreto pede",
+              "Como fazer na loja de roupas"
+            ],
+            "rows": [
+              [
+                "Nome da empresa, CPF ou CNPJ, endereço e contato em destaque (art. 2º)",
+                "Rodapé da loja com endereço, telefone e e-mail, e o CNPJ na descrição da loja"
+              ],
+              [
+                "Características da peça, preço, taxa de entrega e forma de pagamento (art. 2º)",
+                "Tecido, medidas, cor, taxa antes de pagar, formas de pagamento visíveis"
+              ],
+              [
+                "Confirmar o pedido na hora (art. 4º)",
+                "Tela de pedido recebido e a página Meus pedidos com o andamento"
+              ],
+              [
+                "Responder reclamação em até 5 dias (art. 4º)",
+                "Um canal de atendimento com resposta no mesmo dia útil"
+              ],
+              [
+                "Dizer como desistir, pelo mesmo canal da compra (art. 5º)",
+                "Política de troca na descrição da loja e no WhatsApp"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Peça que volta em bom estado entra de novo na combinação certa da grade. Para isso, a etiqueta com código por cor e tamanho ajuda muito, veja a [etiqueta de código de barras para roupas](/guia/etiqueta-de-codigo-de-barras-para-roupas)."
+        },
+        {
+          "tip": "Escreva a política de troca com prazo, estado da peça e quem paga o frete em cada caso. Este guia é informativo e não substitui a orientação de um advogado ou do Procon da sua cidade."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar a loja virtual de roupas no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Cadastre cada modelo em **Produtos** com várias fotos, preço e, na descrição, o tecido, a tabela de medidas e como a peça veste.",
+            "Ligue **Produto com grade** e preencha cores e tamanhos com o estoque de cada combinação. Na loja, o cliente toca na cor e no tamanho e vê o que tem.",
+            "Em **Configurações da loja > Pagamento**, escolha as formas: Pix na chave da loja (a chave aparece para o cliente na finalização), Pix online com QR Code automático ou o Mercado Pago da loja, além de dinheiro e cartão na entrega ou na retirada.",
+            "Configure a entrega por região, com a taxa de cada uma, e deixe a retirada na loja ligada.",
+            "Preencha a descrição da loja com o CNPJ, o prazo para pagar o Pix e a política de troca, e confira endereço, telefone, e-mail e Instagram no rodapé.",
+            "Faça um pedido de teste, confira a baixa da combinação no estoque, cancele e veja a peça voltar."
+          ]
+        },
+        {
+          "p": "O pedido chega no painel, e o cliente acompanha o andamento em Meus pedidos. O mesmo estoque vale no caixa da loja física, então a peça vendida no balcão some da loja virtual na hora. Veja os outros recursos em [funcionalidades](/funcionalidades), como mostrar as peças no Google em [produtos no Google Shopping](/guia/produtos-no-google-shopping) e mais guias de nicho em [Por segmento](/conteudos/categoria/por-segmento)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: loja virtual de roupas com o mesmo estoque do caixa",
+    "p": [
+      "Com o Mostralo, sua loja de roupas ganha uma loja virtual com endereço próprio, peças com fotos e grade de cor e tamanho, pedido que segura a peça no estoque, Pix e entrega na cidade ou retirada na loja. O caixa da loja física usa o mesmo estoque, então ninguém vende a peça que já saiu. A gente deixa tudo pronto para você, com garantia de 7 dias."
+    ],
+    "bullets": [
+      "Loja virtual com domínio próprio, várias fotos por peça e grade com esgotado riscado",
+      "Pedido baixa a combinação na hora e devolve ao estoque se for cancelado",
+      "Pix na chave da loja, Pix online automático ou Mercado Pago da loja",
+      "Entrega por região com taxa, retirada na loja e o mesmo estoque no caixa"
+    ]
+  },
+  "faq": [
+    [
+      "Preciso de CNPJ para ter uma loja virtual de roupas?",
+      "Para começar, não necessariamente: o Decreto 7.962/2013 pede o CPF ou o CNPJ de quem vende, além do endereço e do contato. Com vendas frequentes, abrir um MEI ou outra empresa costuma ser o caminho para emitir nota e crescer. Converse com um contador."
+    ],
+    [
+      "Como reservar uma peça para o cliente na loja virtual?",
+      "O próprio pedido reserva: quando o cliente finaliza, a cor e o tamanho escolhidos saem do estoque. Se ele não pagar no prazo que você definiu, cancele o pedido e a peça volta para a venda."
+    ],
+    [
+      "Peça comprada pela internet em promoção pode ser devolvida?",
+      "Sim. Na compra pela internet, o cliente pode desistir em até 7 dias depois de receber, sem precisar de defeito, e a promoção não tira esse direito. A devolução é do valor pago, com o frete."
+    ],
+    [
+      "Qual a melhor forma de receber Pix na loja virtual?",
+      "Pix na chave da loja não tem taxa, mas a loja confere cada pagamento no extrato. Pix online e Mercado Pago têm taxa por pagamento e confirmam sozinhos. Muitas lojas ligam as duas formas e deixam o cliente escolher."
+    ],
+    [
+      "Como evitar troca por tamanho errado?",
+      "Coloque a tabela de medidas em centímetros na descrição de cada peça, diga como medir, o tamanho que a modelo veste e se a peça é justa ou larga. Medida em centímetro evita mais troca do que P, M e G."
+    ]
+  ],
+  "sources": [
+    [
+      "Decreto 7.962/2013: contratação no comércio eletrônico (Planalto)",
+      "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm"
+    ],
+    [
+      "Código de Defesa do Consumidor, Lei 8.078/1990 (Planalto)",
+      "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+    ],
+    [
+      "Correio Braziliense: devolução de roupa comprada em promoção pela internet (21/08/2026)",
+      "https://www.correiobraziliense.com.br/cbradar/devolucao-roupa-promocao-instagram-cdc/"
+    ]
+  ],
+  "related": [
+    "grade-de-estoque-cor-e-tamanho",
+    "etiqueta-de-codigo-de-barras-para-roupas",
+    "catalogo-whatsapp-para-loja-virtual",
+    "pedido-para-retirada-no-balcao",
+    "produtos-no-google-shopping",
+    "frete-gratis-a-partir-de-um-valor"
+  ]
+}

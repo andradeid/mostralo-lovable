@@ -54,6 +54,8 @@ if os.path.exists(v):
     t = open(v, encoding='utf-8').read()
     t = re.sub(r'compileSdkVersion\s*=\s*\d+', 'compileSdkVersion = 36', t)
     t = re.sub(r'targetSdkVersion\s*=\s*\d+', 'targetSdkVersion = 36', t)
+    # Proteção automática da Google Play exige minSdk 24 (Android 7)
+    t = re.sub(r'minSdkVersion\s*=\s*\d+', 'minSdkVersion = 24', t)
     open(v, 'w', encoding='utf-8').write(t)
 b = os.path.join(root, 'build.gradle')
 if os.path.exists(b):

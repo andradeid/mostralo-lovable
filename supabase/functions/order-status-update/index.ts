@@ -186,8 +186,16 @@ Deno.serve(async (req) => {
   }
 
   // Status change mode
-  if ((order.status === 'cancelado' || order.status === 'concluido') && order.status !== status) {
-    return json({ success: false, error: 'Este pedido não pode mais ser alterado' }, 400);
+  // Cancelado não volta (o estoque já foi devolvido). Concluído pode ser reaberto para uma etapa
+  // anterior (não direto para cancelado), limpando a data de conclusão.
+  if (order.status === 'cancelado' && status !== 'cancelado') {
+    return json({ success: false, error: 'Pedido cancelado não pode ser reaberto' }, 400);
+  }
+  if (order.status === 'concluido' && status === 'cancelado') {
+    return json({ success: false, error: 'Pedido concluído não pode ser cancelado. Reabra antes, se precisar.' }, 400);
+  }
+  if (order.status === 'concluido' && status !== 'concluido') {
+    updateData.completed_at = null;
   }
 
   updateData.status = status;

@@ -226,10 +226,8 @@ export const OrderDetailDialog = ({ order, open, onOpenChange, onStatusChange }:
       return;
     }
     
-    if (order.status === 'concluido') {
-      toast.error('Este pedido já foi concluído e não pode ser alterado');
-      return;
-    }
+    // Pedido concluído pode ser reaberto (volta para uma etapa anterior); cancelado não
+    if (order.status === 'concluido' && newStatus === 'concluido') return;
 
     // Se está ACEITANDO (saindo de "entrada") para "em_preparo" e ainda não tem
     // tempo estimado, mostrar seletor. De 'confirmado' em diante, muda direto.
@@ -491,6 +489,8 @@ export const OrderDetailDialog = ({ order, open, onOpenChange, onStatusChange }:
     : ['entrada', ...(order.scheduled_for ? ['confirmado' as const] : []), 'em_preparo', 'em_transito', 'concluido']; // Delivery: entrada -> preparo -> em trânsito -> concluido
   
   const canChangeStatus = order.status !== 'cancelado' && order.status !== 'concluido';
+  // Reabrir: concluído volta para uma etapa anterior (cancelado não volta: o estoque já foi devolvido)
+  const canReopen = order.status === 'concluido';
 
   return (
     <>
@@ -576,9 +576,14 @@ export const OrderDetailDialog = ({ order, open, onOpenChange, onStatusChange }:
           <div className="flex-1 overflow-y-auto min-h-0">
             <div className="space-y-6 pr-2">
               {/* Status */}
-              {canChangeStatus && (
+              {(canChangeStatus || canReopen) && (
                 <div className="space-y-2">
-                  <label className="text-sm font-medium">Alterar Status</label>
+                  <label className="text-sm font-medium">{canReopen ? 'Reabrir pedido' : 'Alterar Status'}</label>
+                  {canReopen && (
+                    <p className="text-xs text-muted-foreground">
+                      Pedido concluído. Para reabrir, escolha a etapa para onde ele volta.
+                    </p>
+                  )}
                   
                   {/* Botão Especial: Aceitar Pedido (quando status é entrada) */}
                   {order.status === 'entrada' && (
@@ -1031,6 +1036,7 @@ export const OrderDetailDialog = ({ order, open, onOpenChange, onStatusChange }:
         orderId={order.id}
         storeId={order.store_id}
         createdAt={order.created_at}
+        currentMinutes={order.estimated_delivery_minutes}
       />
     </>
   );

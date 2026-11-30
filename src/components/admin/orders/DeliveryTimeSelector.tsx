@@ -15,7 +15,7 @@ import { RescheduleOrderDialog } from '../scheduled-orders/RescheduleOrderDialog
 import { scheduledLabel, scheduleRpc } from '@/lib/scheduledOrders';
 import { useStoreTimezone } from '@/hooks/useStoreTimezone';
 import { useStoreLeadDays } from '@/hooks/useStoreLeadDays';
-import { businessDeadline, deadlineLabel, leadMinutesFromCreation, leadTimeText } from '@/lib/leadTime';
+import { businessDeadline, deadlineLabel, endOfLocalDay, estimateDeadline, isLongEstimate, leadTimeText, localDateInput, minutesUntilDeadline } from '@/lib/leadTime';
 import { toast } from 'sonner';
 
 interface DeliveryTimeSelectorProps {
@@ -30,6 +30,8 @@ interface DeliveryTimeSelectorProps {
   scheduledLocalLabel?: string;
   /** Criação do pedido (para gravar o prazo em dias úteis como minutos desde a criação) */
   createdAt?: string | null;
+  /** Prazo atual do pedido (minutos desde a criação), para o lápis abrir na data já combinada */
+  currentMinutes?: number | null;
 }
 
 const TIME_OPTIONS = [
@@ -46,7 +48,7 @@ export function DeliveryTimeSelector({
   onConfirm,
   isPickup,
   isLoading = false,
-  scheduledFor, orderId, storeId, scheduledLocalLabel, createdAt,
+  scheduledFor, orderId, storeId, scheduledLocalLabel, createdAt, currentMinutes,
 }: DeliveryTimeSelectorProps) {
   const { data: timezone } = useStoreTimezone(storeId);
   const { data: leadDays } = useStoreLeadDays(storeId);
@@ -60,7 +62,18 @@ export function DeliveryTimeSelector({
   const isScheduledMode = !!scheduledFor;
   // Loja sob encomenda: prazo em dias úteis no lugar dos minutos
   const isLeadMode = !isScheduledMode && !!leadDays;
-  const leadDeadline = isLeadMode ? businessDeadline(new Date(), leadDays!, timezone || undefined) : null;
+  // Data da encomenda: abre na data já combinada (lápis) ou no prazo padrão da loja; a loja pode escolher outra
+  const tz = timezone || undefined;
+  const [leadDate, setLeadDate] = useState('');
+  useEffect(() => {
+    if (!open || !isLeadMode) return;
+    const base = createdAt && isLongEstimate(currentMinutes)
+      ? estimateDeadline(createdAt, currentMinutes!)
+      : businessDeadline(new Date(), leadDays!, tz);
+    setLeadDate(localDateInput(base, tz));
+  }, [open, isLeadMode, createdAt, currentMinutes, leadDays, tz]);
+  const leadDeadline = isLeadMode ? endOfLocalDay(leadDate, tz) : null;
+  const todayInput = localDateInput(new Date(), tz);
   useEffect(() => { if (open) { setCurrentScheduledAt(scheduledFor); setChanging(false); } }, [open, scheduledFor]);
 
   const handleCustomTimeChange = (value: string) => {
@@ -86,7 +99,8 @@ export function DeliveryTimeSelector({
         }
         await onConfirm(undefined, currentScheduledAt || scheduledFor || undefined);
       } else if (isLeadMode) {
-        await onConfirm(leadMinutesFromCreation(createdAt || new Date(), leadDays!, new Date(), timezone || undefined));
+        if (!leadDeadline) throw new Error('Escolha a data da encomenda');
+        await onConfirm(minutesUntilDeadline(createdAt || new Date(), leadDeadline));
       } else if (selectedTime && selectedTime > 0) {
         await onConfirm(selectedTime);
       }
@@ -95,7 +109,7 @@ export function DeliveryTimeSelector({
     } finally { setSaving(false); }
   };
 
-  const isConfirmDisabled = saving || isLoading || (!isScheduledMode && !isLeadMode && (!selectedTime || selectedTime <= 0));
+  const isConfirmDisabled = saving || isLoading || (isLeadMode && (!leadDeadline || leadDate < todayInput)) || (!isScheduledMode && !isLeadMode && (!selectedTime || selectedTime <= 0));
 
   return (
     <>
@@ -131,11 +145,25 @@ export function DeliveryTimeSelector({
               <p className="font-semibold text-info">{currentScheduledAt && (currentScheduledAt === scheduledFor && scheduledLocalLabel ? scheduledLocalLabel : scheduledLabel(currentScheduledAt, timezone))}</p>
               {orderId && storeId && <Button variant="outline" onClick={() => setChanging(true)} disabled={isLoading || saving}>Mudar data/horário</Button>}
             </div>
-          ) : isLeadMode && leadDeadline ? (
-            <div className="bg-primary/5 border border-primary/20 rounded-lg p-4 text-center space-y-1">
-              <p className="text-sm text-muted-foreground">{isPickup ? 'Pronto para retirada até' : 'Entrega até'}</p>
-              <p className="text-2xl font-bold text-primary capitalize">{deadlineLabel(leadDeadline, timezone || undefined)}</p>
-              <p className="text-xs text-muted-foreground">O cliente vê essa data no acompanhamento do pedido.</p>
+          ) : isLeadMode ? (
+            <div className="bg-primary/5 border border-primary/20 rounded-lg p-4 space-y-3">
+              <div className="text-center space-y-1">
+                <p className="text-sm text-muted-foreground">{isPickup ? 'Pronto para retirada até' : 'Entrega até'}</p>
+                <p className="text-2xl font-bold text-primary capitalize">
+                  {leadDeadline ? deadlineLabel(leadDeadline, tz) : '—'}
+                </p>
+              </div>
+              <div className="space-y-1">
+                <label htmlFor="lead-date" className="text-xs font-medium text-muted-foreground">Mudar a data</label>
+                <Input
+                  id="lead-date"
+                  type="date"
+                  min={todayInput}
+                  value={leadDate}
+                  onChange={(e) => setLeadDate(e.target.value)}
+                />
+              </div>
+              <p className="text-xs text-muted-foreground text-center">O cliente vê essa data no acompanhamento do pedido.</p>
             </div>
           ) : (
             <>

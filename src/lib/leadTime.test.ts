@@ -48,3 +48,13 @@ test('minutos contam desde a criação do pedido', () => {
   assert.equal(isLongEstimate(90), false);
   assert.equal(isLongEstimate(null), false);
 });
+
+test('data escolhida: fim do dia local e minutos desde a criação', async () => {
+  const { endOfLocalDay, localDateInput, minutesUntilDeadline } = await import('./leadTime');
+  const end = endOfLocalDay('2026-12-10', TZ)!;
+  assert.equal(end.toISOString(), '2026-12-11T02:59:00.000Z');
+  assert.equal(localDateInput(end, TZ), '2026-12-10');
+  assert.equal(endOfLocalDay('10/12/2026', TZ), null);
+  const min = minutesUntilDeadline('2026-11-29T22:10:00Z', end);
+  assert.equal(deadlineLabel(new Date(Date.parse('2026-11-29T22:10:00Z') + min * 60000), TZ), 'qui. 10/12');
+});

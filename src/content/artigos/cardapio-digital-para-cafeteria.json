@@ -1,0 +1,398 @@
+{
+  "slug": "cardapio-digital-para-cafeteria",
+  "title": "Cardápio digital para cafeteria: tamanhos, adicionais e combos",
+  "h1": "Cardápio digital para cafeteria: como montar tamanhos, adicionais e combos que vendem",
+  "description": "Cardápio digital para cafeteria: organize por momento do dia, dê preço a cada tamanho pela conta, monte leite e dose extra sem erro e venda mais de manhã.",
+  "excerpt": "Como montar o cardápio digital da cafeteria: categorias por momento do dia, preço de cada tamanho pela conta do custo, adicionais sem erro, combo de café da manhã e pedido antecipado.",
+  "date": "2026-11-30",
+  "readMinutes": 8,
+  "category": "Por segmento",
+  "keywords": [
+    "cardápio digital para cafeteria",
+    "cardápio de cafeteria",
+    "sistema para cafeteria",
+    "preço de café por tamanho",
+    "combo café da manhã",
+    "pedido antecipado cafeteria"
+  ],
+  "image": "/images/guias/cardapio-digital-para-cafeteria.jpg",
+  "imageAlt": "Barista de cafeteria no balcão conferindo pedidos no celular ao lado da máquina de espresso, ilustrando o cardápio digital para cafeteria",
+  "audio": {
+    "src": "/audio/guias/cardapio-digital-para-cafeteria.mp3",
+    "duration": 668.4,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 46.55,
+        "target": "s1"
+      },
+      {
+        "t": 116.22,
+        "target": "s2"
+      },
+      {
+        "t": 183.65,
+        "target": "s3"
+      },
+      {
+        "t": 285.96,
+        "target": "s4"
+      },
+      {
+        "t": 388.15,
+        "target": "s5"
+      },
+      {
+        "t": 471.34,
+        "target": "s6"
+      },
+      {
+        "t": 554.53,
+        "target": "s7"
+      },
+      {
+        "t": 609.08,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Um **cardápio digital para cafeteria** funciona quando o cliente escolhe sozinho o tamanho, o leite e os extras, vê o preço certo de cada escolha e o pedido chega ao barista do jeito que ele quer. Para isso, organize por momento do dia, dê preço a cada tamanho pela conta do custo e transforme cada escolha num grupo de adicionais com limite.",
+    "Este guia mostra a conta de três tamanhos de cappuccino, um modelo de adicionais (leite, dose extra, xarope), quando o combo de café da manhã dá mais lucro e como tirar gente da fila das 7h às 9h com pedido antecipado e mesa pelo QR Code."
+  ],
+  "sections": [
+    {
+      "h2": "Por que revisar o cardápio da cafeteria agora",
+      "blocks": [
+        {
+          "p": "O café para casa ficou mais barato em 2026, mas a xícara fora de casa continuou subindo. No varejo, o café tradicional custava em média R$ 49,50 o quilo em agosto de 2026, 21,22% menos que um ano antes, segundo a Abic. Já o cafezinho fora de casa subiu 8,26% no ano até setembro e 9,76% em 12 meses, a maior alta da alimentação fora do lar no IPCA."
+        },
+        {
+          "p": "Para a cafeteria, isso quer dizer duas coisas: o cliente está mais atento ao preço da xícara, e o custo do grão pode ter mudado desde a última vez que você fez a conta. É hora de refazer o preço de cada tamanho e de mostrar com clareza o que está incluído."
+        },
+        {
+          "p": "Outra informação que muda o cardápio: mais de 64% do consumo de café fora de casa acontece no café da manhã, segundo levantamento citado pela CNN Brasil. O cardápio precisa resolver o pico da manhã antes de tudo."
+        }
+      ]
+    },
+    {
+      "h2": "Organize o cardápio por momento do dia",
+      "blocks": [
+        {
+          "p": "Quem abre o cardápio às 7h quer café e algo para comer, rápido. Separe as categorias pelo que o cliente procura, não pelo ingrediente:"
+        },
+        {
+          "table": {
+            "head": [
+              "Categoria",
+              "O que entra",
+              "Dica"
+            ],
+            "rows": [
+              [
+                "Café da manhã",
+                "Combos de bebida com pão, salgado ou fruta",
+                "Primeira categoria do cardápio"
+              ],
+              [
+                "Cafés quentes",
+                "Espresso, coado, pingado, cappuccino, latte",
+                "Tamanhos e leite como escolhas"
+              ],
+              [
+                "Gelados",
+                "Café gelado, frappé, sucos",
+                "Destaque no verão"
+              ],
+              [
+                "Salgados",
+                "Pão de queijo, pão na chapa, misto, croissant",
+                "Foto de perto, com o recheio aparecendo"
+              ],
+              [
+                "Doces e bolos",
+                "Fatia de bolo, cookie, brownie",
+                "Bom para o café da tarde"
+              ],
+              [
+                "Para levar",
+                "Café em grão ou moído, presentes",
+                "Peso e moagem na descrição"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "O Mostralo não esconde uma categoria sozinho pelo horário. Se o combo da manhã não vale à tarde, desative a categoria com um toque quando ele acabar, ou deixe o combo valendo o dia todo. Item que acabou também sai do cardápio pelo botão Ativo, sem apagar o cadastro."
+        }
+      ]
+    },
+    {
+      "h2": "Preço de cada tamanho: faça a conta do custo",
+      "blocks": [
+        {
+          "p": "O erro mais comum é subir o preço do tamanho grande pela mesma diferença do médio, sem olhar que ele leva dose dupla. Exemplo: uma cafeteria que paga R$ 120 no quilo do café (R$ 0,96 por dose de 8 gramas) e R$ 5,50 no litro de leite."
+        },
+        {
+          "table": {
+            "head": [
+              "Cappuccino",
+              "Café",
+              "Leite",
+              "Copo e tampa",
+              "Custo",
+              "Preço",
+              "Sobra"
+            ],
+            "rows": [
+              [
+                "P 200 ml",
+                "1 dose: R$ 0,96",
+                "150 ml: R$ 0,83",
+                "R$ 0,50",
+                "R$ 2,29",
+                "R$ 9,00",
+                "R$ 6,71"
+              ],
+              [
+                "M 300 ml",
+                "1 dose: R$ 0,96",
+                "240 ml: R$ 1,32",
+                "R$ 0,60",
+                "R$ 2,88",
+                "R$ 11,50",
+                "R$ 8,62"
+              ],
+              [
+                "G 400 ml",
+                "2 doses: R$ 1,92",
+                "300 ml: R$ 1,65",
+                "R$ 0,70",
+                "R$ 4,27",
+                "R$ 14,50",
+                "R$ 10,23"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "No exemplo, o custo fica perto de um quarto do preço no P e no M, e sobe para 29% no G por causa da segunda dose. Se você quer o G na mesma proporção, ele teria de custar uns R$ 17. A escolha é sua, mas faça sabendo. Para incluir aluguel, equipe e taxas na conta, veja o guia de [como calcular a margem de lucro](/guia/como-calcular-margem-de-lucro)."
+        },
+        {
+          "p": "No Mostralo, cada tamanho é uma **variação** do produto, com o próprio preço. O cliente escolhe P, M ou G e o preço muda na tela."
+        },
+        {
+          "tip": "Os valores da tabela são um exemplo. Use o preço que você paga no grão, no leite e na embalagem, e refaça a conta sempre que o fornecedor mudar o preço."
+        }
+      ]
+    },
+    {
+      "h2": "Leite, dose extra e xarope: adicionais sem erro",
+      "blocks": [
+        {
+          "p": "Bebida do jeito do cliente é onde o pedido mais erra no balcão. No cardápio digital, cada escolha vira um grupo de adicionais com mínimo, máximo e preço, e o nome do item chega ao barista com tudo escrito."
+        },
+        {
+          "table": {
+            "head": [
+              "Grupo",
+              "Opções e preço",
+              "Regra do grupo"
+            ],
+            "rows": [
+              [
+                "Tipo de leite",
+                "Integral (sem custo), sem lactose (sem custo), aveia (R$ 4,00)",
+                "Obrigatório, escolhe 1"
+              ],
+              [
+                "Adoçar",
+                "Sem açúcar, açúcar, adoçante (sem custo)",
+                "Obrigatório, escolhe 1"
+              ],
+              [
+                "Extras",
+                "Dose extra (R$ 3,00), xarope de baunilha (R$ 2,50), chantilly (R$ 2,00), canela (sem custo)",
+                "Opcional, até 3"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "A conta do leite de aveia no exemplo: 240 ml a R$ 16 o litro custam R$ 3,84, ou R$ 2,52 a mais que o leite comum. Cobrar R$ 4,00 cobre a troca e ainda sobra. O preço do adicional é o mesmo em todos os tamanhos, então faça a conta pelo tamanho maior."
+        },
+        {
+          "p": "Pedido que fecha: cappuccino M (R$ 11,50) com leite de aveia (R$ 4,00) e dose extra (R$ 3,00) dá R$ 18,50. Se o cliente aceita a sugestão de um pão de queijo de R$ 6,00, o pedido vai a R$ 24,50."
+        },
+        {
+          "templates": [
+            {
+              "title": "Descrição do cappuccino no cardápio",
+              "text": "Cappuccino feito com espresso da casa, leite vaporizado e canela. P 200 ml, M 300 ml, G 400 ml com dose dupla. Escolha o leite: integral, sem lactose ou de aveia. Contém leite, exceto na opção de aveia."
+            },
+            {
+              "title": "Aviso de adicional em falta",
+              "text": "Hoje estamos sem leite de aveia. Os outros leites seguem disponíveis. Obrigado pela compreensão!"
+            }
+          ]
+        },
+        {
+          "p": "Quando um adicional acaba, deixe-o indisponível no painel para ele sumir das escolhas, sem precisar mexer nos produtos."
+        },
+        {
+          "img": "/images/guias/cardapio-digital-para-cafeteria-2.jpg",
+          "alt": "Diagrama do cardápio digital para cafeteria: preço de cada tamanho de cappuccino pela conta, grupos de adicionais, pedido de R$ 24,50 e combo de café da manhã",
+          "caption": "Cardápio digital para cafeteria: tamanhos com preço pela conta, adicionais com limite e o combo que aumenta o lucro."
+        }
+      ]
+    },
+    {
+      "h2": "Combo de café da manhã: quando ele aumenta o lucro",
+      "blocks": [
+        {
+          "p": "Combo só dá mais lucro quando faz o cliente levar um item que não levaria. Exemplo: café coado M (R$ 7,00, custo R$ 1,20), pão na chapa (R$ 8,00, custo R$ 2,10) e suco de laranja (R$ 10,00, custo R$ 3,20). Separados, os três custam R$ 25,00. No combo, R$ 22,00."
+        },
+        {
+          "table": {
+            "head": [
+              "Situação",
+              "O cliente paga",
+              "Custo",
+              "Sobra"
+            ],
+            "rows": [
+              [
+                "Café e pão, sem combo",
+                "R$ 15,00",
+                "R$ 3,30",
+                "R$ 11,70"
+              ],
+              [
+                "Combo com os três",
+                "R$ 22,00",
+                "R$ 6,50",
+                "R$ 15,50"
+              ],
+              [
+                "Os três, sem combo",
+                "R$ 25,00",
+                "R$ 6,50",
+                "R$ 18,50"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Para quem ia levar só café e pão, o combo deixa R$ 3,80 a mais. Para quem já levaria os três, deixa R$ 3,00 a menos. Por isso, o combo bom junta o que sai sempre com algo que o cliente costuma deixar de fora, como o suco ou a fruta."
+        },
+        {
+          "p": "No Mostralo, o combo é um produto com grupos de escolha: bebida (escolhe 1), pão ou salgado (escolhe 1) e um extra pago, se quiser. A ideia é a mesma do guia de [combo para hamburgueria](/guia/combo-para-hamburgueria). Para os outros itens, use o **upsell**: ao pôr o cappuccino no carrinho, o cliente vê a sugestão de pão de queijo ou de bolo."
+        }
+      ]
+    },
+    {
+      "h2": "Pico das 7h às 9h: pedido antecipado, mesa e TV",
+      "blocks": [
+        {
+          "p": "De manhã, cada minuto na fila é cliente que desiste. Três recursos tiram gente do caixa:"
+        },
+        {
+          "ul": [
+            "**Pedido antecipado para retirada.** O cliente pede pelo link da loja antes de sair de casa e escolhe o horário, por exemplo 7h30. Você define a antecedência mínima e máxima da retirada. Detalhes no guia de [pedido para retirada no balcão](/guia/pedido-para-retirada-no-balcao).",
+            "**Pedido na mesa pelo QR Code.** Quem senta lê o código, pede no celular e o pedido cai na comanda da mesa. A conta fecha no caixa. Veja o [cardápio QR Code na mesa](/guia/cardapio-qr-code-na-mesa).",
+            "**Cardápio na TV.** A TV atrás do balcão mostra os combos com foto e preço, e o cliente chega ao caixa já sabendo o que quer. Veja o [cardápio digital na TV](/guia/cardapio-digital-na-tv)."
+          ]
+        },
+        {
+          "p": "Exemplo: se 20 dos 120 clientes da manhã passam a pedir pelo link para retirar, são 20 cobranças a menos no caixa no horário mais cheio. Para divulgar, deixe um aviso curto no balcão e na bio do Instagram: Peça pelo link e retire sem fila."
+        },
+        {
+          "p": "No balcão, os itens que mais saem (espresso, pingado, pão de queijo) podem virar atalhos grandes no PDV, como no guia de [sistema para padaria](/guia/sistema-para-padaria). Pedidos do balcão, da mesa e da retirada saem na mesma impressora térmica ou no app Mostralo Pedidos, no Android."
+        }
+      ]
+    },
+    {
+      "h2": "Passo a passo para montar no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Crie as categorias por momento do dia, com o café da manhã em primeiro.",
+            "Cadastre cada bebida com foto e descrição, e os tamanhos como variações, cada um com o seu preço.",
+            "Crie os grupos de adicionais (tipo de leite, adoçar, extras) com mínimo, máximo e preço, e ligue cada grupo às bebidas certas.",
+            "Monte o combo de café da manhã como um produto com grupos de escolha.",
+            "Configure o upsell nas bebidas mais vendidas com um salgado ou doce.",
+            "Ligue os pedidos agendados para retirada, com a antecedência que a cozinha aguenta.",
+            "Imprima o QR Code de cada mesa e marque no PDV os atalhos do balcão."
+          ]
+        },
+        {
+          "p": "Mais recursos para o seu tipo de negócio na página de [sistema para cafeteria](/nicho-cafeterias) e em [funcionalidades](/funcionalidades)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: o cardápio da cafeteria, o balcão e a mesa no mesmo sistema",
+    "p": [
+      "Com o Mostralo, sua cafeteria tem um cardápio digital com endereço próprio, tamanhos com preço certo, leite e extras com limite e preço, combos e sugestão de complemento no carrinho. O mesmo cardápio serve para o pedido antecipado, a mesa pelo QR Code, o PDV do balcão e a TV, sem comissão por pedido (o pagamento online tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias."
+    ],
+    "bullets": [
+      "Tamanhos como variações e adicionais com mínimo, máximo e preço",
+      "Combo de café da manhã e upsell no carrinho",
+      "Pedido antecipado para retirada, mesa pelo QR Code e comanda",
+      "PDV com atalhos, impressão do pedido e cardápio na TV"
+    ]
+  },
+  "faq": [
+    [
+      "Dá para cobrar mais pelo tamanho grande e pelo leite vegetal?",
+      "Dá. Cada tamanho é uma variação com o próprio preço, e o leite vegetal é um adicional com preço. O preço do adicional é o mesmo em todos os tamanhos, então faça a conta pelo maior."
+    ],
+    [
+      "O cardápio do café da manhã some sozinho à tarde?",
+      "Não. O Mostralo não esconde categoria pelo horário. Você desativa a categoria ou o produto com um toque quando ele acabar, ou deixa o combo valendo o dia todo."
+    ],
+    [
+      "O cliente pode pedir para retirar num horário marcado?",
+      "Pode. Com os pedidos agendados ligados, ele escolhe a data e o horário ao fechar o pedido, dentro da antecedência mínima e máxima que você definiu para a retirada."
+    ],
+    [
+      "Como o barista vê as escolhas do cliente?",
+      "O pedido chega com o nome da bebida, o tamanho e cada grupo de adicionais escrito, como Tipo de leite: aveia e Extras: dose extra, na impressora térmica ou no app Mostralo Pedidos."
+    ],
+    [
+      "Tem comissão por pedido?",
+      "Não tem comissão por pedido. Se você usar o pagamento online, ele tem taxa à parte. Pix na chave da loja e pagamento na retirada não têm taxa do Mostralo."
+    ]
+  ],
+  "sources": [
+    [
+      "Mercado&Consumo: cafezinho sobe 2,57% em setembro e lidera altas da alimentação fora do lar (15/10/2026)",
+      "https://mercadoeconsumo.com.br/15/10/2026/foodservice/cafezinho-sobe-257-em-setembro-e-lidera-altas-da-alimentacao-fora-do-lar/amp/"
+    ],
+    [
+      "Forbes Brasil/Reuters: consumo de café no Brasil avança 2,29% no ano até agosto, diz Abic (23/09/2026)",
+      "https://forbes.com.br/forbes-agro/2026/09/consumo-de-cafe-no-brasil-avanca-229-no-ano-ate-agosto-diz-abic/"
+    ],
+    [
+      "CNN Brasil: Dia Nacional do Café, Brasil consome 1,4 mil xícaras por pessoa ao ano (24/05/2026)",
+      "https://www.cnnbrasil.com.br/agro/dia-nacional-do-cafe-brasil-consome-14-mil-xicaras-por-pessoa-ao-ano/"
+    ],
+    [
+      "InfoMoney: preços aliviam em 2026, mas cafezinho segue caro fora de casa (14/04/2026)",
+      "https://www.infomoney.com.br/economia/dia-do-cafe-precos-aliviam-em-2026-mas-cafezinho-segue-caro-fora-de-casa/"
+    ]
+  ],
+  "related": [
+    "cardapio-qr-code-na-mesa",
+    "pedido-para-retirada-no-balcao",
+    "cardapio-digital-na-tv",
+    "sistema-para-padaria",
+    "combo-para-hamburgueria",
+    "como-calcular-margem-de-lucro"
+  ]
+}

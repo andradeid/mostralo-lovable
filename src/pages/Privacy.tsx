@@ -111,6 +111,20 @@ export default function Privacy() {
                 </ul>
               </div>
             </div>
+            <div className="bg-card border rounded-lg p-5 space-y-2">
+              <div className="flex items-center gap-2">
+                <Store className="w-5 h-5 text-primary" />
+                <h3 className="font-semibold">Aplicativo Mostralo Pedidos (Android)</h3>
+              </div>
+              <p className="text-sm text-muted-foreground leading-relaxed">
+                O app mostra os pedidos da loja e imprime na impressora térmica. Para isso ele usa o Bluetooth e a rede Wi-Fi
+                só para achar e conectar a impressora; a permissão de localização é pedida porque o Android exige para buscar
+                aparelhos Bluetooth, e o app não guarda nem envia a sua localização. O serviço em segundo plano confere pedidos
+                novos e imprime com a tela desligada, usando uma chave própria do aparelho. Registramos no nosso servidor o
+                aparelho conectado à loja, o nível da bateria e eventos de impressão, para suporte e diagnóstico. O app não
+                coleta contatos, fotos nem dados de outros apps.
+              </p>
+            </div>
           </section>
 
           {/* Como Usamos */}
@@ -311,7 +325,7 @@ export default function Privacy() {
           {/* Última Atualização */}
           <section className="text-center pt-8 border-t">
             <p className="text-sm text-muted-foreground">
-              Esta página foi atualizada pela última vez em <strong>31 de janeiro de 2026</strong>.
+              Esta página foi atualizada pela última vez em <strong>30 de novembro de 2026</strong>.
             </p>
             <p className="text-sm text-muted-foreground mt-2">
               Para mais informações, consulte nossa{" "}

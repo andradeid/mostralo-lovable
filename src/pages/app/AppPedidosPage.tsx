@@ -1,12 +1,15 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
-import { Loader2, LogOut, Printer, ShoppingBag } from 'lucide-react';
+import { Loader2, LogOut, Package, Printer, ShoppingBag } from 'lucide-react';
 import { useAuth } from '@/hooks/use-auth';
 import { useStoreAccess } from '@/hooks/useStoreAccess';
-import { isNativeApp } from '@/lib/thermal/nativeBridge';
-import { loadPrintSettings } from '@/lib/thermal/nativePrinter';
+import { isNativeApp, nativePlugin } from '@/lib/thermal/nativeBridge';
+import { supabase } from '@/integrations/supabase/client';
+import { loadPrintSettings, remoteLog, syncPrinterToService, WEB_VERSION } from '@/lib/thermal/nativePrinter';
 import { NativePrinterSettings } from '@/components/app/NativePrinterSettings';
+import { AppProductsTab } from '@/components/app/AppProductsTab';
 import { APP_OPEN_PRINTER_EVENT } from '@/components/admin/orders/MobileAdminNav';
 import { useAppAutoAcceptPrinter } from '@/hooks/useAppAutoAcceptPrinter';
+import { LOW_BATTERY, useAppBatteryWatch } from '@/hooks/useAppBatteryWatch';
 
 const OrdersPage = lazy(() => import('@/pages/admin/OrdersPage'));
 
@@ -16,7 +19,44 @@ export default function AppPedidosPage() {
   const { signOut } = useAuth();
   const native = isNativeApp();
   useAppAutoAcceptPrinter(storeId);
-  const [tab, setTab] = useState<'orders' | 'printer'>(native && !loadPrintSettings().printer ? 'printer' : 'orders');
+  const battery = useAppBatteryWatch();
+  const lowBattery = !!battery && !battery.charging && battery.level <= LOW_BATTERY;
+  const [tab, setTab] = useState<'orders' | 'products' | 'printer'>(native && !loadPrintSettings().printer ? 'printer' : 'orders');
+
+  // Segundo plano: liga o serviço que mantém o app recebendo pedidos com a tela desligada
+  useEffect(() => {
+    if (!native || !storeId) return;
+    const svc = () => nativePlugin('PedidosService');
+    // O Android só deixa ligar com o app na tela: tenta agora e de novo quando ele voltar a aparecer
+    const startSvc = () => Promise.resolve().then(() => svc().start({ store: storeName ?? '' }))
+      .then(() => remoteLog(`Segundo plano ligado · ${storeName ?? storeId}`, 'app'))
+      .catch(e => remoteLog(`Segundo plano: ${e instanceof Error ? e.message : String(e)}`, 'app'));
+    if (!document.hidden) void startSvc();
+    const onVis = () => { if (!document.hidden) void startSvc(); };
+    document.addEventListener('visibilitychange', onVis);
+    // App fechado: o serviço confere sozinho com uma chave deste celular (uma por loja)
+    (async () => {
+      const k = `mostralo-app-device-key:${storeId}`;
+      let key: string | null = null;
+      try { key = localStorage.getItem(k); } catch { /* */ }
+      if (!key) {
+        const { data, error } = await supabase.rpc('app_register_device' as never, { p_store_id: storeId, p_label: navigator.userAgent.slice(0, 120) } as never);
+        if (error || !data) { remoteLog(`Registro do celular falhou: ${error?.message ?? 'sem chave'}`, 'app'); return; }
+        key = String(data);
+        try { localStorage.setItem(k, key); } catch { /* */ }
+        remoteLog('Celular registrado para receber com o app fechado', 'app');
+      }
+      const sb = supabase as unknown as { supabaseUrl?: string; supabaseKey?: string };
+      await svc().configure({ url: sb.supabaseUrl, anonKey: sb.supabaseKey, deviceKey: key, store: storeName ?? '' });
+      syncPrinterToService();
+    })().catch(e => remoteLog(`Configurar app fechado: ${e instanceof Error ? e.message : String(e)}`, 'app'));
+    return () => document.removeEventListener('visibilitychange', onVis);
+  }, [native, storeId, storeName]);
+
+  // Diagnóstico: registra que o app abriu e qual versão do site carregou
+  useEffect(() => {
+    if (native) remoteLog(`App aberto · ${WEB_VERSION} · ${location.href} · loja ${storeName ?? storeId ?? '?'} · impressora ${loadPrintSettings().printer ? 'escolhida' : 'nenhuma'}`, 'app');
+  }, [native, storeId]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // A lista de pedidos no celular ocupa a tela toda; o botão da impressora dela abre esta aba
   useEffect(() => {
@@ -44,13 +84,17 @@ export default function AppPedidosPage() {
         </button>
       </header>
 
-      <nav className="sticky top-[calc(env(safe-area-inset-top)+64px)] z-20 grid grid-cols-2 gap-2 bg-background px-4 py-2 shadow-sm">
-        <button type="button" onClick={() => setTab('orders')} className={`flex min-h-11 items-center justify-center gap-2 rounded-lg text-sm font-bold ${tab === 'orders' ? 'bg-foreground text-background' : 'border'}`}>
-          <ShoppingBag className="h-4 w-4" />Pedidos
-        </button>
-        <button type="button" onClick={() => setTab('printer')} className={`flex min-h-11 items-center justify-center gap-2 rounded-lg text-sm font-bold ${tab === 'printer' ? 'bg-foreground text-background' : 'border'}`}>
-          <Printer className="h-4 w-4" />Impressora
-        </button>
+      {lowBattery && (
+        <div role="alert" className="bg-destructive px-4 py-2 text-center text-sm font-semibold text-destructive-foreground">
+          Bateria em {Math.round(battery!.level * 100)}%: coloque o celular para carregar, senão o app para de receber pedidos.
+        </div>
+      )}
+      <nav className="sticky top-[calc(env(safe-area-inset-top)+64px)] z-20 grid grid-cols-3 gap-2 bg-background px-3 py-2 shadow-sm">
+        {([['orders', 'Pedidos', ShoppingBag], ['products', 'Produtos', Package], ['printer', 'Impressora', Printer]] as const).map(([id, label, Icon]) => (
+          <button key={id} type="button" onClick={() => setTab(id)} className={`flex min-h-11 items-center justify-center gap-1.5 rounded-lg text-sm font-bold ${tab === id ? 'bg-foreground text-background' : 'border'}`}>
+            <Icon className="h-4 w-4 shrink-0" />{label}
+          </button>
+        ))}
       </nav>
 
       <div className={tab === 'orders' ? 'p-2 sm:p-4' : 'hidden'}>
@@ -58,6 +102,11 @@ export default function AppPedidosPage() {
           <OrdersPage />
         </Suspense>
       </div>
+      {tab === 'products' && (
+        <div className="p-3 sm:p-4">
+          <AppProductsTab storeId={storeId} />
+        </div>
+      )}
       {tab === 'printer' && (
         <div className="p-4">
           {native

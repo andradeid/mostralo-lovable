@@ -240,6 +240,24 @@ export default function Privacy() {
             </div>
           </section>
 
+          {/* Exclusão da conta */}
+          <section id="excluir-conta" className="space-y-4 scroll-mt-24">
+            <div className="flex items-center gap-3">
+              <User className="w-6 h-6 text-primary" />
+              <h2 className="text-2xl font-bold">Como excluir sua conta e seus dados</h2>
+            </div>
+            <div className="bg-card border rounded-lg p-6 space-y-3 text-muted-foreground leading-relaxed">
+              <p>Vale para o Mostralo (site e painel) e para o app Mostralo Pedidos.</p>
+              <ol className="list-decimal pl-5 space-y-1">
+                <li>Envie um e-mail para <a href="mailto:privacidade@mostralo.com.br" className="text-primary underline">privacidade@mostralo.com.br</a> a partir do e-mail da sua conta, com o assunto "Excluir conta".</li>
+                <li>Informe se quer excluir a conta inteira (com a loja) ou só alguns dados.</li>
+                <li>Confirmamos o pedido em até 5 dias úteis e concluímos a exclusão em até 15 dias.</li>
+              </ol>
+              <p><strong>O que é excluído:</strong> conta de acesso, dados da loja, produtos, imagens, clientes e pedidos, e os aparelhos ligados ao app Mostralo Pedidos.</p>
+              <p><strong>O que pode ser mantido:</strong> notas fiscais, cobranças e registros que a lei manda guardar (por até 5 anos), apenas para cumprir essas obrigações.</p>
+            </div>
+          </section>
+
           {/* Cookies */}
           <section className="space-y-4">
             <div className="flex items-center gap-3">

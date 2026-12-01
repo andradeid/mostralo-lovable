@@ -1,0 +1,428 @@
+{
+  "slug": "encomenda-de-bolo-online",
+  "title": "Encomenda de bolo online: data, prazo e sinal sem erro",
+  "h1": "Encomenda de bolo online: data de retirada, antecedência e sinal sem confusão",
+  "description": "Encomenda de bolo online sem caderno: antecedência por tipo de bolo, limite de bolos por dia, preço por tamanho e recheio, sinal e retirada com hora marcada.",
+  "excerpt": "Como receber encomenda de bolo online com data e horário, antecedência que cabe na produção, limite por dia, preço certo por tamanho e recheio, sinal combinado por escrito e retirada sem fila.",
+  "date": "2026-12-01",
+  "readMinutes": 8,
+  "category": "Delivery e pedidos",
+  "keywords": [
+    "encomenda de bolo online",
+    "como receber encomenda de bolo",
+    "sinal para encomenda de bolo",
+    "antecedência para encomenda de bolo",
+    "quantos bolos aceitar por dia",
+    "sistema para confeitaria"
+  ],
+  "image": "/images/guias/encomenda-de-bolo-online.jpg",
+  "imageAlt": "Confeiteira de avental verde olha o celular ao lado de um bolo de dois andares com morangos e caixas brancas empilhadas, conferindo uma encomenda de bolo online",
+  "audio": {
+    "src": "/audio/guias/encomenda-de-bolo-online.mp3",
+    "duration": 771.6,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 56.71,
+        "target": "s1"
+      },
+      {
+        "t": 151.98,
+        "target": "s2"
+      },
+      {
+        "t": 235.33,
+        "target": "s3"
+      },
+      {
+        "t": 315.72,
+        "target": "s4"
+      },
+      {
+        "t": 405.16,
+        "target": "s5"
+      },
+      {
+        "t": 537.64,
+        "target": "s6"
+      },
+      {
+        "t": 602.87,
+        "target": "s7"
+      },
+      {
+        "t": 707.3,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Para receber **encomenda de bolo online** sem erro, o cliente precisa escolher o bolo, o tamanho, os recheios, o dia e o horário num lugar só, dentro da antecedência e do limite de bolos que a sua cozinha aguenta, e pagar antes ou deixar um sinal combinado por escrito. Assim a data não se perde na conversa e você não aceita mais bolo do que consegue fazer.",
+    "Neste guia você monta a tabela de antecedência por tipo de bolo, faz a conta de quantas encomendas aceitar por dia, acerta o preço de cada tamanho e recheio, define a regra do sinal e organiza a retirada. No fim, o passo a passo para deixar tudo isso funcionando no Mostralo."
+  ],
+  "sections": [
+    {
+      "h2": "Por que a encomenda de bolo se perde no WhatsApp",
+      "blocks": [
+        {
+          "p": "Bolo por encomenda é um negócio de muita gente. Uma pesquisa do Sebrae-SP divulgada em dezembro de 2025 levantou o perfil de 134 mil MEIs que vivem de bolos, doces e salgados só no estado de São Paulo: 58% produzem em casa, 66% fazem bolos simples ou tradicionais e 40% vendem pelo Instagram, pelo Facebook e pelo WhatsApp."
+        },
+        {
+          "p": "O problema é que a conversa não é uma agenda. A data fica numa mensagem de três semanas atrás, o sabor foi trocado num áudio, dois clientes marcaram a retirada no mesmo horário e ninguém percebeu que o sábado já tinha seis bolos. Quando o pedido vem escrito, com tudo escolhido pelo próprio cliente, a maior parte desses erros some."
+        },
+        {
+          "p": "Toda encomenda de bolo precisa ter, no mínimo, estas informações:"
+        },
+        {
+          "table": {
+            "head": [
+              "Campo",
+              "Exemplo",
+              "Por que importa"
+            ],
+            "rows": [
+              [
+                "Data e horário",
+                "Sábado, 15h",
+                "É o que define a produção do dia"
+              ],
+              [
+                "Retirada ou entrega",
+                "Retirada no balcão",
+                "Muda o horário de ficar pronto"
+              ],
+              [
+                "Tamanho",
+                "2 kg, cerca de 20 fatias",
+                "Define o preço e a forma"
+              ],
+              [
+                "Massa, recheio e cobertura",
+                "Chocolate, brigadeiro e morango, chantininho",
+                "Evita o bolo trocado"
+              ],
+              [
+                "Escrita no bolo",
+                "Parabéns, Clara",
+                "Erro de nome não tem conserto"
+              ],
+              [
+                "Valor e pagamento",
+                "Pago no Pix ou sinal mais restante",
+                "Evita discussão na retirada"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Se você também faz salgados e docinhos, veja como organizar o pacote completo em [encomenda de kit festa](/guia/encomenda-de-kit-festa)."
+        }
+      ]
+    },
+    {
+      "h2": "Qual antecedência pedir para cada tipo de bolo",
+      "blocks": [
+        {
+          "p": "Antecedência é o tempo mínimo entre o pedido e a retirada. Ela depende do trabalho que o bolo dá e de quando você compra os ingredientes. Uma tabela de partida, para ajustar à sua rotina:"
+        },
+        {
+          "table": {
+            "head": [
+              "Tipo de bolo",
+              "Antecedência mínima",
+              "Observação"
+            ],
+            "rows": [
+              [
+                "Bolo caseiro e bolo de pote",
+                "1 dia",
+                "Pode ter alguns prontos na vitrine"
+              ],
+              [
+                "Bolo de festa simples",
+                "2 dias",
+                "Massa no primeiro dia, montagem no segundo"
+              ],
+              [
+                "Bolo decorado com chantininho ou flores",
+                "3 a 5 dias",
+                "Depende de quantos você já tem na semana"
+              ],
+              [
+                "Bolo temático ou de andares",
+                "7 a 15 dias",
+                "Pede conversa, foto de referência e sinal"
+              ],
+              [
+                "Datas fortes, como Dia das Mães e Natal",
+                "2 a 3 semanas",
+                "A agenda enche antes"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Também vale ter uma antecedência máxima, como 60 dias. Ela impede que alguém marque um bolo para daqui a oito meses, numa data em que você nem sabe se vai trabalhar."
+        },
+        {
+          "p": "No Mostralo, a antecedência mínima e a máxima valem para a loja toda e podem ser diferentes para retirada e para entrega. Por isso, coloque a antecedência do bolo mais comum, por exemplo 2 dias, e trate o bolo temático como orçamento pela conversa, com a reserva da data explicada mais abaixo."
+        }
+      ]
+    },
+    {
+      "h2": "Quantas encomendas de bolo aceitar por dia",
+      "blocks": [
+        {
+          "p": "O limite do dia sai da etapa mais lenta da sua cozinha. Na maioria das confeitarias pequenas, é a montagem e a decoração, não o forno."
+        },
+        {
+          "p": "Exemplo: uma confeiteira leva cerca de 1 hora e 30 minutos para rechear, cobrir e decorar um bolo de festa. Das 8 horas de trabalho, 6 ficam para montagem, e o resto vai para assar, fazer recheios e limpar. São 6 dividido por 1,5, ou seja, 4 bolos decorados por dia. Se a geladeira cabe 5 bolos montados, o limite seguro é 4."
+        },
+        {
+          "table": {
+            "head": [
+              "Conta",
+              "Resultado"
+            ],
+            "rows": [
+              [
+                "Horas de montagem no dia",
+                "6 horas"
+              ],
+              [
+                "Tempo por bolo decorado",
+                "1 hora e 30 minutos"
+              ],
+              [
+                "Bolos por dia",
+                "6 ÷ 1,5 = 4"
+              ],
+              [
+                "Espaço na geladeira",
+                "5 bolos, então o limite fica em 4"
+              ],
+              [
+                "Semana de segunda a sábado",
+                "4 × 6 = 24 bolos"
+              ]
+            ]
+          }
+        },
+        {
+          "img": "/images/guias/encomenda-de-bolo-online-2.jpg",
+          "alt": "Diagrama da encomenda de bolo online em 4 passos: cliente monta o bolo, escolhe dia e horário com vaga, paga antes e a confeitaria aceita e imprime; com a conta do limite de 4 bolos por dia e a regra do sinal",
+          "caption": "Encomenda de bolo online: antecedência, limite do dia e sinal combinados antes do pedido (valores de exemplo)."
+        },
+        {
+          "p": "Depois, espalhe as retiradas. Com retirada das 9h às 18h a cada 30 minutos, são 18 horários no dia. Deixando 1 encomenda por horário, os 4 bolos do dia não chegam juntos no balcão."
+        },
+        {
+          "tip": "No Mostralo, o limite por dia conta encomendas, não bolos. Um pedido com dois bolos ocupa uma vaga só. Se isso for comum na sua loja, coloque um limite um pouco menor que a sua conta."
+        }
+      ]
+    },
+    {
+      "h2": "Preço por tamanho e recheio: faça a conta antes de publicar",
+      "blocks": [
+        {
+          "p": "O preço de cada tamanho precisa cobrir ingredientes, caixa e base, gás e energia, e ainda sobrar para o seu trabalho. Com valores de exemplo:"
+        },
+        {
+          "table": {
+            "head": [
+              "Tamanho",
+              "Custo de material",
+              "Preço",
+              "Sobra"
+            ],
+            "rows": [
+              [
+                "1 kg, cerca de 10 fatias",
+                "R$ 30",
+                "R$ 95",
+                "R$ 65"
+              ],
+              [
+                "2 kg, cerca de 20 fatias",
+                "R$ 56",
+                "R$ 170",
+                "R$ 114"
+              ],
+              [
+                "3 kg, cerca de 30 fatias",
+                "R$ 80",
+                "R$ 240",
+                "R$ 160"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "O recheio especial é onde o preço costuma errar. Imagine um recheio de pistache que custa R$ 10 a mais no bolo de 1 kg, R$ 18 no de 2 kg e R$ 26 no de 3 kg. Se você cobra os mesmos R$ 25 em qualquer tamanho, sobram R$ 15 no bolo pequeno, R$ 7 no médio e falta R$ 1 no grande. O bolo maior, que dá mais trabalho, paga para ser feito."
+        },
+        {
+          "p": "A saída é cobrar o adicional pelo tamanho: por exemplo, R$ 20 no de 1 kg, R$ 35 no de 2 kg e R$ 50 no de 3 kg. Para ver se a margem está boa, use a conta de [como calcular a margem de lucro](/guia/como-calcular-margem-de-lucro)."
+        },
+        {
+          "tip": "No Mostralo, o preço de um adicional é o mesmo em todos os tamanhos de um produto. Quando o recheio especial pesa muito no bolo grande, cadastre cada tamanho como um produto, cada um com o seu grupo de recheios e os seus preços."
+        }
+      ]
+    },
+    {
+      "h2": "Sinal ou pagamento antecipado: o que combinar",
+      "blocks": [
+        {
+          "p": "O sinal protege você do bolo pronto que ninguém busca e protege o cliente, que tem a data garantida. Há três jeitos comuns de receber:"
+        },
+        {
+          "table": {
+            "head": [
+              "Jeito",
+              "Quando usar",
+              "Risco"
+            ],
+            "rows": [
+              [
+                "Pagamento inteiro antes, no Pix",
+                "Bolo do cardápio, tamanhos e sabores fixos",
+                "Baixo"
+              ],
+              [
+                "Sinal de 50% e o restante na retirada",
+                "Bolo temático, de andares ou com decoração especial",
+                "Médio, se a regra não estiver escrita"
+              ],
+              [
+                "Tudo na retirada",
+                "Só cliente antigo e de confiança",
+                "Alto"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Exemplo: um bolo temático de 3 kg por R$ 380. O sinal de 50% é R$ 190 e reserva a data; os outros R$ 190 são pagos na retirada. Escreva a regra antes do pagamento, por exemplo: cancelou com 7 dias ou mais, o sinal volta inteiro ou vira crédito; entre 6 e 3 dias, volta a metade, R$ 95, porque os ingredientes já foram comprados; com menos de 3 dias, o sinal fica com a confeitaria."
+        },
+        {
+          "p": "No Mostralo, o pedido feito na loja online é pago inteiro, pelo Pix ou pelo cartão, ou na retirada, conforme as formas que você ligar. O sistema não divide o mesmo pedido em sinal e restante. Para o bolo personalizado, um jeito prático é criar um produto chamado Reserva de data para bolo personalizado, com o valor do sinal: o cliente escolhe o dia, paga no Pix e a reserva já ocupa uma vaga do limite daquele dia. Os detalhes e a foto de referência vêm pela conversa, e o restante fica anotado nas observações."
+        },
+        {
+          "tip": "O sinal está nos artigos 417 a 420 do Código Civil: se quem pagou desiste sem motivo, a outra parte pode ficar com ele. Pelo Código de Defesa do Consumidor, o que você confirmou por escrito vale como contrato (artigos 30 e 35), o bolo entregue diferente do combinado dá direito a refazer, devolver ou abater o preço (artigo 20) e regra que dê vantagem exagerada é abusiva (artigo 51). Mantenha o sinal proporcional e a regra clara. Este guia é informativo e não substitui a orientação de um advogado."
+        }
+      ]
+    },
+    {
+      "h2": "Retirada com hora marcada e o bolo certo na caixa",
+      "blocks": [
+        {
+          "p": "Encomenda trocada quase sempre acontece no dia da retirada, quando vários bolos parecidos estão na geladeira. Três cuidados resolvem:"
+        },
+        {
+          "ol": [
+            "Imprima a encomenda e cole na caixa, com nome, horário, tamanho e sabor.",
+            "Confira a escrita do bolo com o pedido impresso antes de fechar a caixa.",
+            "Na retirada, abra a caixa na frente do cliente e confira junto."
+          ]
+        },
+        {
+          "p": "Combine também o transporte. Bolo vai reto, no assoalho do carro, com o ar ligado e longe do sol; bolo com chantilly ou creme vai para a geladeira assim que chega. Para organizar o balcão nos horários de pico, veja [pedido para retirada no balcão](/guia/pedido-para-retirada-no-balcao)."
+        },
+        {
+          "templates": [
+            {
+              "title": "Confirmação da encomenda",
+              "text": "Oi, [nome]! Sua encomenda está confirmada: bolo de [tamanho], massa de [massa], recheio de [recheio] e cobertura de [cobertura]. Escrita: [frase]. Retirada em [dia] às [hora], no [endereço]. Valor: R$ [valor], [pago ou sinal de R$ X e restante na retirada]. Se algo estiver diferente, me avise até [data]."
+            },
+            {
+              "title": "Data cheia ou fora do prazo",
+              "text": "Oi, [nome]! Para [data] minha agenda de bolos já está completa, e quero fazer o seu com calma. Tenho vaga em [data 1] ou [data 2]. Para o mesmo dia, posso separar [opção da vitrine]. Quer que eu reserve?"
+            },
+            {
+              "title": "Lembrete na véspera da retirada",
+              "text": "Oi, [nome]! Amanhã, [dia], às [hora], seu bolo estará pronto no [endereço]. Leve o bolo reto, no assoalho do carro, com o ar ligado. Se tiver chantilly, guarde na geladeira assim que chegar. Até amanhã!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Passo a passo para receber encomenda de bolo online no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Em Configurações da loja, ligue os **Pedidos Agendados**. Use o modo Somente Agendado se você só trabalha por encomenda, ou Normal + Agendado se também vende na hora.",
+            "Defina o tempo mínimo e o máximo de antecedência, em horas ou dias, separados para retirada e para entrega, e o intervalo entre os horários.",
+            "No bloco Encomendas, coloque o limite de encomendas por dia e por horário e quantas horas antes a encomenda entra no quadro de produção.",
+            "Nos horários da loja, marque os dias especiais, como feriados e folgas, como fechados. Nesses dias o cliente não consegue marcar.",
+            "Cadastre os bolos com foto. Tamanhos viram variações; massa, recheio e cobertura viram grupos de adicionais com obrigatório, mínimo, máximo e preço.",
+            "Em Pagamento, escolha as formas aceitas: chave Pix da loja, Pix online com confirmação automática ou Mercado Pago da loja. Para receber sempre antes, deixe só as formas online.",
+            "No painel Pedidos Agendados, veja o calendário com os dias que têm pedidos, as encomendas dos próximos 7 dias e as que aguardam aceite, e use Aceitar, Remarcar, Cancelar e Imprimir."
+          ]
+        },
+        {
+          "p": "Do lado do cliente, ele escolhe o bolo, toca em Agendar para depois, marca o dia e o horário e escreve a frase do bolo em Observações do pedido, que aceita até 500 caracteres. Veja como fica a página para o seu segmento em [sistema para confeitaria](/nicho-confeitarias) e outros guias em [Delivery e pedidos](/conteudos/categoria/delivery-e-pedidos)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: encomenda de bolo com data, limite do dia e pagamento no mesmo lugar",
+    "p": [
+      "Com o Mostralo, sua confeitaria tem uma loja online com o seu endereço, onde o cliente monta o bolo, escolhe o dia e o horário dentro da antecedência que você definiu e paga no Pix ou no cartão. A agenda respeita o limite de encomendas por dia e por horário, e o balcão usa os mesmos produtos no PDV, sem comissão por pedido (o pagamento online tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias."
+    ],
+    "bullets": [
+      "Pedidos agendados com antecedência mínima e máxima para retirada e entrega",
+      "Limite de encomendas por dia e por horário, e dias especiais fechados",
+      "Tamanhos, massas, recheios e coberturas com preço e limite de escolhas",
+      "Painel com calendário, aceite, remarcação e impressão da encomenda"
+    ]
+  },
+  "faq": [
+    [
+      "Como o cliente faz encomenda de bolo online com data marcada?",
+      "Na loja online, ele escolhe o bolo e as opções, toca em Agendar para depois e marca o dia e o horário de retirada ou de entrega. A encomenda chega no painel com essa data e só aparece nos dias e horários que ainda têm vaga."
+    ],
+    [
+      "Dá para ter antecedência diferente para cada bolo?",
+      "No Mostralo, a antecedência mínima e a máxima valem para a loja toda, separadas para retirada e para entrega. Use a do bolo mais comum e trate o bolo temático como orçamento, com uma reserva de data paga no Pix."
+    ],
+    [
+      "Quanto cobrar de sinal numa encomenda de bolo?",
+      "É comum cobrar 50% para bolo personalizado e o valor inteiro antes para bolo do cardápio. O importante é escrever a regra de cancelamento antes do pagamento e manter o valor proporcional ao que você já gastou."
+    ],
+    [
+      "Quantas encomendas de bolo aceitar por dia?",
+      "Divida as horas de montagem do dia pelo tempo de montar um bolo e confira o espaço na geladeira. Com 6 horas e 1 hora e 30 minutos por bolo, são 4 por dia. Coloque esse número como limite na loja."
+    ],
+    [
+      "O cliente consegue mandar foto de referência pela loja online?",
+      "Não. A loja online tem o campo de observações para a frase e os detalhes. Foto de referência e conversa sobre o tema seguem pelo WhatsApp, junto com a reserva da data."
+    ]
+  ],
+  "sources": [
+    [
+      "Diário do Grande ABC: pesquisa do Sebrae-SP revela custo médio para começar na confeitaria (12/12/2025)",
+      "https://www.dgabc.com.br/Noticia/4274181/pesquisa-revela-que-custo-medio-para-comecar-na-confeitaria-em-sp-e-de-rs-5-3-mil"
+    ],
+    [
+      "Planalto: Código de Defesa do Consumidor, Lei 8.078/1990 (texto compilado)",
+      "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+    ],
+    [
+      "Planalto: Código Civil, Lei 10.406/2002, artigos 417 a 420 (texto compilado)",
+      "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilado.htm"
+    ]
+  ],
+  "related": [
+    "encomenda-de-kit-festa",
+    "encomenda-de-ceia-de-natal",
+    "pedido-para-retirada-no-balcao",
+    "como-calcular-margem-de-lucro",
+    "sistema-para-padaria",
+    "cardapio-digital-para-cafeteria"
+  ]
+}

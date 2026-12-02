@@ -1,0 +1,355 @@
+{
+  "slug": "sistema-para-lanchonete",
+  "title": "Sistema para lanchonete: PDV, comanda e delivery juntos",
+  "h1": "Sistema para lanchonete: balcão, mesa e delivery numa fila só, com o custo de cada lanche à vista",
+  "description": "Sistema para lanchonete que junta PDV, comanda, cozinha e delivery: o que precisa ter, ficha técnica do lanche com margem, adicionais e passo a passo.",
+  "excerpt": "O que um sistema para lanchonete precisa ter para aguentar o pico da noite: balcão, mesa e delivery na mesma fila da cozinha, adicionais sem erro, custo de cada lanche e caixa fechado no fim do dia.",
+  "date": "2026-12-02",
+  "readMinutes": 8,
+  "category": "Por segmento",
+  "keywords": [
+    "sistema para lanchonete",
+    "pdv para lanchonete",
+    "programa para lanchonete",
+    "comanda e delivery no mesmo sistema",
+    "ficha técnica de lanche",
+    "sistema para hamburgueria"
+  ],
+  "image": "/images/guias/sistema-para-lanchonete.jpg",
+  "imageAlt": "Dono de lanchonete de camisa polo verde e avental olha o celular no balcão à noite, com hambúrgueres, batata frita e sacola de entrega, enquanto o chapeiro prepara lanches ao fundo: rotina que um sistema para lanchonete organiza",
+  "audio": {
+    "src": "/audio/guias/sistema-para-lanchonete.mp3",
+    "duration": 749.6,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 46.23,
+        "target": "s1"
+      },
+      {
+        "t": 143.7,
+        "target": "s2"
+      },
+      {
+        "t": 239.05,
+        "target": "s3"
+      },
+      {
+        "t": 355.4,
+        "target": "s4"
+      },
+      {
+        "t": 434.31,
+        "target": "s5"
+      },
+      {
+        "t": 501.1,
+        "target": "s6"
+      },
+      {
+        "t": 563.57,
+        "target": "s7"
+      },
+      {
+        "t": 684.21,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Um bom **sistema para lanchonete** junta num lugar só o caixa do balcão, as comandas das mesas, os pedidos de delivery e a fila da cozinha, e mostra quanto custa e quanto sobra de cada lanche. Sem isso, o pico da noite vira três filas disputando a mesma chapa.",
+    "Neste guia você vê o que o sistema precisa ter, como montar a ficha técnica do lanche com uma conta que fecha, como organizar adicionais e o \"sem cebola\" sem erro, e o passo a passo para colocar tudo para rodar. Os valores são exemplos para você trocar pelos seus."
+  ],
+  "sections": [
+    {
+      "h2": "Por que a lanchonete precisa de um sistema só, e não de três",
+      "blocks": [
+        {
+          "p": "Na lanchonete, quase tudo sai da mesma chapa: o lanche do balcão, o da mesa e o do delivery. Uma pesquisa da Abrasel encomendada pela 99Food, com 1.710 donos de bares e restaurantes em agosto de 2026, mostrou o tamanho do problema:"
+        },
+        {
+          "ul": [
+            "Em 78% dos estabelecimentos, salão e delivery saem da mesma linha de produção.",
+            "33% dizem que a cozinha não dá conta dos dois ao mesmo tempo, principalmente no pico.",
+            "35% contam que a sobrecarga do pico piora a qualidade dos pedidos, e o delivery é o mais afetado.",
+            "69% não usam sistema para gerenciar a operação e dependem da experiência ou de anotações."
+          ]
+        },
+        {
+          "p": "O dinheiro também está apertado: no levantamento mensal da Abrasel, só 42% dos bares e restaurantes tiveram lucro em julho de 2026, 37% ficaram no zero a zero e 20% tiveram prejuízo. Nessa situação, lanche refeito e pedido esquecido fazem diferença no fim do mês."
+        },
+        {
+          "p": "Exemplo: uma lanchonete faz 90 lanches por noite. Se 1 em cada 30 sai errado e precisa ser refeito, são 3 lanches jogados fora. Com custo de R$ 9,89 por lanche, são R$ 29,67 por noite, ou R$ 771,42 em 26 noites, fora o cliente que esperou duas vezes."
+        }
+      ]
+    },
+    {
+      "h2": "O que um sistema para lanchonete precisa ter",
+      "blocks": [
+        {
+          "p": "Antes de escolher, compare as funções com a sua rotina. Esta tabela mostra o que pesar e por quê:"
+        },
+        {
+          "table": {
+            "head": [
+              "Função",
+              "Por que importa na lanchonete",
+              "Pergunta para fazer"
+            ],
+            "rows": [
+              [
+                "PDV rápido no balcão",
+                "Fila anda quando o caixa lança em poucos toques",
+                "Tem atalhos para os lanches que mais saem?"
+              ],
+              [
+                "Comanda por mesa",
+                "Item lançado não se perde e a conta fecha certa",
+                "O garçom vê se o item está pronto?"
+              ],
+              [
+                "Cardápio online próprio",
+                "Pedido de delivery e retirada chega escrito",
+                "Tem comissão por pedido?"
+              ],
+              [
+                "Adicionais com limite",
+                "Bacon, cheddar e ponto da carne sem erro",
+                "Dá para ter grupo obrigatório e máximo de escolhas?"
+              ],
+              [
+                "Tela de cozinha ou impressão",
+                "Uma fila só, por ordem de chegada",
+                "Mostra de onde veio e quanto tempo esperou?"
+              ],
+              [
+                "Custo e margem do produto",
+                "Saber quanto sobra de cada lanche",
+                "Mostra a margem quando o custo muda?"
+              ],
+              [
+                "Caixa com abertura e fechamento",
+                "Diferença aparece no mesmo dia",
+                "Tem sangria e relatório por forma de pagamento?"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Se a lanchonete já tem PDV e só falta o delivery, ou o contrário, leia também o guia de [PDV integrado ao delivery](/guia/pdv-integrado-ao-delivery), que mostra como trocar dois sistemas por um sem parar a loja."
+        }
+      ]
+    },
+    {
+      "h2": "Ficha técnica: quanto custa o seu lanche de verdade",
+      "blocks": [
+        {
+          "p": "Ficha técnica é a lista do que vai no lanche, com a quantidade e o custo de cada item. Sem ela, o preço é chute. Exemplo de um X-salada:"
+        },
+        {
+          "table": {
+            "head": [
+              "Ingrediente",
+              "Quantidade",
+              "Custo"
+            ],
+            "rows": [
+              [
+                "Pão de hambúrguer",
+                "1 unidade",
+                "R$ 1,20"
+              ],
+              [
+                "Carne a R$ 32 o quilo",
+                "120 g",
+                "R$ 3,84"
+              ],
+              [
+                "Queijo a R$ 75 o quilo",
+                "40 g",
+                "R$ 3,00"
+              ],
+              [
+                "Alface e tomate",
+                "porção",
+                "R$ 0,60"
+              ],
+              [
+                "Maionese a R$ 30 o quilo",
+                "15 g",
+                "R$ 0,45"
+              ],
+              [
+                "Embalagem e guardanapo",
+                "1 conjunto",
+                "R$ 0,80"
+              ],
+              [
+                "Total",
+                "nenhum",
+                "R$ 9,89"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Vendido a R$ 26, o lanche deixa R$ 16,11, uma margem de 62% sobre o preço. É desse valor que saem aluguel, gás, salários e taxas. Os ingredientes ficaram com 38% do preço."
+        },
+        {
+          "p": "Agora o que acontece quando o custo sobe. Segundo dados da Neogrid publicados pelo InfoMoney em maio de 2026, a carne bovina subiu 12,8% em um ano e o pão de hambúrguer tradicional, 4,1%. Na ficha: a carne vai de R$ 3,84 para R$ 4,33 e o pão de R$ 1,20 para R$ 1,25. O custo passa para R$ 10,43 e, a R$ 26, a margem cai para 60%. Para voltar aos 62%, o lanche precisa ir para R$ 27,50."
+        },
+        {
+          "tip": "Atualize a ficha a cada compra grande, não uma vez por ano. Um aumento de 50 centavos no custo, em 2.000 lanches por mês, são R$ 1.000 a menos no seu bolso. Veja a conta completa em [como calcular margem de lucro](/guia/como-calcular-margem-de-lucro)."
+        }
+      ]
+    },
+    {
+      "h2": "Cardápio do lanche: adicionais, ponto da carne e \"sem cebola\"",
+      "blocks": [
+        {
+          "p": "A maior parte dos erros da lanchonete está no detalhe: o bacon que não foi cobrado, o ponto da carne que ninguém anotou, a cebola que o cliente pediu para tirar. A saída é transformar cada detalhe em escolha pronta, não em texto livre:"
+        },
+        {
+          "ul": [
+            "**Ponto da carne:** grupo obrigatório com 1 escolha (mal passado, ao ponto, bem passado), sem custo.",
+            "**Tirar ingrediente:** grupo opcional com até 3 escolhas a R$ 0 (sem cebola, sem tomate, sem maionese).",
+            "**Extras pagos:** grupo opcional com até 3 escolhas, cada um com preço. Bacon de 30 g a R$ 60 o quilo custa R$ 1,80; cobrado a R$ 6, deixa R$ 4,20.",
+            "**Bebida do combo:** grupo obrigatório com 1 escolha, quando o lanche é vendido em combo."
+          ]
+        },
+        {
+          "p": "Assim o pedido chega na cozinha com o nome do lanche e as escolhas escritas, igual em todo pedido. Para montar combos sem perder margem, veja o guia de [combo para hamburgueria](/guia/combo-para-hamburgueria)."
+        }
+      ]
+    },
+    {
+      "h2": "Balcão, mesa e delivery na mesma fila da cozinha",
+      "blocks": [
+        {
+          "p": "A chapa não precisa saber de onde veio o pedido. Precisa saber o que fazer e em que ordem. Por isso, o melhor arranjo para a lanchonete é uma fila só, por ordem de chegada, com a etiqueta do canal para quem vai entregar:"
+        },
+        {
+          "ol": [
+            "O caixa lança o pedido do balcão no PDV.",
+            "O garçom lança o da mesa na comanda, ou o cliente pede pelo QR Code da mesa.",
+            "O pedido de delivery e de retirada chega pelo cardápio online e é aceito no painel.",
+            "Tudo cai na mesma tela da cozinha, com o número do pedido, a mesa ou o tipo (balcão, delivery, retirada) e o tempo de espera.",
+            "A cozinha marca como pronto, e o balcão chama o cliente ou despacha a entrega."
+          ]
+        },
+        {
+          "img": "/images/guias/sistema-para-lanchonete-2.jpg",
+          "alt": "Diagrama do sistema para lanchonete: balcão, mesa, totem e delivery entram na mesma fila da cozinha, com o tempo de espera em cores, e a ficha técnica do X-salada com custo de R$ 9,89 e sobra de R$ 16,11",
+          "caption": "Sistema para lanchonete: uma fila só na cozinha e o custo de cada lanche (valores de exemplo)"
+        },
+        {
+          "p": "Quem prefere papel pode imprimir o pedido numa impressora térmica; o guia de [impressora para pedidos](/guia/impressora-termica-para-pedidos) explica qual comprar. Para encurtar a fila do balcão no pico, veja as saídas em [como reduzir fila na lanchonete](/guia/como-reduzir-fila-na-lanchonete)."
+        }
+      ]
+    },
+    {
+      "h2": "Delivery próprio e retirada: o pedido que não paga comissão",
+      "blocks": [
+        {
+          "p": "Na mesma pesquisa da Abrasel com a 99Food, 86% dos que fazem delivery recebem pedidos por aplicativos, e os apps respondem em média por 58% das vendas de delivery. O aplicativo traz cliente novo, mas cada pedido que chega pelo seu próprio link custa menos."
+        },
+        {
+          "p": "Um caminho simples para a lanchonete de bairro:"
+        },
+        {
+          "ul": [
+            "Divulgue o link do cardápio na sacola, no Instagram e no status do WhatsApp.",
+            "Defina as regiões de entrega com a taxa de cada uma e ofereça retirada no balcão.",
+            "Aceite pedido agendado para quem quer o lanche pronto às 19h30, sem fila.",
+            "Use cupom só para quem compra pelo link, para trazer o cliente do app aos poucos."
+          ]
+        },
+        {
+          "p": "As contas da taxa e da comissão estão nos guias de [delivery próprio sem comissão](/guia/delivery-proprio-sem-comissao) e de [como calcular a taxa de entrega](/guia/como-calcular-taxa-de-entrega)."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar a lanchonete no Mostralo",
+      "blocks": [
+        {
+          "p": "No Mostralo, o mesmo cadastro de produtos serve para o balcão, as mesas, o totem e o cardápio online. O passo a passo:"
+        },
+        {
+          "ol": [
+            "**Cadastre os lanches em Produtos,** com foto, preço e categoria. Na seção Código e custo, preencha o **Preço de custo** da ficha técnica: o painel mostra a margem e o lucro por unidade, e só a equipe vê. Ligue **Mostrar como atalho no PDV** nos lanches que mais saem.",
+            "**Crie os grupos de adicionais** (ponto da carne, tirar ingrediente, extras pagos) com obrigatório, mínimo e máximo de escolhas, e ligue cada grupo aos lanches certos. Os adicionais aparecem no cardápio online e no totem.",
+            "**Ligue os canais em Minha Loja:** PDV/Balcão, Mesa e Totem têm cada um a sua chave, conforme o seu plano.",
+            "**Configure a entrega:** regiões no mapa com a taxa de cada uma, retirada no balcão com o tempo de preparo e, se quiser, pedidos agendados.",
+            "**Abra a Cozinha (KDS)** num tablet ou computador perto da chapa. Os itens de mesa, balcão, delivery e retirada aparecem juntos, com adicionais e observações, e o tempo de espera muda de cor aos 5, 10 e 15 minutos.",
+            "**Use as Comandas para as mesas:** o garçom lança os itens com observação, acompanha se estão prontos e fecha a conta com taxa de serviço, desconto e troco.",
+            "**Abra e feche o caixa no PDV,** com sangria registrada. No fim da noite, veja em Relatórios e na Gestão Financeira, aba Por Canal, quanto entrou pelo balcão, pela mesa, pelo totem e pelos pedidos online."
+          ]
+        },
+        {
+          "tip": "Se o balcão vende muito adicional pago, cadastre os mais pedidos também como produto (por exemplo, Bacon extra) para lançar com um toque no PDV e na comanda. Para a rotina do caixa, veja [abertura e fechamento de caixa](/guia/abertura-e-fechamento-de-caixa) e a página da [hamburgueria no Mostralo](/nicho-hamburguerias)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: o sistema para lanchonete que junta balcão, mesa, cozinha e delivery",
+    "p": [
+      "Com o Mostralo, sua lanchonete tem um cardápio online com o seu endereço, PDV no balcão, comandas nas mesas, totem e tela de cozinha usando o mesmo cadastro de produtos. Os pedidos do seu link não pagam comissão por pedido (receber online pelo Mostralo tem taxa à parte) e o custo de cada lanche fica à vista no cadastro. A gente deixa tudo pronto para você, com garantia de 7 dias."
+    ],
+    "bullets": [
+      "PDV com atalhos, comandas por mesa e caixa com sangria e fechamento",
+      "Cardápio online e totem com adicionais obrigatórios e limite de escolhas",
+      "Tela de cozinha com mesa, balcão, delivery e retirada na mesma fila",
+      "Preço de custo com margem por produto e relatórios por canal"
+    ]
+  },
+  "faq": [
+    [
+      "Qual o melhor sistema para lanchonete pequena?",
+      "O que junta o caixa do balcão, as mesas e o delivery num lugar só, tem adicionais com limite de escolhas, uma fila única para a cozinha e mostra o custo de cada lanche. Para lanchonete pequena, também pesa ser simples de usar no pico e não cobrar comissão por pedido no seu próprio cardápio."
+    ],
+    [
+      "Preciso de tela de cozinha ou a impressora resolve?",
+      "As duas funcionam. A impressora térmica é barata e conhecida da equipe. A tela de cozinha mostra a fila em ordem de chegada e o tempo de espera de cada pedido, e não gasta papel. Muitas lanchonetes começam pela impressora e passam para a tela quando o volume cresce."
+    ],
+    [
+      "Como calcular o custo de um lanche?",
+      "Monte a ficha técnica: liste cada ingrediente com a quantidade usada e o preço por quilo ou por unidade, some e inclua embalagem. No exemplo do guia, o X-salada custa R$ 9,89 e, vendido a R$ 26, deixa R$ 16,11, ou 62% do preço."
+    ],
+    [
+      "Como evitar erro no pedido com adicionais?",
+      "Troque o texto livre por escolhas prontas: grupo obrigatório para o ponto da carne, grupo de tirar ingrediente a R$ 0 e extras pagos com limite de escolhas. O pedido chega na cozinha com tudo escrito, sempre do mesmo jeito."
+    ],
+    [
+      "O Mostralo cobra comissão por pedido de delivery?",
+      "Não. Os pedidos do seu cardápio online não pagam comissão por pedido. Só existe taxa se você escolher receber o pagamento online pelo Mostralo."
+    ]
+  ],
+  "sources": [
+    [
+      "Meio & Mensagem: delivery cresce, mas restaurantes ainda enfrentam gargalos (pesquisa Abrasel e 99Food, 15/09/2026)",
+      "https://www.meioemensagem.com.br/marketing/delivery-cresce-mas-restaurantes-ainda-enfrentam-gargalos"
+    ],
+    [
+      "ES Hoje: só 42% dos bares e restaurantes tiveram lucro em julho, aponta Abrasel (15/09/2026)",
+      "https://eshoje.com.br/economia/2026/09/42-dos-bares-restaurantes/"
+    ],
+    [
+      "InfoMoney: Dia do Hambúrguer, preço ficou mais caro (dados Neogrid, 28/05/2026)",
+      "https://www.infomoney.com.br/consumo/dia-do-hamburguer-preco-ficou-mais-caro/"
+    ]
+  ],
+  "related": [
+    "pdv-integrado-ao-delivery",
+    "como-reduzir-fila-na-lanchonete",
+    "combo-para-hamburgueria",
+    "comanda-digital-para-bar",
+    "delivery-proprio-sem-comissao",
+    "abertura-e-fechamento-de-caixa"
+  ]
+}

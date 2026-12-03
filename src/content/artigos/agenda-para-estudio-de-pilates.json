@@ -1,0 +1,434 @@
+{
+  "slug": "agenda-para-estudio-de-pilates",
+  "title": "Agenda para estúdio de pilates e personal trainer",
+  "h1": "Agenda para estúdio de pilates: aula fixa toda semana, reposição com regra e nenhum horário encavalado",
+  "description": "Agenda para estúdio de pilates e personal: quantos alunos fixos cabem, aula fixa 2 vezes por semana, reposição de falta, aula experimental e deslocamento.",
+  "excerpt": "Como montar a agenda do estúdio de pilates e do personal trainer: a conta dos horários fixos, a série de cada aluno, a regra de reposição, a aula experimental e o tempo de deslocamento.",
+  "date": "2026-12-03",
+  "readMinutes": 10,
+  "category": "Por segmento",
+  "keywords": [
+    "agenda para estúdio de pilates",
+    "sistema para estúdio de pilates",
+    "agenda para personal trainer",
+    "aula fixa de pilates",
+    "reposição de aula de pilates",
+    "aula experimental de pilates"
+  ],
+  "image": "/images/guias/agenda-para-estudio-de-pilates.jpg",
+  "imageAlt": "Instrutora de pilates ao lado de um aparelho reformer no estúdio, conferindo a agenda da semana no celular",
+  "audio": {
+    "src": "/audio/guias/agenda-para-estudio-de-pilates.mp3",
+    "duration": 752.64,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 44.19,
+        "target": "s1"
+      },
+      {
+        "t": 134.7,
+        "target": "s2"
+      },
+      {
+        "t": 208.89,
+        "target": "s3"
+      },
+      {
+        "t": 306.41,
+        "target": "s4"
+      },
+      {
+        "t": 376.16,
+        "target": "s5"
+      },
+      {
+        "t": 474.43,
+        "target": "s6"
+      },
+      {
+        "t": 552.98,
+        "target": "s7"
+      },
+      {
+        "t": 616.89,
+        "target": "s8"
+      },
+      {
+        "t": 699.44,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "A agenda para estúdio de pilates funciona quando cada aluno tem a aula fixa marcada como série semanal, sobra uma parte da semana livre para reposição e aula experimental, e a regra de falta está escrita antes da primeira aula. Assim o instrutor sabe quanto da semana já está vendido e o aluno remarca sozinho, dentro do prazo, sem pegar o horário de ninguém.",
+    "Neste guia você vê a conta de quantos alunos fixos cabem na semana, como marcar o aluno de duas vezes por semana de uma vez, a regra de reposição que segura a agenda, como o personal trainer coloca o deslocamento entre um aluno e outro e como configurar tudo no [Mostralo](/funcionalidades)."
+  ],
+  "sections": [
+    {
+      "h2": "Por que a agenda do estúdio de pilates vira bagunça",
+      "blocks": [
+        {
+          "p": "A procura cresceu rápido: os check-ins de pilates na Wellhub subiram 141% entre 2022 e 2024, segundo dados da empresa publicados pelo O Hoje em setembro de 2026. Mais aluno com a mesma agenda no papel ou no WhatsApp quer dizer mais horário encavalado. Os problemas se repetem em quase todo estúdio:"
+        },
+        {
+          "table": {
+            "head": [
+              "Situação",
+              "O que acontece sem agenda",
+              "O que resolve"
+            ],
+            "rows": [
+              [
+                "Aluno fixo de duas vezes por semana",
+                "O combinado fica na memória do instrutor",
+                "Série semanal na agenda, visível para todos"
+              ],
+              [
+                "Falta com aviso",
+                "A reposição é marcada por mensagem e esquecida",
+                "Aluno remarca sozinho pelo link, dentro do prazo"
+              ],
+              [
+                "Falta sem aviso",
+                "Discussão sobre repor ou não",
+                "Regra escrita antes da primeira aula"
+              ],
+              [
+                "Aula experimental",
+                "Entra no meio de um horário fixo",
+                "Vagas livres reservadas para ela"
+              ],
+              [
+                "Feriado e férias do instrutor",
+                "Aluno aparece com o estúdio fechado",
+                "Bloqueio na agenda e datas puladas na série"
+              ],
+              [
+                "Personal que atende em casa",
+                "Dois alunos marcados sem tempo de chegar",
+                "Intervalo de deslocamento depois de cada aula"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Se você atende pelo WhatsApp e quer resposta automática para quem pergunta horário e plano fora do expediente, o guia de [WhatsApp para academia](https://siva.ia.br/guia/whatsapp-para-academia) mostra como fazer. Aqui o foco é a agenda."
+        }
+      ]
+    },
+    {
+      "h2": "Aula individual, dupla ou turma: o que cabe numa agenda online",
+      "blocks": [
+        {
+          "p": "Antes de escolher sistema, defina o formato do estúdio. A agenda online por profissional funciona assim: cada instrutor tem os próprios horários e cada horário recebe um aluno. Isso encaixa direto em três formatos e pede adaptação em um:"
+        },
+        {
+          "table": {
+            "head": [
+              "Formato",
+              "Alunos por horário",
+              "Como fica na agenda"
+            ],
+            "rows": [
+              [
+                "Personal trainer",
+                "1",
+                "Cada aula é um agendamento do aluno"
+              ],
+              [
+                "Pilates individual",
+                "1",
+                "Cada aula é um agendamento, com série semanal"
+              ],
+              [
+                "Aula experimental e avaliação",
+                "1",
+                "Serviço próprio, com duração e regra própria"
+              ],
+              [
+                "Turma de 2 a 4 alunos no mesmo horário",
+                "2 a 4",
+                "A grade das turmas fica fora da agenda online"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "No Mostralo, cada horário de um instrutor aceita um agendamento: não há vagas por turma no mesmo horário. Para o estúdio que trabalha com turma, o caminho é manter a grade das turmas na recepção e usar a agenda online para o que muda toda semana: aula experimental, avaliação, aula individual e personal. Quem atende um aluno por vez coloca a semana inteira no sistema."
+        }
+      ]
+    },
+    {
+      "h2": "A conta da semana: quantos alunos fixos cabem",
+      "blocks": [
+        {
+          "p": "Agenda cheia só de alunos fixos parece ótimo até a primeira falta: não sobra horário para repor e o aluno sente que pagou e não usou. Faça a conta antes de vender plano novo."
+        },
+        {
+          "p": "Exemplo: uma instrutora atende das 7h às 12h e das 16h às 20h, de segunda a sexta. São 9 horas por dia. Com aula de 50 minutos e 10 minutos de intervalo para trocar o aluno e higienizar o aparelho, cada horário ocupa 1 hora."
+        },
+        {
+          "table": {
+            "head": [
+              "Item",
+              "Conta",
+              "Resultado"
+            ],
+            "rows": [
+              [
+                "Horários por dia",
+                "5 de manhã + 4 à tarde",
+                "9 horários"
+              ],
+              [
+                "Horários por semana",
+                "9 x 5 dias",
+                "45 horários"
+              ],
+              [
+                "Alunos fixos de 2 vezes por semana",
+                "18 alunos x 2 aulas",
+                "36 horários, 80% da semana"
+              ],
+              [
+                "Horários livres",
+                "45 - 36",
+                "9 horários, 20% da semana"
+              ],
+              [
+                "Reposições esperadas",
+                "36 aulas x 10% de faltas",
+                "cerca de 4 por semana"
+              ],
+              [
+                "Sobra para aula experimental",
+                "9 - 4",
+                "5 horários por semana"
+              ],
+              [
+                "Faturamento dos fixos (valor de exemplo)",
+                "18 x R$ 360 por mês",
+                "R$ 6.480 por mês"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Com 22 alunos fixos a semana ficaria com 44 de 45 horários ocupados: cada falta viraria uma reposição sem lugar. Por isso, deixe pelo menos um quinto da semana livre e só abra plano novo quando a conta mostrar espaço."
+        },
+        {
+          "tip": "Espalhe as vagas livres pela semana. Se todas ficarem na sexta à tarde, o aluno que faltou na segunda não tem onde repor, e a aula experimental cai no pior horário para quem trabalha."
+        }
+      ]
+    },
+    {
+      "h2": "Aula fixa toda semana: marcar a série de cada aluno",
+      "blocks": [
+        {
+          "p": "O aluno de duas vezes por semana tem duas séries: uma na terça às 7h e outra na quinta às 7h, por exemplo. Marcar as duas de uma vez tira o combinado da cabeça do instrutor e coloca na agenda, onde a recepção e o próprio aluno enxergam."
+        },
+        {
+          "ol": [
+            "Crie o agendamento da primeira terça com o serviço, a instrutora e o aluno.",
+            "Ligue a repetição semanal e escolha 12 semanas, cerca de três meses de aula.",
+            "Confira as datas: feriado bloqueado ou horário já ocupado aparece como pulado.",
+            "Repita para a quinta. São 24 aulas marcadas em dois cadastros.",
+            "Na semana 11, combine a renovação e marque a próxima série."
+          ]
+        },
+        {
+          "img": "/images/guias/agenda-para-estudio-de-pilates-2.jpg",
+          "alt": "Diagrama da agenda para estúdio de pilates: aula fixa em série semanal, vagas livres para reposição e aula experimental e a conta de 45 horários na semana",
+          "caption": "Agenda para estúdio de pilates: 80% da semana em séries fixas, 20% livre para reposição e aula experimental."
+        },
+        {
+          "p": "Quando o aluno sai do estúdio, cancele a reserva a partir da qual ele não vem mais com a opção de cancelar esta e as próximas da série; as aulas anteriores ficam no histórico. O passo a passo completo está no guia de [agendamento recorrente para cliente fixo](/guia/agendamento-recorrente-cliente-fixo)."
+        }
+      ]
+    },
+    {
+      "h2": "Falta e reposição de aula: a regra que segura a agenda",
+      "blocks": [
+        {
+          "p": "Reposição sem regra vira o maior problema do estúdio: aluno repõe aula de dois meses atrás, no sábado, no horário de outro. Uma regra curta, enviada antes da primeira aula, resolve quase tudo:"
+        },
+        {
+          "ul": [
+            "**Aviso com antecedência:** falta avisada até 24 horas antes dá direito a reposição.",
+            "**Prazo para repor:** a reposição acontece em até 30 dias, nos horários livres.",
+            "**Falta sem aviso:** a aula conta como dada e não é reposta.",
+            "**Feriado e folga do estúdio:** a aula é reposta sempre, porque a falta foi do estúdio."
+          ]
+        },
+        {
+          "p": "Na agenda, o prazo de aviso é o limite para cancelar. Dentro dele, o aluno abre o link do agendamento e escolhe reagendar: o horário antigo só é liberado depois que o novo é confirmado, então ninguém fica sem aula por engano. Passou do limite, o botão some e a regra vale sozinha. O lembrete no WhatsApp algumas horas antes de cada aula diminui o esquecimento."
+        },
+        {
+          "templates": [
+            {
+              "title": "Regra de falta e reposição",
+              "text": "Oi, [nome]! Seja bem-vinda ao estúdio. Suas aulas fixas são [dias] às [horário]. Se precisar faltar, avise até 24 horas antes pelo link do agendamento ou por aqui, e a aula pode ser reposta em até 30 dias nos horários livres. Falta sem aviso conta como aula dada. Feriados e folgas do estúdio são sempre repostos. Qualquer dúvida, estou aqui."
+            },
+            {
+              "title": "Confirmação da aula experimental",
+              "text": "Oi, [nome]! Sua aula experimental está marcada para [data] às [horário] com [instrutora]. Venha com roupa confortável e meia antiderrapante, e chegue 10 minutos antes para conversarmos sobre sua saúde e seus objetivos. Se precisar remarcar, use o link do agendamento."
+            },
+            {
+              "title": "Renovação da aula fixa",
+              "text": "Oi, [nome]! Sua sequência de aulas de [dias] às [horário] termina em [data]. Quer que eu mantenha os mesmos horários pelos próximos três meses?"
+            }
+          ]
+        },
+        {
+          "tip": "A regra vale quando o aluno conhece antes de contratar. O Código de Defesa do Consumidor exige informação clara (art. 6º, III) e diz que cláusula que o consumidor não pôde conhecer antes não o obriga (art. 46). Este guia é informativo e não substitui um advogado."
+        }
+      ]
+    },
+    {
+      "h2": "Personal trainer: agenda com tempo de deslocamento",
+      "blocks": [
+        {
+          "p": "O personal que atende em casa, no condomínio ou na academia do cliente perde dinheiro quando a agenda ignora o trajeto: um aluno marca às 7h logo depois da aula das 6h do outro lado do bairro. A saída é colocar o deslocamento no serviço como intervalo depois da aula."
+        },
+        {
+          "table": {
+            "head": [
+              "Serviço",
+              "Duração",
+              "Intervalo depois",
+              "Horário ocupado"
+            ],
+            "rows": [
+              [
+                "Aula em domicílio",
+                "60 min",
+                "30 min",
+                "1h30"
+              ],
+              [
+                "Aula no estúdio",
+                "60 min",
+                "10 min",
+                "1h10"
+              ],
+              [
+                "Avaliação inicial",
+                "40 min",
+                "20 min",
+                "1 hora"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Exemplo: das 6h às 12h, com aulas em domicílio, cabem 4 alunos, às 6h, 7h30, 9h e 10h30. Das 16h às 21h cabem mais 3, às 16h, 17h30 e 19h. São 7 aulas por dia sem correria e sem atraso em cadeia. O intervalo entra no cálculo dos horários oferecidos ao aluno, então ele nunca vê um horário que você não consegue cumprir."
+        },
+        {
+          "p": "Férias, congresso e consulta médica viram bloqueio na agenda: o horário some para quem marca e a série do aluno mostra a data como pulada."
+        }
+      ]
+    },
+    {
+      "h2": "Quem pode dar aula e o que mostrar na página",
+      "blocks": [
+        {
+          "p": "Em julho de 2026, a 13ª Turma do Tribunal Regional Federal da 1ª Região decidiu que o pilates não é atividade exclusiva de profissional de educação física: fisioterapeutas também podem dar aula. A decisão anulou trechos das Resoluções 73/2004 e 201/2010 do Confef e tem eficácia nacional (processo 0012358-55.2016.4.01.3400, noticiado pelo Migalhas)."
+        },
+        {
+          "p": "Já o personal trainer trabalha com atividade de educação física, que a Lei 9.696 de 1998 reserva aos profissionais registrados no Conselho Regional de Educação Física. Na página de agendamento, mostre quem é cada instrutor e o registro no conselho dele, no campo de especialidade, como Fisioterapeuta, Crefito seguido do número, ou Personal trainer, Cref seguido do número."
+        },
+        {
+          "tip": "A agenda online marca o horário; ela não substitui a avaliação. Faça a conversa de saúde e a avaliação no estúdio, na primeira aula, e guarde a ficha do aluno com cuidado. Conferir o que o seu conselho exige é sua responsabilidade; este guia é informativo."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar a agenda do estúdio de pilates no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Cadastre cada instrutor com a especialidade e o registro no conselho, os horários de cada dia da semana, o intervalo de almoço e as folgas.",
+            "Crie os serviços: aula de pilates, aula experimental, avaliação, aula em domicílio. Cada um com duração, intervalo depois da aula e lista de quem faz.",
+            "Em cada aluno fixo, marque a primeira aula e ligue a repetição semanal por até 12 semanas; para duas vezes por semana, faça duas séries.",
+            "Defina o limite para cancelar, por exemplo 24 horas, para o aluno remarcar sozinho só dentro do prazo.",
+            "Ligue a confirmação e o lembrete no WhatsApp, de 1 a 48 horas antes da aula.",
+            "Se a aula experimental for paga, ligue o sinal pelo Pix nesse serviço para segurar o horário.",
+            "Bloqueie feriados e férias com antecedência e use [etiquetas de clientes](/guia/etiquetas-de-clientes) para separar o plano de cada aluno, como duas vezes por semana ou três vezes por semana."
+          ]
+        },
+        {
+          "p": "Para ver como outros negócios de agenda organizam a semana, leia o guia de [agenda para clínica de estética](/guia/agenda-para-clinica-de-estetica) ou veja todos os artigos de [agendamento](/conteudos/categoria/agendamento)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: a agenda do estúdio de pilates que guarda a aula fixa de cada aluno",
+    "p": [
+      "Com o Mostralo, cada instrutor tem a própria agenda, cada aluno fixo vira uma série semanal e quem precisa faltar remarca sozinho pelo link, dentro do prazo que você definiu. O lembrete sai no WhatsApp antes de cada aula e a aula experimental tem horário próprio. A gente deixa tudo pronto para você. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Agenda por instrutor, com horários, intervalo, folgas e bloqueios",
+      "Aula fixa em série semanal, com cancelamento desta e das próximas",
+      "Aluno remarca e cancela pelo link, só dentro do limite que você definiu",
+      "Confirmação, lembrete no WhatsApp, sinal pelo Pix e pedido de avaliação no Google"
+    ]
+  },
+  "faq": [
+    [
+      "Qual a melhor agenda para estúdio de pilates?",
+      "Uma em que cada instrutor tem a própria agenda, cada aluno fixo fica marcado como série semanal, o aluno remarca sozinho dentro de um prazo e sobra parte da semana livre para reposição e aula experimental."
+    ],
+    [
+      "Quantos alunos fixos cabem na agenda do estúdio?",
+      "Conte os horários da semana e deixe pelo menos 20% livres. Com 45 horários por semana, cabem cerca de 18 alunos de duas vezes por semana, o que deixa 9 horários para reposição e aula experimental."
+    ],
+    [
+      "Como marcar o aluno que vem duas vezes por semana?",
+      "Faça duas séries semanais, uma para cada dia, com até 12 semanas cada. Quando a série estiver perto do fim, combine a renovação e marque a próxima."
+    ],
+    [
+      "Como funciona a reposição de aula de pilates?",
+      "Cada estúdio define a regra. A mais comum é repor a falta avisada com 24 horas de antecedência em até 30 dias, nos horários livres, e não repor a falta sem aviso. Escreva a regra e envie antes da primeira aula."
+    ],
+    [
+      "O Mostralo marca turma de pilates com vários alunos no mesmo horário?",
+      "Não. Cada horário de um instrutor recebe um agendamento. Estúdios de turma usam a agenda para aula experimental, avaliação e aula individual, e mantêm a grade das turmas na recepção."
+    ],
+    [
+      "Fisioterapeuta pode dar aula de pilates?",
+      "Sim. Em 2026, o TRF da 1ª Região decidiu, com eficácia nacional, que o pilates não é exclusivo de profissional de educação física e que fisioterapeutas também podem dar aula."
+    ]
+  ],
+  "sources": [
+    [
+      "O Hoje — Pilates vira febre no Brasil, com crescimento de 141% em dois anos (03/09/2026)",
+      "https://ohoje.com/2026/09/03/pilates-vira-febre-entre-jovens-no-brasil-com-aulas-coletivas-e-crescimento-de-141-em-dois-anos/"
+    ],
+    [
+      "Migalhas — Pilates não é atividade privativa de educador físico, decide TRF-1 (10/07/2026)",
+      "https://www.migalhas.com.br/quentes/460096/pilates-nao-e-atividade-privativa-de-educador-fisico-decide-trf-1"
+    ],
+    [
+      "Câmara dos Deputados — Lei nº 9.696, de 1º de setembro de 1998 (texto atualizado)",
+      "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9696-1-setembro-1998-374623-normaatualizada-pl.html"
+    ],
+    [
+      "Planalto — Código de Defesa do Consumidor, Lei nº 8.078/1990",
+      "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+    ]
+  ],
+  "related": [
+    "agendamento-recorrente-cliente-fixo",
+    "agenda-para-clinica-de-estetica",
+    "etiquetas-de-clientes",
+    "agenda-para-salao-de-beleza",
+    "pesquisa-de-satisfacao-do-cliente",
+    "como-conseguir-avaliacoes-no-google"
+  ]
+}

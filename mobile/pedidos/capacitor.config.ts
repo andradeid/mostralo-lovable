@@ -7,7 +7,7 @@ const host = new URL(url).hostname;
 
 const config: CapacitorConfig = {
   appId: 'br.com.mostralo.pedidos',
-  appName: 'Mostralo Pedidos',
+  appName: 'Mostralo',
   webDir: 'www',
   server: { url, allowNavigation: [host, 'mostralo.com.br', '*.mostralo.com.br', '*.mostralo.pages.dev'], errorPath: 'index.html' },
   android: { allowMixedContent: false, adjustMarginsForEdgeToEdge: 'force' } as CapacitorConfig['android'],

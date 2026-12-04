@@ -2,16 +2,18 @@ import { lazy, Suspense, useEffect, useState } from 'react';
 import { CalendarDays, Loader2, LogOut, Package, Printer, ShoppingBag } from 'lucide-react';
 import { useAuth } from '@/hooks/use-auth';
 import { useStoreAccess } from '@/hooks/useStoreAccess';
-import { isNativeApp, nativePlugin } from '@/lib/thermal/nativeBridge';
+import { isNativeApp } from '@/lib/thermal/nativeBridge';
 import { supabase } from '@/integrations/supabase/client';
-import { loadPrintSettings, remoteLog, syncPrinterToService, WEB_VERSION } from '@/lib/thermal/nativePrinter';
+import { loadPrintSettings, remoteLog, WEB_VERSION } from '@/lib/thermal/nativePrinter';
 import { NativePrinterSettings } from '@/components/app/NativePrinterSettings';
 import { AppProductsTab } from '@/components/app/AppProductsTab';
 import { APP_OPEN_PRINTER_EVENT } from '@/components/admin/orders/MobileAdminNav';
 import { useAppAutoAcceptPrinter } from '@/hooks/useAppAutoAcceptPrinter';
 import { LOW_BATTERY, useAppBatteryWatch } from '@/hooks/useAppBatteryWatch';
 
-import { useModuleEnabled } from '@/hooks/useModuleEnabled';
+import { useQuery } from '@tanstack/react-query';
+import { isModuleEnabled, loadStoreModuleAccess } from '@/lib/modules/storeModuleAccess';
+import { useAppBackgroundService } from '@/hooks/useAppBackgroundService';
 import { useNewBookingAlert } from '@/hooks/useNewBookingAlert';
 import { AttendantPermissionGate } from '@/components/admin/AttendantPermissionGate';
 
@@ -34,8 +36,16 @@ export default function AppPedidosPage() {
   useAppAutoAcceptPrinter(storeId);
   const battery = useAppBatteryWatch();
   const lowBattery = !!battery && !battery.charging && battery.level <= LOW_BATTERY;
-  const bookingOn = useModuleEnabled('booking');
-  const ordersModule = useModuleEnabled('order_management');
+  // Módulos da loja: espera carregar para não mostrar a aba errada por um instante
+  const modulesQ = useQuery({
+    queryKey: ['app-modules', storeId],
+    queryFn: () => loadStoreModuleAccess(supabase as never, storeId as string),
+    enabled: !!storeId,
+    staleTime: 5 * 60_000,
+  });
+  const modulesReady = !storeId || !!modulesQ.data || modulesQ.isError;
+  const bookingOn = !!modulesQ.data && isModuleEnabled(modulesQ.data, 'booking');
+  const ordersModule = !!modulesQ.data && isModuleEnabled(modulesQ.data, 'order_management');
   // Loja sem agenda continua como sempre foi (pedidos); com agenda e sem pedidos, só a agenda.
   const ordersOn = ordersModule || !bookingOn;
   const tabs = TABS.filter((x) => (x.needs === 'booking' ? bookingOn : ordersOn));
@@ -44,36 +54,7 @@ export default function AppPedidosPage() {
     : ordersOn ? (native && !loadPrintSettings().printer ? 'printer' : 'orders') : 'agenda';
   const setTab = (x: Tab) => setPicked(x);
   useNewBookingAlert({ storeId, enabled: bookingOn });
-
-  // Segundo plano: liga o serviço que mantém o app recebendo pedidos com a tela desligada
-  useEffect(() => {
-    if (!native || !storeId) return;
-    const svc = () => nativePlugin('PedidosService');
-    // O Android só deixa ligar com o app na tela: tenta agora e de novo quando ele voltar a aparecer
-    const startSvc = () => Promise.resolve().then(() => svc().start({ store: storeName ?? '' }))
-      .then(() => remoteLog(`Segundo plano ligado · ${storeName ?? storeId}`, 'app'))
-      .catch(e => remoteLog(`Segundo plano: ${e instanceof Error ? e.message : String(e)}`, 'app'));
-    if (!document.hidden) void startSvc();
-    const onVis = () => { if (!document.hidden) void startSvc(); };
-    document.addEventListener('visibilitychange', onVis);
-    // App fechado: o serviço confere sozinho com uma chave deste celular (uma por loja)
-    (async () => {
-      const k = `mostralo-app-device-key:${storeId}`;
-      let key: string | null = null;
-      try { key = localStorage.getItem(k); } catch { /* */ }
-      if (!key) {
-        const { data, error } = await supabase.rpc('app_register_device' as never, { p_store_id: storeId, p_label: navigator.userAgent.slice(0, 120) } as never);
-        if (error || !data) { remoteLog(`Registro do celular falhou: ${error?.message ?? 'sem chave'}`, 'app'); return; }
-        key = String(data);
-        try { localStorage.setItem(k, key); } catch { /* */ }
-        remoteLog('Celular registrado para receber com o app fechado', 'app');
-      }
-      const sb = supabase as unknown as { supabaseUrl?: string; supabaseKey?: string };
-      await svc().configure({ url: sb.supabaseUrl, anonKey: sb.supabaseKey, deviceKey: key, store: storeName ?? '' });
-      syncPrinterToService();
-    })().catch(e => remoteLog(`Configurar app fechado: ${e instanceof Error ? e.message : String(e)}`, 'app'));
-    return () => document.removeEventListener('visibilitychange', onVis);
-  }, [native, storeId, storeName]);
+  useAppBackgroundService({ storeId, storeName, mode: !modulesReady ? null : bookingOn ? (ordersModule ? 'both' : 'agenda') : 'orders' });
 
   // Diagnóstico: registra que o app abriu e qual versão do site carregou
   useEffect(() => {
@@ -111,7 +92,7 @@ export default function AppPedidosPage() {
           Bateria em {Math.round(battery!.level * 100)}%: coloque o celular para carregar, senão o app para de receber pedidos.
         </div>
       )}
-      {tabs.length > 1 && (
+      {modulesReady && tabs.length > 1 && (
         <nav className="sticky top-[calc(env(safe-area-inset-top)+64px)] z-20 grid gap-2 bg-background px-3 py-2 shadow-sm" style={{ gridTemplateColumns: `repeat(${tabs.length}, minmax(0, 1fr))` }}>
           {tabs.map(({ id, label, Icon }) => (
             <button key={id} type="button" onClick={() => setTab(id)} className={`flex min-h-11 items-center justify-center gap-1.5 rounded-lg text-sm font-bold ${tab === id ? 'bg-foreground text-background' : 'border'}`}>
@@ -121,6 +102,9 @@ export default function AppPedidosPage() {
         </nav>
       )}
 
+      {!modulesReady && (
+        <div className="flex justify-center py-16"><Loader2 className="h-6 w-6 animate-spin text-primary" /></div>
+      )}
       {bookingOn && tab === 'agenda' && (
         <div className="p-2 sm:p-4">
           <Suspense fallback={<div className="flex justify-center py-16"><Loader2 className="h-6 w-6 animate-spin text-primary" /></div>}>
@@ -128,7 +112,7 @@ export default function AppPedidosPage() {
           </Suspense>
         </div>
       )}
-      {ordersOn && (
+      {modulesReady && ordersOn && (
         <div className={tab === 'orders' ? 'p-2 sm:p-4' : 'hidden'}>
           <AttendantPermissionGate permissionKey="pedidos_delivery" fallback={<p className="p-6 text-center text-sm text-muted-foreground">Seu acesso não inclui os pedidos. Fale com o dono da loja.</p>}>
             <Suspense fallback={<div className="flex justify-center py-16"><Loader2 className="h-6 w-6 animate-spin text-primary" /></div>}>
@@ -137,12 +121,12 @@ export default function AppPedidosPage() {
           </AttendantPermissionGate>
         </div>
       )}
-      {tab === 'products' && (
+      {modulesReady && tab === 'products' && (
         <div className="p-3 sm:p-4">
           <AppProductsTab storeId={storeId} />
         </div>
       )}
-      {tab === 'printer' && (
+      {modulesReady && tab === 'printer' && (
         <div className="p-4">
           {native
             ? <NativePrinterSettings storeName={storeName ?? 'Loja'} />

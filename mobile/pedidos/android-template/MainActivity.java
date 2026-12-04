@@ -16,6 +16,8 @@ public class MainActivity extends BridgeActivity {
     static volatile boolean alive = false;
     /** Quando o app foi fechado (o serviço procura pedidos a partir daí). */
     static volatile long closedAt = 0;
+    /** App na tela (a página mesma avisa agendamentos; fora da tela quem avisa é o serviço). */
+    static volatile boolean visible = false;
     private static WeakReference<MainActivity> current = new WeakReference<>(null);
 
     /** O serviço "cutuca" a página para conferir pedidos (script vindo do nativo roda mesmo com os relógios dela segurados). */
@@ -75,6 +77,7 @@ public class MainActivity extends BridgeActivity {
     @Override
     public void onResume() {
         super.onResume();
+        visible = true;
         try {
             String store = getSharedPreferences(PedidosService.PREFS, MODE_PRIVATE).getString("store", "");
             Intent i = new Intent(this, PedidosService.class);
@@ -88,6 +91,7 @@ public class MainActivity extends BridgeActivity {
     @Override
     public void onPause() {
         super.onPause();
+        visible = false;
         keepWebViewRunning();
     }
 
@@ -100,6 +104,7 @@ public class MainActivity extends BridgeActivity {
     @Override
     public void onDestroy() {
         alive = false;
+        visible = false;
         closedAt = System.currentTimeMillis();
         super.onDestroy();
     }

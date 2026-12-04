@@ -42,6 +42,8 @@ public class PedidosServicePlugin extends Plugin {
             .putString("anon", call.getString("anonKey"))
             .putString("key", call.getString("deviceKey"))
             .putString("store", call.getString("store", ""))
+            // orders | agenda | both: o que o serviço confere com o app fechado
+            .putString("mode", call.getString("mode", "orders"))
             .apply();
         call.resolve();
     }

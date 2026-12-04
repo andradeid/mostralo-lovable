@@ -36,10 +36,13 @@ import org.json.JSONObject;
  * aviso fixo na barra + CPU acordada, para a página continuar recebendo e imprimindo pedidos.
  * Com o app FECHADO (página morta), confere sozinho a cada 10 s pela função app_device_new_orders:
  * pedido novo toca o alarme e reabre o app, que imprime os pedidos que chegaram enquanto estava fechado.
+ * Agenda (desde 1.0.22): a cada 30 s confere agendamentos novos e cancelados (app_device_new_bookings) e avisa
+ * quando o app não está na tela. Não reabre o app nem imprime. Celular de profissional recebe só a agenda dele.
  */
 public class PedidosService extends Service {
     static final String CH_RUNNING = "mostralo_recebendo";
     static final String CH_ORDERS = "mostralo_pedidos_novos";
+    static final String CH_BOOKINGS = "mostralo_agendamentos";
     static final int ID_RUNNING = 4210;
     static boolean running = false;
     /** Último "estou viva" da página (a cada conferência dela). */
@@ -48,6 +51,9 @@ public class PedidosService extends Service {
     private PowerManager.WakeLock wakeLock;
     private ScheduledExecutorService poller;
     private final Set<String> seen = new HashSet<>();
+    private final Set<String> seenBookings = new HashSet<>();
+    private long bookingsSince = 0;
+    private int tick = 0;
 
     static void createChannels(Context ctx) {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return;
@@ -64,6 +70,19 @@ public class PedidosService extends Service {
         orders.enableVibration(true);
         orders.setVibrationPattern(new long[] { 0, 600, 300, 600, 300, 600 });
         nm.createNotificationChannel(orders);
+        NotificationChannel bookings = new NotificationChannel(CH_BOOKINGS, "Agendamentos", NotificationManager.IMPORTANCE_HIGH);
+        bookings.setDescription("Avisa agendamento novo e cancelado");
+        bookings.enableVibration(true);
+        bookings.setVibrationPattern(new long[] { 0, 400, 200, 400 });
+        nm.createNotificationChannel(bookings);
+    }
+
+    /** Texto do aviso fixo conforme o que a loja usa (pedidos, agenda ou os dois). */
+    static String runningText(Context ctx, String store) {
+        String mode = ctx.getSharedPreferences(PREFS, MODE_PRIVATE).getString("mode", "orders");
+        String what = "agenda".equals(mode) ? "avisando agendamentos"
+            : "both".equals(mode) ? "recebendo pedidos e agendamentos" : "recebendo e imprimindo pedidos";
+        return store != null && !store.isEmpty() ? store + " · " + what : what.substring(0, 1).toUpperCase() + what.substring(1);
     }
 
     static PendingIntent openApp(Context ctx) {
@@ -78,8 +97,8 @@ public class PedidosService extends Service {
         String store = intent != null ? intent.getStringExtra("store") : null;
         Notification n = new NotificationCompat.Builder(this, CH_RUNNING)
             .setSmallIcon(android.R.drawable.stat_notify_sync)
-            .setContentTitle("Mostralo Pedidos")
-            .setContentText(store != null && !store.isEmpty() ? store + " · recebendo e imprimindo pedidos" : "Recebendo e imprimindo pedidos")
+            .setContentTitle("Mostralo")
+            .setContentText(runningText(this, store))
             .setOngoing(true)
             .setContentIntent(openApp(this))
             .setPriority(NotificationCompat.PRIORITY_LOW)
@@ -105,6 +124,7 @@ public class PedidosService extends Service {
         running = true;
         if (intent == null) MainActivity.alive = false; // reiniciado pelo sistema: a página não existe
         if (poller == null) {
+            bookingsSince = System.currentTimeMillis() - 60_000;
             poller = Executors.newSingleThreadScheduledExecutor();
             poller.scheduleWithFixedDelay(this::pollWhileClosed, 10, 10, TimeUnit.SECONDS);
         }
@@ -149,6 +169,7 @@ public class PedidosService extends Service {
 
     /** App fechado: confere pedidos novos direto no banco; chegou pedido, avisa e reabre o app. */
     private void pollWhileClosed() {
+        if (++tick % 3 == 0) pollBookings();
         try {
             // O serviço é o relógio: a cada 10 s cutuca a página para conferir (o Android segura os relógios dela fora da tela)
             if (MainActivity.alive) MainActivity.pokePage();
@@ -217,6 +238,77 @@ public class PedidosService extends Service {
         } catch (Exception ignored) {
             // sem rede ou resposta inválida: tenta de novo em 10 s
         }
+    }
+
+    /** POST numa função do banco com a chave do celular; devolve o corpo ou null. */
+    private String rpc(String fn, JSONObject body) throws Exception {
+        SharedPreferences p = getSharedPreferences(PREFS, MODE_PRIVATE);
+        String url = p.getString("url", null), anon = p.getString("anon", null);
+        if (url == null || anon == null) return null;
+        HttpURLConnection c = (HttpURLConnection) new URL(url + "/rest/v1/rpc/" + fn).openConnection();
+        c.setConnectTimeout(8000);
+        c.setReadTimeout(8000);
+        c.setRequestMethod("POST");
+        c.setDoOutput(true);
+        c.setRequestProperty("apikey", anon);
+        c.setRequestProperty("Authorization", "Bearer " + anon);
+        c.setRequestProperty("Content-Type", "application/json");
+        try (OutputStream os = c.getOutputStream()) { os.write(body.toString().getBytes(StandardCharsets.UTF_8)); }
+        if (c.getResponseCode() != 200) { c.disconnect(); return null; }
+        ByteArrayOutputStream buf = new ByteArrayOutputStream();
+        try (InputStream is = c.getInputStream()) { byte[] b = new byte[4096]; int n; while ((n = is.read(b)) > 0) buf.write(b, 0, n); }
+        c.disconnect();
+        return buf.toString("UTF-8");
+    }
+
+    /** Agendamentos novos e cancelados: avisa quando o app não está na tela (na tela, a página mesma avisa). */
+    private void pollBookings() {
+        try {
+            SharedPreferences p = getSharedPreferences(PREFS, MODE_PRIVATE);
+            String key = p.getString("key", null);
+            if (key == null || "orders".equals(p.getString("mode", "orders"))) return;
+            long checkAt = System.currentTimeMillis();
+            JSONObject body = new JSONObject();
+            body.put("p_key", key);
+            body.put("p_since_epoch", (bookingsSince - 15_000) / 1000.0);
+            String txt = rpc("app_device_new_bookings", body);
+            if (txt == null) return;
+            bookingsSince = checkAt;
+            JSONArray list = new JSONArray(txt);
+            int shown = 0;
+            for (int i = 0; i < list.length(); i++) {
+                JSONObject b = list.getJSONObject(i);
+                String id = b.optString("id"), kind = b.optString("kind");
+                if (!seenBookings.add(id + ":" + kind)) continue;
+                if (MainActivity.visible) continue; // a página na tela já avisou
+                String name = b.optString("customer_name", "");
+                if (name.isEmpty() || "null".equals(name)) name = "Cliente";
+                String date = b.optString("booking_date", "");
+                String when = (date.length() >= 10 ? date.substring(8, 10) + "/" + date.substring(5, 7) + " às " : "") + b.optString("start_time", "");
+                boolean cancelled = "cancelled".equals(kind);
+                notifyBooking(id + kind, cancelled ? "Cancelado: " + name : "Novo agendamento: " + name,
+                    cancelled ? when + " · o horário ficou livre" : when);
+                shown++;
+            }
+            if (shown > 0) remoteLog(shown + " aviso(s) de agenda com o app fora da tela");
+            if (seenBookings.size() > 500) seenBookings.clear();
+        } catch (Exception ignored) {
+            // sem rede: tenta de novo na próxima
+        }
+    }
+
+    private void notifyBooking(String tag, String title, String text) {
+        createChannels(this);
+        NotificationManager nm = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
+        nm.notify(Math.abs(tag.hashCode()), new NotificationCompat.Builder(this, CH_BOOKINGS)
+            .setSmallIcon(android.R.drawable.ic_menu_my_calendar)
+            .setContentTitle(title)
+            .setContentText(text)
+            .setAutoCancel(true)
+            .setCategory(NotificationCompat.CATEGORY_EVENT)
+            .setPriority(NotificationCompat.PRIORITY_HIGH)
+            .setContentIntent(openApp(this))
+            .build());
     }
 
     // ---------- impressão pelo serviço ----------

@@ -3,6 +3,7 @@ import { Loader2, LogOut } from 'lucide-react';
 import { useAuth } from '@/hooks/use-auth';
 import { useProfessionalData } from '@/hooks/useProfessionalData';
 import { useNewBookingAlert } from '@/hooks/useNewBookingAlert';
+import { useAppBackgroundService } from '@/hooks/useAppBackgroundService';
 
 const ProfessionalAgenda = lazy(() => import('@/pages/professional/ProfessionalAgenda'));
 
@@ -11,6 +12,8 @@ export default function AppAgendaPage() {
   const { signOut } = useAuth();
   const { data: pro } = useProfessionalData();
   useNewBookingAlert({ storeId: pro?.store_id, professionalId: pro?.id, enabled: !!pro?.id });
+  // Com o app fechado o serviço do celular avisa (só a agenda deste profissional)
+  useAppBackgroundService({ storeId: pro?.store_id, storeName: pro?.stores?.name, mode: pro?.id ? 'agenda' : null });
 
   return (
     <div className="min-h-dvh">

@@ -1,0 +1,356 @@
+{
+  "slug": "agenda-para-fisioterapia",
+  "title": "Agenda para fisioterapia: sessões em série sem furo",
+  "h1": "Agenda para fisioterapia: do plano de tratamento às sessões em série, com menos faltas",
+  "description": "Agenda para fisioterapia: quantos pacientes cabem por hora, plano de 10 sessões em série, feriado no meio, faltas, convênio e o que o Coffito permite divulgar.",
+  "excerpt": "Como montar a agenda da clínica de fisioterapia: pacientes por hora, plano de tratamento em sessões em série, regra de falta, particular e convênio e o que o Coffito permite divulgar.",
+  "date": "2026-12-04",
+  "readMinutes": 10,
+  "category": "Por segmento",
+  "keywords": [
+    "agenda para fisioterapia",
+    "agenda para clínica de fisioterapia",
+    "sistema de agendamento para fisioterapia",
+    "sessões de fisioterapia em série",
+    "falta em sessão de fisioterapia",
+    "publicidade fisioterapia coffito"
+  ],
+  "image": "/images/guias/agenda-para-fisioterapia.jpg",
+  "imageAlt": "Fisioterapeuta na clínica de fisioterapia ao lado da maca, conferindo a agenda de sessões do dia no celular",
+  "audio": {
+    "src": "/audio/guias/agenda-para-fisioterapia.mp3",
+    "duration": 777.7,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 52.83,
+        "target": "s1"
+      },
+      {
+        "t": 136.06,
+        "target": "s2"
+      },
+      {
+        "t": 226.42,
+        "target": "s3"
+      },
+      {
+        "t": 330.49,
+        "target": "s4"
+      },
+      {
+        "t": 418.12,
+        "target": "s5"
+      },
+      {
+        "t": 490.11,
+        "target": "s6"
+      },
+      {
+        "t": 595.78,
+        "target": "s7"
+      },
+      {
+        "t": 645.33,
+        "target": "s8"
+      },
+      {
+        "t": 722.6,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Uma boa **agenda para fisioterapia** faz três coisas: transforma o plano de tratamento em sessões marcadas de uma vez, respeita quantos pacientes cada fisioterapeuta atende por hora e avisa o paciente antes de cada sessão para ele não faltar. O resto (convênio, reavaliação, feriado no meio do tratamento) vira regra escrita, não lembrança de quem está na recepção.",
+    "Neste guia você vê a conta de quantas sessões cabem na semana, como marcar um plano de 10 sessões duas vezes por semana sem esquecer nenhuma, quanto as faltas custam, como separar particular e convênio e o que o Código de Ética do Coffito diz sobre divulgar a clínica."
+  ],
+  "sections": [
+    {
+      "h2": "Por que a agenda da clínica de fisioterapia é diferente",
+      "blocks": [
+        {
+          "p": "Na barbearia o cliente marca um horário e pronto. Na fisioterapia, uma avaliação gera um pacote de sessões com frequência definida, reavaliação no fim e, muitas vezes, uma guia de convênio para controlar. Os problemas se repetem:"
+        },
+        {
+          "table": {
+            "head": [
+              "Situação",
+              "O que acontece sem agenda organizada",
+              "O que resolve"
+            ],
+            "rows": [
+              [
+                "Plano de 10 sessões, 2 vezes por semana",
+                "Cada sessão é marcada na saída da anterior e uma acaba esquecida",
+                "Sessões em série marcadas no dia da avaliação"
+              ],
+              [
+                "Feriado no meio do tratamento",
+                "Paciente aparece com a clínica fechada ou perde a sessão",
+                "Dia bloqueado e a sessão pulada remarcada no fim"
+              ],
+              [
+                "Falta sem aviso",
+                "Horário vazio que ninguém aproveita",
+                "Lembrete antes da sessão e regra de falta escrita"
+              ],
+              [
+                "Particular e convênio juntos",
+                "Recepção confunde quem paga o quê",
+                "Etiqueta no cadastro do paciente"
+              ],
+              [
+                "Reavaliação",
+                "O paciente termina as sessões e some",
+                "Reavaliação marcada junto com a última sessão"
+              ],
+              [
+                "Vários fisioterapeutas",
+                "Dois pacientes no mesmo horário do mesmo profissional",
+                "Agenda por profissional, sem encavalar"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "h2": "Quantos pacientes cabem na agenda de cada fisioterapeuta",
+      "blocks": [
+        {
+          "p": "Comece pelos parâmetros do próprio conselho. A Resolução Coffito 444/2014 fala em até 12 pacientes por turno de 6 horas no ambulatório de cuidados mínimos (como a traumato-ortopédica) e até 8 nos atendimentos especializados, como o neurofuncional. Desde 2022 o Código de Ética pede expressamente que o fisioterapeuta cumpra os parâmetros assistenciais."
+        },
+        {
+          "p": "Isso dá dois jeitos comuns de montar a agenda:"
+        },
+        {
+          "ul": [
+            "**Atendimento individual:** um paciente por vez, com a duração real da sessão (por exemplo, 50 minutos mais 10 de intervalo para higienizar a maca). Cabem 6 pacientes em 6 horas.",
+            "**Dois pacientes por hora:** um paciente entra a cada 30 minutos e a sessão inteira dura mais tempo no salão. Como a agenda do Mostralo marca um paciente por horário de cada fisioterapeuta, cadastre a duração do serviço como o intervalo entre as entradas (30 minutos) e escreva na descrição do serviço quanto tempo o paciente fica na clínica. Cabem 12 pacientes em 6 horas."
+          ]
+        },
+        {
+          "p": "Exemplo: uma clínica com 3 fisioterapeutas, cada um com um turno de 6 horas e 12 sessões, tem 36 sessões por dia. Em 22 dias úteis são 792 sessões no mês. Esse é o número que a agenda precisa proteger."
+        }
+      ]
+    },
+    {
+      "h2": "Do plano de tratamento às sessões em série",
+      "blocks": [
+        {
+          "p": "O melhor momento para marcar todas as sessões é logo depois da avaliação, com o paciente ainda na clínica. Veja um exemplo com datas reais do começo de 2027:"
+        },
+        {
+          "ol": [
+            "Avaliação na segunda-feira, 11 de janeiro. O fisioterapeuta define 10 sessões, duas vezes por semana, às segundas e quintas, às 9h.",
+            "Na agenda, marque a primeira sessão de segunda (18/01) e ligue a repetição semanal. Faça o mesmo com a primeira de quinta (21/01). Duas vezes por semana são duas séries.",
+            "A clínica não abre na segunda de Carnaval (08/02). Com o dia bloqueado, a série mostra essa data como bloqueada e pula. Por isso a série de segunda vai até 22/02: 18/01, 25/01, 01/02, 15/02 e 22/02.",
+            "A série de quinta fica com 21/01, 28/01, 04/02, 11/02 e 18/02. Total: 10 sessões.",
+            "Marque a reavaliação na quinta, 25/02, e avise o paciente na última sessão."
+          ]
+        },
+        {
+          "img": "/images/guias/agenda-para-fisioterapia-2.jpg",
+          "alt": "Agenda para fisioterapia com plano de 10 sessões em série às segundas e quintas, feriado de Carnaval pulado, reavaliação marcada e a conta de pacientes por turno e de faltas",
+          "caption": "Agenda para fisioterapia: o plano de 10 sessões em duas séries semanais, com o feriado pulado e a reavaliação no fim."
+        },
+        {
+          "p": "Cada série vai de 2 a 12 semanas. Plano de 3 vezes por semana vira 3 séries. Antes de salvar, confira quantas datas a agenda vai criar e quantas vai pular: o número de sessões marcadas precisa bater com o prescrito. Se o paciente interromper o tratamento, o cancelamento \"esta e as próximas\" libera os horários de uma vez. O passo a passo da repetição está no guia de [agendamento recorrente](/guia/agendamento-recorrente-cliente-fixo)."
+        }
+      ]
+    },
+    {
+      "h2": "Falta em sessão de fisioterapia: quanto custa e qual regra usar",
+      "blocks": [
+        {
+          "p": "Exemplo: das 792 sessões do mês, 8% ficam vazias por falta sem aviso. São 63 sessões. Com sessão particular de R$ 120, a clínica deixa de atender o equivalente a R$ 7.560 no mês. Se a falta cair para 4% (32 sessões), voltam 31 sessões, ou R$ 3.720."
+        },
+        {
+          "p": "O que mais reduz falta é o lembrete na véspera ou algumas horas antes e a facilidade de remarcar. Uma regra simples, escrita antes da primeira sessão:"
+        },
+        {
+          "ul": [
+            "Desmarcar com até 24 horas de antecedência: a sessão é remarcada, dentro do mesmo plano.",
+            "Falta sem aviso: a sessão conta como feita no pacote particular (ou como combinado no seu contrato).",
+            "Duas faltas seguidas sem aviso: a recepção liga antes de manter os próximos horários.",
+            "Feriado ou falta do fisioterapeuta: a clínica sempre repõe."
+          ]
+        },
+        {
+          "templates": [
+            {
+              "title": "Lembrete da véspera",
+              "text": "Olá, [nome]. Lembrete da sua sessão de fisioterapia amanhã, [dia], às [hora], com [fisioterapeuta]. Se não puder vir, remarque pelo link até [prazo] para não perder a sessão: [link]."
+            },
+            {
+              "title": "Depois de uma falta",
+              "text": "Olá, [nome]. Sentimos sua falta hoje às [hora]. Quer marcar a reposição? Temos [opção 1] e [opção 2]. Lembrando que faltar sem aviso conta como sessão feita no seu pacote."
+            },
+            {
+              "title": "Fim do plano",
+              "text": "Olá, [nome]. Hoje é a sua última sessão do plano. Sua reavaliação ficou marcada para [dia] às [hora], com [fisioterapeuta]. Qualquer mudança, é só remarcar pelo link."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Particular e convênio na mesma agenda",
+      "blocks": [
+        {
+          "p": "Desde 1º de agosto de 2022, os planos de saúde regulamentados não podem limitar o número de sessões de fisioterapia prescritas pelo médico, segundo a decisão da ANS explicada pelo Idec. Planos antigos e não adaptados à Lei 9.656/1998 ficam fora dessa regra. Na prática, a guia e a autorização continuam com a operadora."
+        },
+        {
+          "ul": [
+            "Use [etiquetas de clientes](/guia/etiquetas-de-clientes) para separar \"Particular\", \"Convênio\" e o nome do plano. A recepção vê na hora como aquele paciente paga.",
+            "Marque as sessões em série só depois da autorização da guia, para não reservar horário que o convênio ainda não liberou.",
+            "No particular, combine por escrito o valor do pacote, o que acontece com a falta e o prazo para usar as sessões.",
+            "Se o paciente de convênio quiser continuar como particular depois da alta, troque a etiqueta e marque nova avaliação."
+          ]
+        },
+        {
+          "tip": "Este guia é informativo e não substitui orientação jurídica, do seu Crefito ou da operadora do plano. Regras de convênio, contrato e cobrança de falta podem variar."
+        }
+      ]
+    },
+    {
+      "h2": "O que o Coffito permite na divulgação da clínica",
+      "blocks": [
+        {
+          "p": "A agenda online vai aparecer em anúncio, Instagram e Google. Antes de divulgar o link, confira o Código de Ética e Deontologia da Fisioterapia (Resolução Coffito 424/2013):"
+        },
+        {
+          "table": {
+            "head": [
+              "Pode",
+              "Não pode"
+            ],
+            "rows": [
+              [
+                "Nome, profissão e número do registro no Crefito em todo anúncio (art. 48)",
+                "Usar depoimento, foto ou agradecimento de paciente para se promover (art. 10)"
+              ],
+              [
+                "Especialidades reconhecidas, horário, endereço, convênios, equipamentos e métodos (art. 48)",
+                "Mostrar nome, iniciais ou foto de paciente, inclusive antes e depois, fora de trabalho científico autorizado (art. 15)"
+              ],
+              [
+                "Conteúdo educativo na internet, seguindo o Código (art. 47)",
+                "Prometer terapia infalível ou resultado garantido (art. 15)"
+              ],
+              [
+                "Agenda online com horários livres e link para marcar",
+                "Usar título de especialidade não reconhecida ou trocar \"fisioterapeuta\" por termos genéricos (art. 30)"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Sobre preço: em abril de 2025 o Cade condenou o Coffito por divulgar tabelas com valores mínimos obrigatórios de honorários, e a Resolução Coffito 615/2025 revogou as tabelas de 2016 a 2021. O Código ainda tem um artigo sobre a forma de divulgar honorários (art. 40). Antes de pôr preço em anúncio, confira com o Crefito da sua região."
+        },
+        {
+          "tip": "Cadastre o registro no Crefito no campo de especialidade de cada fisioterapeuta. Assim ele aparece na página de agendamento junto com o nome."
+        }
+      ]
+    },
+    {
+      "h2": "Dados de saúde ficam fora da agenda",
+      "blocks": [
+        {
+          "p": "Diagnóstico, exame e evolução são dados de saúde, que a LGPD trata como sensíveis (art. 5º, II, e art. 11). O Código de Ética também manda guardar o prontuário longe de quem não é da equipe de saúde (art. 13). Então:"
+        },
+        {
+          "ul": [
+            "Na agenda ficam nome, telefone, serviço e horário. Prontuário e evolução ficam no sistema ou no arquivo clínico da clínica.",
+            "O lembrete no WhatsApp fala de dia, hora e profissional, nunca da lesão ou do tratamento.",
+            "No campo de observações do agendamento, peça só o necessário para a recepção (por exemplo, \"primeira vez\" ou \"vem com acompanhante\"), sem diagnóstico.",
+            "Limite quem da recepção vê o quê e combine isso por escrito com a equipe."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Como montar a agenda da fisioterapia no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Cadastre cada fisioterapeuta com a especialidade e o registro no Crefito, os horários de cada dia da semana, o intervalo e as folgas.",
+            "Crie os serviços: avaliação, sessão de fisioterapia, reavaliação e, se tiver, sessão domiciliar. Cada um com duração, intervalo depois e lista de quem faz.",
+            "Decida o modelo: duração real da sessão (individual) ou duração igual ao intervalo entre entradas (dois pacientes por hora), explicando na descrição do serviço.",
+            "Depois da avaliação, marque as sessões em série: uma série para cada dia da semana do plano, de 2 a 12 semanas.",
+            "Defina o limite para cancelar (por exemplo, 24 horas) para o paciente remarcar ou cancelar sozinho pelo link só dentro do prazo.",
+            "Ligue a confirmação e o lembrete no WhatsApp, de 1 a 48 horas antes da sessão.",
+            "Bloqueie feriados e férias com antecedência e use etiquetas para separar particular e convênio."
+          ]
+        },
+        {
+          "p": "Para ver como outros negócios com agenda por profissional se organizam, leia [agenda para estúdio de pilates](/guia/agenda-para-estudio-de-pilates) e [agenda para clínica de estética](/guia/agenda-para-clinica-de-estetica), ou veja todos os artigos de [agendamento](/conteudos/categoria/agendamento)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: a agenda da clínica de fisioterapia que marca o plano inteiro de uma vez",
+    "p": [
+      "Com o Mostralo, cada fisioterapeuta tem a própria agenda, o plano de tratamento vira sessões em série marcadas no dia da avaliação e o paciente recebe o lembrete no WhatsApp antes de cada sessão. Quem precisa remarcar faz isso pelo link, dentro do prazo que você definiu. A gente deixa tudo pronto para você. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Agenda por fisioterapeuta, com horários, intervalo, folgas e bloqueios",
+      "Sessões em série semanal, com cancelamento desta e das próximas",
+      "Paciente remarca e cancela pelo link, só dentro do limite que você definiu",
+      "Confirmação, lembrete no WhatsApp e etiquetas para particular e convênio"
+    ]
+  },
+  "faq": [
+    [
+      "Como marcar 10 sessões de fisioterapia duas vezes por semana?",
+      "Logo depois da avaliação, marque a primeira sessão de cada dia da semana do plano e ligue a repetição semanal em cada uma. Duas vezes por semana são duas séries de 5 semanas. Confira se alguma data foi pulada por feriado e estenda a série até fechar as 10."
+    ],
+    [
+      "A agenda aceita dois pacientes no mesmo horário do mesmo fisioterapeuta?",
+      "No Mostralo, cada horário de um fisioterapeuta aceita um paciente. Se a clínica recebe dois pacientes por hora com entradas a cada 30 minutos, cadastre a duração do serviço como 30 minutos e explique na descrição quanto tempo o paciente fica na clínica."
+    ],
+    [
+      "Posso cobrar a sessão quando o paciente falta sem avisar?",
+      "No particular, depende do que foi combinado por escrito antes do tratamento, como contar a falta sem aviso como sessão feita no pacote. No convênio, siga o contrato com a operadora. Na dúvida, consulte o Crefito ou um advogado."
+    ],
+    [
+      "Fisioterapeuta pode divulgar foto de paciente nas redes sociais?",
+      "Pelo Código de Ética do Coffito, não é permitido usar foto, depoimento ou dados que identifiquem o paciente para se promover, inclusive antes e depois. O anúncio deve trazer nome, profissão e número do registro no Crefito."
+    ],
+    [
+      "O plano de saúde pode limitar o número de sessões de fisioterapia?",
+      "Em planos regulamentados, não: desde 1º de agosto de 2022 a ANS acabou com o limite para sessões prescritas pelo médico. Planos antigos e não adaptados à Lei 9.656/1998 ficam fora dessa regra."
+    ]
+  ],
+  "sources": [
+    [
+      "Resolução Coffito 424/2013 (Código de Ética e Deontologia da Fisioterapia)",
+      "https://www.normasbrasil.com.br/norma/resolucao-424-2013_257114.html"
+    ],
+    [
+      "Resolução Coffito 444/2014 (parâmetros assistenciais)",
+      "https://www.normasbrasil.com.br/norma/resolucao-444-2014_275977.html"
+    ],
+    [
+      "Cade condena conselho de fisioterapia por tabela de preços (abril de 2025)",
+      "https://www.gov.br/cade/en/matters/noticias/cade-sanciona-al-consejo-de-fisioterapia-por-baremo-de-precios"
+    ],
+    [
+      "Idec: fim do limite de sessões de fono, fisioterapeuta e psicólogo",
+      "https://idec.org.br/dicas-e-direitos/fim-do-limite-de-sessoes-de-fono-fisioterapeuta-e-psicologo-o-que-fazer-em-caso-de"
+    ]
+  ],
+  "related": [
+    "agendamento-recorrente-cliente-fixo",
+    "agenda-para-estudio-de-pilates",
+    "agenda-para-clinica-de-estetica",
+    "etiquetas-de-clientes",
+    "pesquisa-de-satisfacao-do-cliente",
+    "como-conseguir-avaliacoes-no-google"
+  ]
+}

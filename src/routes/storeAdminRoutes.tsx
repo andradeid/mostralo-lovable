@@ -268,13 +268,12 @@ export const storeAdminRoutes = (
       </ProtectedRoute>
     } />
     
-    {/* App Mostralo Pedidos (Android): só a tela de pedidos e a impressora */}
+    {/* App Mostralo (Android): pedidos, impressora e agenda, conforme os módulos da loja */}
     <Route path="/app/pedidos" element={
       <ProtectedRoute allowedRoles={['store_admin', 'master_admin', 'attendant']}>
         <AdminLayout appMode>
-          <AttendantPermissionGate permissionKey="pedidos_delivery">
-            <LazyRoute><AppPedidosPage /></LazyRoute>
-          </AttendantPermissionGate>
+          {/* A permissão de pedidos fica na aba Pedidos: quem só agenda também usa o app */}
+          <LazyRoute><AppPedidosPage /></LazyRoute>
         </AdminLayout>
       </ProtectedRoute>
     } />

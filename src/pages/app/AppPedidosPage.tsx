@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
-import { Loader2, LogOut, Package, Printer, ShoppingBag } from 'lucide-react';
+import { CalendarDays, Loader2, LogOut, Package, Printer, ShoppingBag } from 'lucide-react';
 import { useAuth } from '@/hooks/use-auth';
 import { useStoreAccess } from '@/hooks/useStoreAccess';
 import { isNativeApp, nativePlugin } from '@/lib/thermal/nativeBridge';
@@ -11,9 +11,22 @@ import { APP_OPEN_PRINTER_EVENT } from '@/components/admin/orders/MobileAdminNav
 import { useAppAutoAcceptPrinter } from '@/hooks/useAppAutoAcceptPrinter';
 import { LOW_BATTERY, useAppBatteryWatch } from '@/hooks/useAppBatteryWatch';
 
-const OrdersPage = lazy(() => import('@/pages/admin/OrdersPage'));
+import { useModuleEnabled } from '@/hooks/useModuleEnabled';
+import { useNewBookingAlert } from '@/hooks/useNewBookingAlert';
+import { AttendantPermissionGate } from '@/components/admin/AttendantPermissionGate';
 
-/** Tela do app Mostralo Pedidos: só os pedidos da loja e a impressora. */
+const OrdersPage = lazy(() => import('@/pages/admin/OrdersPage'));
+const BookingCalendarPage = lazy(() => import('@/pages/admin/BookingCalendarPage'));
+
+type Tab = 'agenda' | 'orders' | 'products' | 'printer';
+const TABS: { id: Tab; label: string; Icon: typeof ShoppingBag; needs: 'booking' | 'orders' }[] = [
+  { id: 'agenda', label: 'Agenda', Icon: CalendarDays, needs: 'booking' },
+  { id: 'orders', label: 'Pedidos', Icon: ShoppingBag, needs: 'orders' },
+  { id: 'products', label: 'Produtos', Icon: Package, needs: 'orders' },
+  { id: 'printer', label: 'Impressora', Icon: Printer, needs: 'orders' },
+];
+
+/** Tela do app Mostralo (Pedidos e Agenda): o que aparece depende dos módulos da loja. Agenda para quem agenda; pedidos, produtos e impressora para quem vende. */
 export default function AppPedidosPage() {
   const { storeId, storeName, availableStores, switchStore } = useStoreAccess();
   const { signOut } = useAuth();
@@ -21,7 +34,16 @@ export default function AppPedidosPage() {
   useAppAutoAcceptPrinter(storeId);
   const battery = useAppBatteryWatch();
   const lowBattery = !!battery && !battery.charging && battery.level <= LOW_BATTERY;
-  const [tab, setTab] = useState<'orders' | 'products' | 'printer'>(native && !loadPrintSettings().printer ? 'printer' : 'orders');
+  const bookingOn = useModuleEnabled('booking');
+  const ordersModule = useModuleEnabled('order_management');
+  // Loja sem agenda continua como sempre foi (pedidos); com agenda e sem pedidos, só a agenda.
+  const ordersOn = ordersModule || !bookingOn;
+  const tabs = TABS.filter((x) => (x.needs === 'booking' ? bookingOn : ordersOn));
+  const [picked, setPicked] = useState<Tab | null>(null);
+  const tab: Tab = picked && tabs.some((x) => x.id === picked) ? picked
+    : ordersOn ? (native && !loadPrintSettings().printer ? 'printer' : 'orders') : 'agenda';
+  const setTab = (x: Tab) => setPicked(x);
+  useNewBookingAlert({ storeId, enabled: bookingOn });
 
   // Segundo plano: liga o serviço que mantém o app recebendo pedidos com a tela desligada
   useEffect(() => {
@@ -60,7 +82,7 @@ export default function AppPedidosPage() {
 
   // A lista de pedidos no celular ocupa a tela toda; o botão da impressora dela abre esta aba
   useEffect(() => {
-    const open = () => setTab('printer');
+    const open = () => setPicked('printer');
     window.addEventListener(APP_OPEN_PRINTER_EVENT, open);
     return () => window.removeEventListener(APP_OPEN_PRINTER_EVENT, open);
   }, []);
@@ -69,7 +91,7 @@ export default function AppPedidosPage() {
     <div className="min-h-dvh">
       <header className="sticky top-0 z-30 flex items-center justify-between gap-3 bg-primary px-4 pb-3 pt-[calc(env(safe-area-inset-top)+12px)] text-primary-foreground">
         <div className="min-w-0">
-          <p className="text-xs opacity-80">Mostralo Pedidos</p>
+          <p className="text-xs opacity-80">{bookingOn && ordersOn ? 'Mostralo · Pedidos e Agenda' : bookingOn ? 'Mostralo · Agenda' : 'Mostralo Pedidos'}</p>
           {availableStores.length > 1 ? (
             <select value={storeId ?? ''} onChange={e => switchStore(e.target.value)} aria-label="Trocar loja"
               className="max-w-[60vw] truncate bg-transparent text-base font-bold outline-none [&>option]:text-foreground">
@@ -89,19 +111,32 @@ export default function AppPedidosPage() {
           Bateria em {Math.round(battery!.level * 100)}%: coloque o celular para carregar, senão o app para de receber pedidos.
         </div>
       )}
-      <nav className="sticky top-[calc(env(safe-area-inset-top)+64px)] z-20 grid grid-cols-3 gap-2 bg-background px-3 py-2 shadow-sm">
-        {([['orders', 'Pedidos', ShoppingBag], ['products', 'Produtos', Package], ['printer', 'Impressora', Printer]] as const).map(([id, label, Icon]) => (
-          <button key={id} type="button" onClick={() => setTab(id)} className={`flex min-h-11 items-center justify-center gap-1.5 rounded-lg text-sm font-bold ${tab === id ? 'bg-foreground text-background' : 'border'}`}>
-            <Icon className="h-4 w-4 shrink-0" />{label}
-          </button>
-        ))}
-      </nav>
+      {tabs.length > 1 && (
+        <nav className="sticky top-[calc(env(safe-area-inset-top)+64px)] z-20 grid gap-2 bg-background px-3 py-2 shadow-sm" style={{ gridTemplateColumns: `repeat(${tabs.length}, minmax(0, 1fr))` }}>
+          {tabs.map(({ id, label, Icon }) => (
+            <button key={id} type="button" onClick={() => setTab(id)} className={`flex min-h-11 items-center justify-center gap-1.5 rounded-lg text-sm font-bold ${tab === id ? 'bg-foreground text-background' : 'border'}`}>
+              <Icon className="h-4 w-4 shrink-0" />{label}
+            </button>
+          ))}
+        </nav>
+      )}
 
-      <div className={tab === 'orders' ? 'p-2 sm:p-4' : 'hidden'}>
-        <Suspense fallback={<div className="flex justify-center py-16"><Loader2 className="h-6 w-6 animate-spin text-primary" /></div>}>
-          <OrdersPage />
-        </Suspense>
-      </div>
+      {bookingOn && tab === 'agenda' && (
+        <div className="p-2 sm:p-4">
+          <Suspense fallback={<div className="flex justify-center py-16"><Loader2 className="h-6 w-6 animate-spin text-primary" /></div>}>
+            <BookingCalendarPage />
+          </Suspense>
+        </div>
+      )}
+      {ordersOn && (
+        <div className={tab === 'orders' ? 'p-2 sm:p-4' : 'hidden'}>
+          <AttendantPermissionGate permissionKey="pedidos_delivery" fallback={<p className="p-6 text-center text-sm text-muted-foreground">Seu acesso não inclui os pedidos. Fale com o dono da loja.</p>}>
+            <Suspense fallback={<div className="flex justify-center py-16"><Loader2 className="h-6 w-6 animate-spin text-primary" /></div>}>
+              <OrdersPage />
+            </Suspense>
+          </AttendantPermissionGate>
+        </div>
+      )}
       {tab === 'products' && (
         <div className="p-3 sm:p-4">
           <AppProductsTab storeId={storeId} />

@@ -12,9 +12,16 @@ const ProfessionalBlocks = lazy(() => import("@/pages/professional/ProfessionalB
 const ProfessionalProfile = lazy(() => import("@/pages/professional/ProfessionalProfile"));
 const ProfessionalPerformance = lazy(() => import("@/pages/professional/ProfessionalPerformance"));
 const ProfessionalGoogleCalendar = lazy(() => import("@/pages/professional/ProfessionalGoogleCalendar"));
+const AppAgendaPage = lazy(() => import("@/pages/app/AppAgendaPage"));
 
 export const professionalRoutes = (
   <>
+    {/* App Mostralo (Android) para o profissional: só a agenda dele */}
+    <Route path="/app/agenda" element={
+      <ProtectedRoute allowedRoles={["professional"]}>
+        <LazyRoute><AppAgendaPage /></LazyRoute>
+      </ProtectedRoute>
+    } />
     <Route path="/profissional" element={
       <ProtectedRoute allowedRoles={["professional"]}>
         <ProfessionalLayout><LazyRoute><ProfessionalDashboard /></LazyRoute></ProfessionalLayout>

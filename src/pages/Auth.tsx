@@ -40,6 +40,7 @@ import {
 } from "@/components/ui/dialog";
 import { supabase } from '@/integrations/supabase/client';
 import { cn } from '@/lib/utils';
+import { isNativeApp } from '@/lib/thermal/nativeBridge';
 
 type UserType = 'lojista' | 'profissional' | 'entregador';
 
@@ -212,9 +213,9 @@ const Auth = () => {
       return;
     }
 
-    // Profissionais vão para painel do profissional
+    // Profissionais vão para painel do profissional (no app Mostralo, direto para a agenda dele)
     if (userRole === 'professional') {
-      navigate('/profissional');
+      navigate(isNativeApp() ? '/app/agenda' : '/profissional');
       return;
     }
 

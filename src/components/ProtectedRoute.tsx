@@ -1,5 +1,6 @@
 import { ReactNode, useEffect } from 'react';
 import { Navigate, useLocation } from 'react-router-dom';
+import { isNativeApp } from '@/lib/thermal/nativeBridge';
 import { useAuth } from '@/hooks/use-auth';
 import { Loader2 } from 'lucide-react';
 import { supabase } from '@/integrations/supabase/client';
@@ -180,6 +181,9 @@ export function ProtectedRoute({
       return <Navigate to="/" replace />;
     } else if (userRole === 'master_admin' || userRole === 'store_admin' || userRole === 'attendant') {
       return <Navigate to="/dashboard" replace />;
+    } else if (userRole === 'professional') {
+      // No app Mostralo o profissional cai na agenda dele; no site, no portal /profissional
+      return <Navigate to={isNativeApp() ? '/app/agenda' : '/profissional'} replace />;
     }
     
     return <Navigate to="/" replace />;

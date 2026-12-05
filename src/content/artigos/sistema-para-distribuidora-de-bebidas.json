@@ -17,6 +17,49 @@
   ],
   "image": "/images/guias/sistema-para-distribuidora-de-bebidas.jpg",
   "imageAlt": "Dono de distribuidora de bebidas confere um pedido no celular ao lado de fardos de cerveja, sacos de gelo e um freezer cheio de latas: a rotina que um sistema para distribuidora de bebidas organiza",
+  "audio": {
+    "src": "/audio/guias/sistema-para-distribuidora-de-bebidas.mp3",
+    "duration": 706,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 57.55,
+        "target": "s1"
+      },
+      {
+        "t": 129.22,
+        "target": "s2"
+      },
+      {
+        "t": 261.06,
+        "target": "s3"
+      },
+      {
+        "t": 354.17,
+        "target": "s4"
+      },
+      {
+        "t": 451.28,
+        "target": "s5"
+      },
+      {
+        "t": 506.23,
+        "target": "s6"
+      },
+      {
+        "t": 558.06,
+        "target": "s7"
+      },
+      {
+        "t": 641.01,
+        "target": "mostralo"
+      }
+    ]
+  },
   "intro": [
     "Um bom **sistema para distribuidora de bebidas** recebe o pedido em poucos toques, com unidade, fardo, gelada ou natural e combo com gelo já escritos, mostra o pico de sábado antes de ele chegar e deixa a regra da idade clara do cardápio até a porta: bebida alcoólica só para maiores de 18 anos, com documento conferido na entrega.",
     "Neste guia você vê o que o sistema precisa ter, o que diz a lei sobre venda para menores e como conferir a idade na entrega, como montar o cardápio com fardos e combos, como segurar o pico da noite e do fim de semana, como atender o bar e o cliente fixo e o passo a passo no Mostralo. Os preços são exemplos."

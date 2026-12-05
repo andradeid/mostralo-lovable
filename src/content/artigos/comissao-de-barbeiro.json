@@ -17,6 +17,49 @@
   ],
   "image": "/images/guias/comissao-de-barbeiro.jpg",
   "imageAlt": "Dono de barbearia no balcão ao lado das cadeiras, conferindo no celular o fechamento da comissão de barbeiro da semana",
+  "audio": {
+    "src": "/audio/guias/comissao-de-barbeiro.mp3",
+    "duration": 633,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 50.19,
+        "target": "s1"
+      },
+      {
+        "t": 118.22,
+        "target": "s2"
+      },
+      {
+        "t": 189.69,
+        "target": "s3"
+      },
+      {
+        "t": 286.4,
+        "target": "s4"
+      },
+      {
+        "t": 336.87,
+        "target": "s5"
+      },
+      {
+        "t": 419.38,
+        "target": "s6"
+      },
+      {
+        "t": 504.37,
+        "target": "s7"
+      },
+      {
+        "t": 585.36,
+        "target": "mostralo"
+      }
+    ]
+  },
   "intro": [
     "A **comissão de barbeiro** é a parte do valor de cada atendimento que fica com o barbeiro, em porcentagem ou em valor fixo. A lei não define um percentual: ele é combinado entre a barbearia e o barbeiro. O certo é fazer a conta antes, porque a porcentagem decide quanto sobra para pagar aluguel, produtos e o próprio dono.",
     "Neste guia você vê os modelos mais usados, a conta de quanto sobra em cada porcentagem, como tratar desconto, taxa de cartão e serviço dividido, a comissão sobre produto, o que muda com a Lei do Salão Parceiro e como fechar a semana ou o mês sem discussão."

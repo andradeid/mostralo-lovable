@@ -17,6 +17,49 @@
   ],
   "image": "/images/guias/botao-de-agendar-e-pedir-no-google.jpg",
   "imageAlt": "Dono de barbearia no balcão com o celular na mão, colando o link da agenda para criar o botão de agendar no Google do Perfil da Empresa",
+  "audio": {
+    "src": "/audio/guias/botao-de-agendar-e-pedir-no-google.mp3",
+    "duration": 512,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 51.35,
+        "target": "s1"
+      },
+      {
+        "t": 111.86,
+        "target": "s2"
+      },
+      {
+        "t": 180.73,
+        "target": "s3"
+      },
+      {
+        "t": 229.96,
+        "target": "s4"
+      },
+      {
+        "t": 299.19,
+        "target": "s5"
+      },
+      {
+        "t": 357.06,
+        "target": "s6"
+      },
+      {
+        "t": 411.69,
+        "target": "s7"
+      },
+      {
+        "t": 458.48,
+        "target": "mostralo"
+      }
+    ]
+  },
   "intro": [
     "Para ter o **botão de agendar no Google**, entre no seu Perfil da Empresa, abra a parte de agendamento, toque em adicionar link, cole o endereço da sua página de agendamento e salve. O botão aparece na Pesquisa e no Maps, e quem encontra o seu negócio marca o horário sem ligar nem mandar mensagem. Com restaurante e delivery, o caminho é o mesmo, na parte de pedido de comida.",
     "Neste guia você vê quem pode ter o botão, quais links o Google aceita e quais recusa, qual link colar em cada tipo de negócio, o passo a passo dos dois botões e como fazer o seu link aparecer antes do link de um aplicativo."

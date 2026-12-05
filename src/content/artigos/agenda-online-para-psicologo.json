@@ -17,6 +17,49 @@
   ],
   "image": "/images/guias/agenda-online-para-psicologo.jpg",
   "imageAlt": "Psicóloga no consultório, sentada perto da poltrona, conferindo no celular a agenda online para psicólogo com as sessões da semana",
+  "audio": {
+    "src": "/audio/guias/agenda-online-para-psicologo.mp3",
+    "duration": 599,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 53.23,
+        "target": "s1"
+      },
+      {
+        "t": 120.38,
+        "target": "s2"
+      },
+      {
+        "t": 190.85,
+        "target": "s3"
+      },
+      {
+        "t": 259.6,
+        "target": "s4"
+      },
+      {
+        "t": 321.19,
+        "target": "s5"
+      },
+      {
+        "t": 407.15,
+        "target": "s6"
+      },
+      {
+        "t": 459.3,
+        "target": "s7"
+      },
+      {
+        "t": 544.37,
+        "target": "mostralo"
+      }
+    ]
+  },
   "intro": [
     "Uma **agenda online para psicólogo** serve para uma coisa: marcar, lembrar e remarcar sessões sem você passar o dia no WhatsApp. O paciente escolhe o horário pelo link, recebe um lembrete neutro antes da sessão e remarca dentro do prazo que você definiu. O atendimento, a conversa clínica e o prontuário ficam fora dela.",
     "Neste guia você vê como deixar a sessão semanal no mesmo horário, quanto as faltas custam no consultório, como escrever o lembrete sem expor o paciente, o que o Código de Ética do CFP diz sobre divulgar o link e por que vale desligar o pedido de avaliação pública."

@@ -17,6 +17,49 @@
   ],
   "image": "/images/guias/link-na-bio-cardapio-digital.jpg",
   "imageAlt": "Dona de lanchonete atrás do balcão confere no celular o perfil do Instagram da loja, com lanches e sacolas de pedido ao fundo, pensando no link na bio com cardápio digital",
+  "audio": {
+    "src": "/audio/guias/link-na-bio-cardapio-digital.mp3",
+    "duration": 654,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 50.35,
+        "target": "s1"
+      },
+      {
+        "t": 136.5,
+        "target": "s2"
+      },
+      {
+        "t": 221.41,
+        "target": "s3"
+      },
+      {
+        "t": 302.96,
+        "target": "s4"
+      },
+      {
+        "t": 354.87,
+        "target": "s5"
+      },
+      {
+        "t": 451.3,
+        "target": "s6"
+      },
+      {
+        "t": 524.53,
+        "target": "s7"
+      },
+      {
+        "t": 595.76,
+        "target": "mostralo"
+      }
+    ]
+  },
   "intro": [
     "O **link na bio com cardápio digital** funciona quando um toque leva o seguidor direto a um cardápio onde ele escolhe, vê o preço e fecha o pedido, sem passar por uma página de links, um PDF e uma conversa no WhatsApp. Cada passo a mais no caminho é um cliente a menos.",
     "Neste guia você vê por que o link da bio pesa tanto, qual tipo de link usar, como organizar os até 5 links que o Instagram permite, o que escrever na bio, como usar stories e destaques para levar ao pedido e como medir quantos pedidos vieram do Instagram. Os números de exemplo são para você trocar pelos seus."

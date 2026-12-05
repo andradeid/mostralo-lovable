@@ -17,6 +17,49 @@
   ],
   "image": "/images/guias/loja-virtual-de-flores.jpg",
   "imageAlt": "Florista no balcão da floricultura, entre buquês de rosas, conferindo no celular um pedido da loja virtual de flores",
+  "audio": {
+    "src": "/audio/guias/loja-virtual-de-flores.mp3",
+    "duration": 575,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 48.07,
+        "target": "s1"
+      },
+      {
+        "t": 124.66,
+        "target": "s2"
+      },
+      {
+        "t": 208.33,
+        "target": "s3"
+      },
+      {
+        "t": 269.72,
+        "target": "s4"
+      },
+      {
+        "t": 313.03,
+        "target": "s5"
+      },
+      {
+        "t": 365.18,
+        "target": "s6"
+      },
+      {
+        "t": 432.01,
+        "target": "s7"
+      },
+      {
+        "t": 512.72,
+        "target": "mostralo"
+      }
+    ]
+  },
   "intro": [
     "Uma **loja virtual de flores** funciona quando o cliente escolhe o buquê, os extras, o dia e a janela de entrega, escreve a mensagem do cartão e paga no Pix num link só. Assim a floricultura recebe o pedido completo, na data certa, sem montar tudo por conversa no WhatsApp.",
     "Neste guia você monta o catálogo com tamanhos e extras, organiza a entrega por dia e horário com limite por janela, evita erro na mensagem do cartão, define a taxa por bairro e prepara a loja para as datas que lotam. No fim, o passo a passo no Mostralo."

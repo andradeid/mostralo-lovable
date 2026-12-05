@@ -17,6 +17,45 @@
   ],
   "image": "/images/guias/agenda-para-designer-de-sobrancelhas.jpg",
   "imageAlt": "Designer de sobrancelhas no estúdio, ao lado da maca e do espelho iluminado, conferindo no celular a agenda para designer de sobrancelhas com os retornos da semana",
+  "audio": {
+    "src": "/audio/guias/agenda-para-designer-de-sobrancelhas.mp3",
+    "duration": 555,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 43.03,
+        "target": "s1"
+      },
+      {
+        "t": 111.78,
+        "target": "s2"
+      },
+      {
+        "t": 198.73,
+        "target": "s3"
+      },
+      {
+        "t": 284.28,
+        "target": "s4"
+      },
+      {
+        "t": 364.07,
+        "target": "s5"
+      },
+      {
+        "t": 422.06,
+        "target": "s6"
+      },
+      {
+        "t": 498.01,
+        "target": "mostralo"
+      }
+    ]
+  },
   "intro": [
     "Uma boa **agenda para designer de sobrancelhas** é feita de retornos: cada serviço tem um tempo certo na agenda e um prazo para a cliente voltar. Quando o próximo horário já sai marcado antes de a cliente levantar da maca, e o lembrete chega antes do dia, a agenda enche com quem já é cliente e a falta diminui.",
     "Neste guia você monta a duração de cada serviço, faz a conta de quantas clientes cabem no dia, organiza o retorno da henna e do design, o retoque da micropigmentação com sinal, a regra de atraso e falta e o passo a passo no Mostralo."

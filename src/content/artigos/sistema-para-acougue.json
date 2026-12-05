@@ -17,6 +17,49 @@
   ],
   "image": "/images/guias/sistema-para-acougue.jpg",
   "imageAlt": "Açougueiro de avental branco confere um pedido no celular atrás do balcão refrigerado, com cortes de carne e bandejas de churrasco prontas para entrega: rotina organizada por um sistema para açougue",
+  "audio": {
+    "src": "/audio/guias/sistema-para-acougue.mp3",
+    "duration": 707,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 56.47,
+        "target": "s1"
+      },
+      {
+        "t": 137.9,
+        "target": "s2"
+      },
+      {
+        "t": 230.41,
+        "target": "s3"
+      },
+      {
+        "t": 363.32,
+        "target": "s4"
+      },
+      {
+        "t": 433.19,
+        "target": "s5"
+      },
+      {
+        "t": 500.26,
+        "target": "s6"
+      },
+      {
+        "t": 562.33,
+        "target": "s7"
+      },
+      {
+        "t": 644.01,
+        "target": "mostralo"
+      }
+    ]
+  },
   "intro": [
     "Um bom **sistema para açougue** junta o balcão, onde a carne é pesada na hora, com o pedido pelo link, onde o cliente escolhe o corte, o preparo e o dia de buscar ou receber. O segredo para vender online sem briga é decidir antes como o peso será cobrado: pacote de peso fixo, peça com peso mínimo ou orçamento para pedido grande.",
     "Neste guia você vê o que o sistema precisa resolver, os três jeitos de vender carne online, a conta do kit churrasco por número de pessoas, como organizar a encomenda do fim de semana, a regra da carne moída e os cuidados na entrega. No fim, o passo a passo no Mostralo. Os preços são exemplos para você trocar pelos seus."

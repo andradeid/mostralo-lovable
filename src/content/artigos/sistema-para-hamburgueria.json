@@ -17,6 +17,49 @@
   ],
   "image": "/images/guias/sistema-para-hamburgueria.jpg",
   "imageAlt": "Dono de hamburgueria de avental olha o celular no balcão à noite, com hambúrgueres na chapa e sacolas de entrega prontas ao fundo: a rotina que um sistema para hamburgueria organiza",
+  "audio": {
+    "src": "/audio/guias/sistema-para-hamburgueria.mp3",
+    "duration": 755,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 52.63,
+        "target": "s1"
+      },
+      {
+        "t": 147.18,
+        "target": "s2"
+      },
+      {
+        "t": 242.73,
+        "target": "s3"
+      },
+      {
+        "t": 333.28,
+        "target": "s4"
+      },
+      {
+        "t": 435.63,
+        "target": "s5"
+      },
+      {
+        "t": 494.98,
+        "target": "s6"
+      },
+      {
+        "t": 607.58,
+        "target": "s7"
+      },
+      {
+        "t": 694.29,
+        "target": "mostralo"
+      }
+    ]
+  },
   "intro": [
     "Um bom **sistema para hamburgueria** recebe o pedido com cada adicional escrito, coloca tudo numa fila só para a chapa, mostra quanto tempo cada pedido está esperando e ajuda a espalhar o movimento para a cozinha não travar às 20h. Na hamburgueria, quase tudo acontece em duas horas da noite, e é ali que o sistema precisa funcionar.",
     "Neste guia você vê por que o pico da hamburgueria é tão concentrado, o que o sistema precisa ter, como organizar a linha da chapa até a entrega, como usar tempo de entrega e pedido agendado a seu favor e quanto sobra de cada pedido no aplicativo e no seu próprio link. Os números de exemplo são para você trocar pelos seus."

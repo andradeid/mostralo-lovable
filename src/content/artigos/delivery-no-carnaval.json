@@ -1,0 +1,343 @@
+{
+  "slug": "delivery-no-carnaval",
+  "title": "Delivery no Carnaval: horário, cardápio e pedido antecipado",
+  "h1": "Delivery no Carnaval: como planejar os 5 dias de folia sem atraso nem estoque parado",
+  "description": "Delivery no Carnaval 2027: horário de cada dia, entrega em dia de bloco, cardápio enxuto, kit esquenta e pedido antecipado com limite por horário.",
+  "excerpt": "Os dias de Carnaval não são iguais para quem faz delivery. Veja como definir o horário de cada dia, lidar com os blocos, enxugar o cardápio e vender o sábado na quinta com pedido antecipado.",
+  "date": "2026-12-05",
+  "readMinutes": 8,
+  "category": "Delivery e pedidos",
+  "keywords": [
+    "delivery no carnaval",
+    "horário especial de carnaval",
+    "delivery em dia de bloco",
+    "pedido antecipado delivery",
+    "cardápio de carnaval",
+    "carnaval é feriado"
+  ],
+  "image": "/images/guias/delivery-no-carnaval.jpg",
+  "imageAlt": "Dono de lanchonete conferindo no celular os pedidos do delivery no Carnaval, com confete e serpentina no balcão e o entregador ao fundo",
+  "audio": {
+    "src": "/audio/guias/delivery-no-carnaval.mp3",
+    "duration": 652.4,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 48.39,
+        "target": "s1"
+      },
+      {
+        "t": 137.98,
+        "target": "s2"
+      },
+      {
+        "t": 225.17,
+        "target": "s3"
+      },
+      {
+        "t": 306.2,
+        "target": "s4"
+      },
+      {
+        "t": 368.67,
+        "target": "s5"
+      },
+      {
+        "t": 445.06,
+        "target": "s6"
+      },
+      {
+        "t": 489.57,
+        "target": "s7"
+      },
+      {
+        "t": 520.56,
+        "target": "s8"
+      },
+      {
+        "t": 606.96,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Delivery no Carnaval vale a pena quando você planeja cada dia separado: em 2027, a folia vai do sábado, 6 de fevereiro, até a Quarta-feira de Cinzas, dia 10, e cada dia tem pedido, trânsito e equipe diferentes. O caminho é definir o horário de cada dia, enxugar o cardápio, ajustar a entrega aos blocos e abrir pedido antecipado para os picos.",
+    "Este guia é para pizzaria, hamburgueria, açaí, marmitaria, distribuidora e mercadinho de bairro. O fim de ano tem guia próprio: [delivery no Natal e Ano Novo](/guia/delivery-no-natal-e-ano-novo)."
+  ],
+  "sections": [
+    {
+      "h2": "Delivery no Carnaval vale a pena? Depende do seu bairro",
+      "blocks": [
+        {
+          "p": "Nos aplicativos, o Carnaval é de alta. A 99Food registrou no Carnaval de 2026 alta de 30,11% nos pedidos em relação à média dos mesmos dias da semana no ano, e a distância percorrida nas entregas cresceu 35,29%. Ou seja: mais pedidos e entregas mais longas. No iFood, a cerveja somou 92,1 mil pedidos no Carnaval de 2025, alta de 26,7%."
+        },
+        {
+          "p": "Mas a média do país esconde o seu bairro. Veja em qual destes casos você está:"
+        },
+        {
+          "table": {
+            "head": [
+              "Onde você está",
+              "O que costuma acontecer",
+              "O que fazer"
+            ],
+            "rows": [
+              [
+                "Bairro com bloco na rua",
+                "Muita gente na rua de dia, ruas fechadas e trânsito parado",
+                "Entregar fora do horário dos blocos e reforçar a retirada"
+              ],
+              [
+                "Bairro residencial em cidade de folia",
+                "Quem fica em casa pede mais, principalmente à noite",
+                "Reforçar a noite e os entregadores"
+              ],
+              [
+                "Cidade que esvazia no feriado",
+                "Clientes viajam e o movimento cai",
+                "Abrir menos dias, com cardápio menor, e dar folga"
+              ],
+              [
+                "Cidade de praia ou destino de folia",
+                "Turista sem cozinha pedindo o dia todo",
+                "Abrir todos os dias e garantir o estoque antes"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Decida com números. O [relatório de vendas](/guia/relatorio-de-vendas-pequeno-negocio) do Carnaval passado mostra quantos pedidos entraram em cada dia e horário. Sem histórico, compare com o último feriado prolongado."
+        }
+      ]
+    },
+    {
+      "h2": "Horário especial no Carnaval: um plano para cada dia",
+      "blocks": [
+        {
+          "p": "O Carnaval não é feriado nacional: é ponto facultativo. A terça é feriado estadual no Rio de Janeiro e em alguns municípios. Cada negócio decide se abre e em que horário. Um ponto de partida:"
+        },
+        {
+          "table": {
+            "head": [
+              "Dia em 2027",
+              "Como costuma ser o pedido",
+              "Sugestão de horário"
+            ],
+            "rows": [
+              [
+                "Sexta, 5 de fevereiro",
+                "Esquenta. Em São Paulo, o pico de pedidos de comida no iFood foi na sexta de Carnaval",
+                "Horário normal, com equipe completa à noite"
+              ],
+              [
+                "Sábado, 6, e domingo, 7",
+                "Blocos de dia, jantar e lanche à noite",
+                "Abrir mais tarde e ir até o fim da noite"
+              ],
+              [
+                "Segunda, 8",
+                "Ressaca: almoço tardio e comida leve",
+                "Abrir no almoço tardio"
+              ],
+              [
+                "Terça, 9",
+                "Último dia de folia; feriado em alguns lugares",
+                "Horário reduzido ou folga da equipe"
+              ],
+              [
+                "Quarta de Cinzas, 10",
+                "Volta à rotina a partir da tarde",
+                "Abrir à tarde e seguir o horário normal à noite"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": "Para quem tem carteira assinada, ponto facultativo é dia de trabalho normal: quem trabalha recebe o salário de sempre, sem adicional. Onde a terça é feriado, como no estado do Rio, vale a regra de feriado: pagamento em dobro ou folga em outro dia. A convenção coletiva pode ter regras próprias. Este guia é informativo e não substitui o seu contador."
+        }
+      ]
+    },
+    {
+      "h2": "Delivery em dia de bloco: área, tempo e taxa de entrega",
+      "blocks": [
+        {
+          "p": "O que mais atrasa o delivery no Carnaval é a rua: bloqueios, desvios e entregador dando a volta no bloco. A prefeitura costuma publicar a programação dos blocos com dia, horário e trajeto. Com ela em mãos:"
+        },
+        {
+          "ul": [
+            "**Marque os horários críticos.** Bloco perto da loja das 14h às 19h? Nesse período, toda entrega demora mais.",
+            "**Aumente o tempo informado.** Se a entrega leva 40 minutos, diga 60 no dia de bloco. Chegar antes do prometido evita reclamação.",
+            "**Reveja a taxa.** Entrega mais longa custa mais. A conta está no guia [como calcular a taxa de entrega](/guia/como-calcular-taxa-de-entrega).",
+            "**Ofereça retirada.** Quem mora perto e está a pé busca no balcão: veja o guia de [pedido para retirada no balcão](/guia/pedido-para-retirada-no-balcao)."
+          ]
+        },
+        {
+          "p": "Faça a conta antes. Exemplo: 3 entregadores, cada entrega com 30 minutos de ida e volta, fazem 6 entregas por hora. Das 18h às 22h, são 24 entregas. Se no dia de bloco cada entrega passa a levar 45 minutos, saem 4 por hora, e a noite cai para 16 entregas. São 8 a menos. Ou você chama mais 1 entregador, que leva a noite para 21 entregas, ou limita os pedidos por horário."
+        }
+      ]
+    },
+    {
+      "h2": "Cardápio de Carnaval: enxuto e com o que a folia pede",
+      "blocks": [
+        {
+          "p": "Na correria, cardápio grande vira atraso. Fique com os campeões de venda e acrescente o que o Carnaval pede. No iFood, os pedidos de isotônico subiram 79% no Carnaval em relação ao ano anterior, e os de bebidas cresceram 21,12% em 2025."
+        },
+        {
+          "ul": [
+            "**Tire o que demora.** Prato de preparo longo trava a cozinha justamente no pico.",
+            "**Monte combos prontos.** Lanche com bebida, pizza com refrigerante, açaí com água. Ideias em [combo para hamburgueria](/guia/combo-para-hamburgueria).",
+            "**Pense na ressaca.** Segunda e terça pedem comida leve, caldo, açaí, marmita e água.",
+            "**Kit esquenta só com regra clara.** Cerveja, gelo e petisco vendem bem, mas vender bebida alcoólica a menor de 18 anos é crime, inclusive na entrega. O passo a passo está no guia [sistema para distribuidora de bebidas](/guia/sistema-para-distribuidora-de-bebidas)."
+          ]
+        },
+        {
+          "p": "Mais ideias por segmento em [hamburguerias](/nicho-hamburguerias) e [pizzarias](/nicho-pizzarias)."
+        }
+      ]
+    },
+    {
+      "h2": "Pedido antecipado: venda o sábado na quinta",
+      "blocks": [
+        {
+          "p": "Pedido antecipado resolve dois problemas: você compra o estoque certo e a cozinha não recebe tudo na mesma hora. Funciona bem para kit esquenta, pizza do domingo à noite e marmita da segunda."
+        },
+        {
+          "ol": [
+            "**Calcule o limite por horário.** Use o menor número entre o que a cozinha prepara e o que os entregadores levam. No exemplo do dia de bloco, a cozinha faz 6 pedidos a cada 30 minutos, mas os 3 entregadores levam 2. Se quase tudo é entrega, o limite fica em 2 por horário de meia hora.",
+            "**Abra a agenda cedo.** Uma semana antes, com o cardápio de Carnaval já montado.",
+            "**Defina a antecedência mínima.** Kit esquenta com 12 horas de antecedência dá tempo de comprar gelo e bebida.",
+            "**Limite por dia o que depende de compra.** Se você só consegue montar 30 kits, aceite 30 pedidos no dia.",
+            "**No pico, só agendado.** Domingo à noite com bloco no bairro? Com todo pedido agendado, todos passam pelo limite. Esse modo vale para a loja toda: volte ao normal depois."
+          ]
+        },
+        {
+          "img": "/images/guias/delivery-no-carnaval-2.jpg",
+          "alt": "Diagrama do delivery no Carnaval: plano de horário dos cinco dias de 2027 e a conta do dia de bloco, com 24 entregas caindo para 16 e limite de 2 pedidos por meia hora",
+          "caption": "Delivery no Carnaval: o horário de cada dia e a conta das entregas em dia de bloco."
+        }
+      ]
+    },
+    {
+      "h2": "Estoque, fornecedor e equipe: feche tudo até quinta",
+      "blocks": [
+        {
+          "ul": [
+            "**Compre até quinta-feira.** Muito fornecedor não entrega de sábado a terça. Gelo, água, gás e embalagem costumam acabar primeiro.",
+            "**Calcule pelo ano passado.** Exemplo: no Carnaval passado saíram 120 garrafas de água; com folga de 30%, compre 156.",
+            "**Feche a escala na semana anterior.** Quem trabalha em cada dia, quem folga e um entregador reserva já avisado.",
+            "**Combine a segurança.** Desvios dos blocos, ponto de encontro e o último horário de saída das entregas."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Avisos ao cliente: modelos para copiar",
+      "blocks": [
+        {
+          "p": "Avise uma semana antes e de novo na sexta, no status do WhatsApp, nos stories, na loja online e no Google."
+        },
+        {
+          "templates": [
+            {
+              "title": "Horário do Carnaval",
+              "text": "Oi, [nome]! Nosso delivery no Carnaval: sábado e domingo, das [hora] às [hora]. Segunda, das [hora] às [hora]. Terça, [fechado ou horário]. Quarta de Cinzas, a partir das [hora]. Cardápio especial com os mais pedidos. Peça pelo link: [link da loja]."
+            },
+            {
+              "title": "Dia de bloco",
+              "text": "Oi, [nome]! Hoje tem bloco aqui no bairro das [hora] às [hora]. Nesse horário a entrega pode levar até [minutos] minutos. Se preferir, retire no balcão: [endereço]. Peça pelo link: [link da loja]."
+            },
+            {
+              "title": "Pedido antecipado",
+              "text": "Oi, [nome]! Já dá para agendar o seu pedido do Carnaval. Escolha o dia e o horário pelo link e receba na hora marcada: [link da loja]. Os horários são limitados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Como preparar o delivery no Carnaval no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Em **Minha Loja**, toque em **Configurar** e abra a aba **Entrega**. Em **Horário de Funcionamento**, use **Adicionar dias especiais / feriados** para cada dia de 6 a 10 de fevereiro, com horário próprio ou **Fechado neste dia**.",
+            "Em **Produtos**, desligue a chave **Ativo** do que sai do cardápio nesses dias. O produto some da loja até você ligar de novo.",
+            "Em **Pedidos Agendados**, escolha **Normal + Agendado** ou, nos dias de pico, **Somente Agendado**. Em **Encomendas**, preencha o **Limite por horário** e o **Limite de encomendas por dia**.",
+            "Em **Informa tempo de Entrega e Retirada?**, responda **Sim** e aumente o tempo para entrega nos dias de bloco.",
+            "Nas zonas de entrega, **Habilitar taxa por horário** cobra outra taxa nos pedidos feitos naquela faixa de horário. Ela vale todos os dias: tire depois do Carnaval.",
+            "Se a rua travar, ligue **Pausar serviço temporariamente**: novos pedidos param até você desligar."
+          ]
+        },
+        {
+          "p": "Os pedidos chegam no painel com alerta sonoro e podem sair impressos na térmica pelo app Mostralo Pedidos. Mais guias em [Delivery e pedidos](/conteudos/categoria/delivery-e-pedidos)."
+        },
+        {
+          "tip": "O dia especial vale no lugar do horário da semana, na loja e nos horários de agendamento. Cadastre os cinco dias de uma vez, logo depois do Ano Novo, e já divulgue o horário."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: Carnaval com o horário de cada dia e pedido na hora marcada",
+    "p": [
+      "No Mostralo, você cadastra os dias de Carnaval como dias especiais, deixa o cliente pedir antes pelo link da loja, com dia e horário, e define quantos pedidos cabem em cada horário. O pedido chega no painel com alerta sonoro. A gente deixa tudo pronto para você. Acesse mostralo.com.br ou clique em [Começar no Mostralo](/signup)."
+    ],
+    "bullets": [
+      "Dias especiais com horário próprio ou fechado o dia todo",
+      "Pedidos agendados com limite por horário e por dia",
+      "Taxa de entrega por região e por faixa de horário",
+      "Pausa de novos pedidos com um toque quando a rua trava"
+    ]
+  },
+  "faq": [
+    [
+      "Carnaval é feriado?",
+      "Não é feriado nacional: é ponto facultativo. A terça é feriado estadual no Rio de Janeiro e em alguns municípios. Confira o decreto da sua cidade."
+    ],
+    [
+      "Quando é o Carnaval de 2027?",
+      "Do sábado, 6, à terça, 9 de fevereiro. A Quarta-feira de Cinzas é dia 10 de fevereiro."
+    ],
+    [
+      "Vale a pena abrir o delivery no Carnaval?",
+      "Depende do bairro. Em cidades com bloco de rua ou turismo, o movimento sobe; em cidades que esvaziam, pode cair. Use o histórico do Carnaval passado."
+    ],
+    [
+      "Como evitar atraso no delivery em dia de bloco?",
+      "Aumente o tempo de entrega informado, entregue fora do horário dos blocos, ofereça retirada e limite os pedidos por horário."
+    ],
+    [
+      "Posso vender kit de cerveja no delivery do Carnaval?",
+      "Pode, mas vender bebida alcoólica a menor de 18 anos é crime, inclusive na entrega. Peça documento com foto de quem recebe."
+    ]
+  ],
+  "sources": [
+    [
+      "Canaltech — Entregadores de delivery rodam 15 milhões de km em 4 dias de Carnaval (25/02/2026)",
+      "https://canaltech.com.br/mercado/376-voltas-na-terra-entregadores-de-delivery-rodam-15-milhoes-de-km-em-4-dias/"
+    ],
+    [
+      "Mercado&Consumo — iFood no Carnaval vai além da comida (14/02/2026)",
+      "https://mercadoeconsumo.com.br/14/02/2026/foodservice/ifood-no-carnaval-vai-alem-da-comida-e-brasileiro-pede-maquiagem-e-protetor-solar/"
+    ],
+    [
+      "CUT — Carnaval não é feriado nacional: entenda o que vale para trabalhadores (10/02/2026)",
+      "https://www.cut.org.br/noticias/carnaval-nao-e-feriado-nacional-entenda-o-que-vale-para-trabalhadores-6ef9"
+    ],
+    [
+      "Diário do Rio — Feriados no Rio de Janeiro em 2027 (12/10/2026)",
+      "https://diariodorio.com/rio-de-janeiro/2026/10/12/feriados-no-rio-de-janeiro-em-2027.html"
+    ]
+  ],
+  "related": [
+    "delivery-no-natal-e-ano-novo",
+    "como-calcular-taxa-de-entrega",
+    "sistema-para-distribuidora-de-bebidas",
+    "pedido-para-retirada-no-balcao",
+    "combo-para-hamburgueria",
+    "como-vender-mais-em-janeiro"
+  ]
+}

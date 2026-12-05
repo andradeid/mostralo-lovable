@@ -1,0 +1,331 @@
+{
+  "slug": "sistema-para-hamburgueria",
+  "title": "Sistema para hamburgueria: pedido, cozinha e delivery",
+  "h1": "Sistema para hamburgueria: do pedido à chapa e à entrega, sem confusão no pico das 20h",
+  "description": "Sistema para hamburgueria que aguenta o pico da noite: o que precisa ter, a linha da chapa à entrega, pedido agendado, tempo honesto e quanto sobra por pedido.",
+  "excerpt": "O que um sistema para hamburgueria precisa ter para o pico das 20h não virar atraso: adicionais escritos, linha da chapa ao despacho, pedido agendado, tempo honesto e custo de cada canal.",
+  "date": "2026-12-04",
+  "readMinutes": 8,
+  "category": "Por segmento",
+  "keywords": [
+    "sistema para hamburgueria",
+    "sistema de delivery para hamburgueria",
+    "programa para hamburgueria",
+    "cardápio digital para hamburgueria",
+    "tela de cozinha hamburgueria",
+    "delivery próprio hamburgueria"
+  ],
+  "image": "/images/guias/sistema-para-hamburgueria.jpg",
+  "imageAlt": "Dono de hamburgueria de avental olha o celular no balcão à noite, com hambúrgueres na chapa e sacolas de entrega prontas ao fundo: a rotina que um sistema para hamburgueria organiza",
+  "intro": [
+    "Um bom **sistema para hamburgueria** recebe o pedido com cada adicional escrito, coloca tudo numa fila só para a chapa, mostra quanto tempo cada pedido está esperando e ajuda a espalhar o movimento para a cozinha não travar às 20h. Na hamburgueria, quase tudo acontece em duas horas da noite, e é ali que o sistema precisa funcionar.",
+    "Neste guia você vê por que o pico da hamburgueria é tão concentrado, o que o sistema precisa ter, como organizar a linha da chapa até a entrega, como usar tempo de entrega e pedido agendado a seu favor e quanto sobra de cada pedido no aplicativo e no seu próprio link. Os números de exemplo são para você trocar pelos seus."
+  ],
+  "sections": [
+    {
+      "h2": "Por que a hamburgueria trava às 20h",
+      "blocks": [
+        {
+          "p": "O hambúrguer é o campeão do delivery, e o movimento dele é concentrado. Os dados do iFood divulgados no Dia do Hambúrguer de 2026 mostram o tamanho disso:"
+        },
+        {
+          "ul": [
+            "Mais de 150 milhões de pedidos de hambúrguer entre maio de 2025 e abril de 2026, 15% a mais do que os 130 milhões do período anterior.",
+            "Mais de 80% dos pedidos acontecem no jantar, com o pico por volta das 20h.",
+            "O lanche da tarde, perto das 17h, cresceu mais de 46%, e o almoço, 21%.",
+            "O clássico cheeseburger e o X-salada são os mais pedidos, e o combo mais comum é de dois sanduíches com desconto."
+          ]
+        },
+        {
+          "p": "Quando 80% do dia cabe numa janela curta, a chapa vira um funil. O problema não é vender pouco: é receber mais pedidos do que a cozinha fecha na mesma meia hora."
+        },
+        {
+          "p": "Exemplo: uma hamburgueria com um chapeiro e um montador fecha 10 lanches a cada 15 minutos, ou 40 por hora. Numa sexta, entram 25 pedidos entre 19h45 e 20h15, com 2 lanches em média: 50 lanches em 30 minutos. Nesse tempo, a cozinha fecha 20. Sobram 30 lanches na fila, que levam mais 45 minutos. O último pedido das 20h15 só sai da cozinha perto das 21h, antes de contar a entrega."
+        }
+      ]
+    },
+    {
+      "h2": "O que um sistema para hamburgueria precisa ter",
+      "blocks": [
+        {
+          "p": "Antes de escolher, compare as funções com a sua noite de sexta. Esta tabela mostra o que pesar e o que perguntar:"
+        },
+        {
+          "table": {
+            "head": [
+              "Função",
+              "Por que importa na hamburgueria",
+              "Pergunta para fazer"
+            ],
+            "rows": [
+              [
+                "Cardápio online com adicionais",
+                "Ponto da carne, extras e o sem cebola chegam escritos",
+                "Dá para ter escolha obrigatória e limite de extras?"
+              ],
+              [
+                "Fila única da cozinha",
+                "Delivery, retirada e balcão na mesma ordem de chegada",
+                "Mostra há quanto tempo cada pedido espera?"
+              ],
+              [
+                "Impressão automática",
+                "O pedido sai na térmica sem alguém copiar",
+                "Imprime sozinho quando o pedido é aceito?"
+              ],
+              [
+                "Tempo de entrega editável",
+                "O cliente vê um prazo que a cozinha consegue cumprir",
+                "Dá para mudar o tempo no meio da noite?"
+              ],
+              [
+                "Pausa de pedidos e de produto",
+                "Acabou o bacon ou a fila estourou, você segura a entrada",
+                "Pausa em um toque, sem fechar a loja?"
+              ],
+              [
+                "Pedido agendado",
+                "Parte do movimento sai do pico e vai para 19h ou 21h",
+                "O cliente escolhe o horário no próprio pedido?"
+              ],
+              [
+                "Regiões e taxa de entrega",
+                "Cada bairro com a taxa certa, sem calcular no WhatsApp",
+                "Cobra por região ou por distância?"
+              ],
+              [
+                "Pedido sem comissão no seu link",
+                "Cada pedido direto deixa mais dinheiro no caixa",
+                "Cobra porcentagem por pedido?"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Se a casa também tem salão e balcão forte, com comanda e ficha técnica do lanche, o guia de [sistema para lanchonete](/guia/sistema-para-lanchonete) cobre essa parte. Aqui o foco é o delivery da hamburgueria."
+        }
+      ]
+    },
+    {
+      "h2": "A linha da hamburgueria: chapa, montagem, embalagem e despacho",
+      "blocks": [
+        {
+          "p": "A hamburgueria que entrega no prazo trabalha como uma linha: cada pessoa faz uma etapa e passa adiante. O sistema entra para que ninguém precise ler conversa de WhatsApp no meio da chapa:"
+        },
+        {
+          "ol": [
+            "**Pedido aceito:** sai impresso ou aparece na tela da cozinha com o número, o tipo (entrega ou retirada) e cada adicional escrito.",
+            "**Chapa:** o chapeiro olha a fila por ordem de chegada e vê os pontos da carne de todos os lanches da vez.",
+            "**Montagem:** o montador confere pão, molho, queijo e o que o cliente pediu para tirar.",
+            "**Embalagem:** batata e bebida entram na sacola conferindo a via do pedido, item por item.",
+            "**Despacho:** a sacola vai para a prateleira do entregador ou do balcão de retirada, e o pedido muda de status."
+          ]
+        },
+        {
+          "img": "/images/guias/sistema-para-hamburgueria-2.jpg",
+          "alt": "Diagrama do sistema para hamburgueria: linha da chapa, montagem, embalagem e despacho, e a fila do pico das 20h com e sem pedidos agendados, com o último lanche saindo às 21h ou às 20h30",
+          "caption": "Sistema para hamburgueria: a linha do pedido e o efeito do pedido agendado no pico (valores de exemplo)"
+        },
+        {
+          "p": "Os erros mais caros acontecem entre a montagem e a embalagem: o molho que ficou, o refrigerante trocado. Uma via impressa por pedido, grampeada na sacola, resolve a maior parte. O guia de [impressora térmica para pedidos](/guia/impressora-termica-para-pedidos) mostra qual comprar."
+        },
+        {
+          "tip": "Troque texto livre por escolha pronta. Ponto da carne como escolha obrigatória, tirar ingrediente sem custo e extras pagos com limite fazem o pedido chegar sempre do mesmo jeito. Para montar extras e combos sem perder margem, veja o guia de [combo para hamburgueria](/guia/combo-para-hamburgueria)."
+        }
+      ]
+    },
+    {
+      "h2": "Como segurar o pico: tempo honesto, pausa e pedido agendado",
+      "blocks": [
+        {
+          "p": "Você não controla quando o cliente sente fome, mas controla o que ele vê na hora de pedir. Três alavancas fazem diferença:"
+        },
+        {
+          "ul": [
+            "**Tempo de entrega honesto:** no pico, aumente o prazo mostrado na loja. Cliente avisado de 60 minutos reclama menos do que cliente que esperava 30.",
+            "**Pausa:** se a fila passou do que a cozinha fecha, pause novos pedidos por alguns minutos ou desligue o item que acabou, em vez de aceitar e atrasar todo mundo.",
+            "**Pedido agendado:** quem já sabe que vai jantar às 19h30 pode escolher o horário no pedido. Esse pedido sai do pico e entra na hora em que a chapa tem folga."
+          ]
+        },
+        {
+          "p": "Voltando ao exemplo: se 10 dos 25 pedidos do pico tivessem sido marcados para 19h ou 19h30, entrariam 15 pedidos, ou 30 lanches, entre 19h45 e 20h15. A cozinha fecha 20, sobram 10, e o último pedido sai às 20h30 em vez das 21h."
+        },
+        {
+          "table": {
+            "head": [
+              "Horário",
+              "O que fazer"
+            ],
+            "rows": [
+              [
+                "17h às 19h",
+                "Divulgar o pedido agendado no status e nos stories"
+              ],
+              [
+                "19h às 19h45",
+                "Fazer os agendados e adiantar o preparo"
+              ],
+              [
+                "19h45 às 20h30",
+                "Subir o tempo de entrega e pausar o item que acabar"
+              ],
+              [
+                "Depois das 21h",
+                "Voltar o tempo ao normal e conferir o que sobrou"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Para o balcão no mesmo horário, as saídas estão em [como reduzir fila na lanchonete](/guia/como-reduzir-fila-na-lanchonete)."
+        }
+      ]
+    },
+    {
+      "h2": "Delivery da hamburgueria: rota, retirada e cliente avisado",
+      "blocks": [
+        {
+          "p": "Lanche bom chega quente. Na entrega, o que mais pesa é o tempo entre a sacola fechada e a porta do cliente:"
+        },
+        {
+          "ul": [
+            "**Agrupe por região:** dois pedidos prontos do mesmo bairro saem juntos; um do lado oposto sai sozinho.",
+            "**Taxa por região:** defina a taxa de cada bairro antes, com a conta do guia de [taxa de entrega](/guia/como-calcular-taxa-de-entrega).",
+            "**Retirada no balcão:** é o pedido mais barato de atender e não depende de entregador. Vale divulgar, como mostra o guia de [pedido para retirada](/guia/pedido-para-retirada-no-balcao).",
+            "**Cliente avisado:** mensagem de pedido confirmado e de saiu para entrega evita a pergunta de cadê meu lanche no WhatsApp, que tira alguém da linha."
+          ]
+        },
+        {
+          "p": "E o pedido precisa começar fácil: o cliente que vê o lanche no Instagram deve chegar ao cardápio com um toque. O passo a passo está em [link na bio com cardápio digital](/guia/link-na-bio-cardapio-digital)."
+        }
+      ]
+    },
+    {
+      "h2": "Quanto sobra de cada pedido: aplicativo ou link próprio",
+      "blocks": [
+        {
+          "p": "O aplicativo traz cliente novo, e muita hamburgueria depende dele. Mas cada canal deixa um valor diferente no caixa. Segundo as condições publicadas em junho de 2026, o iFood cobra no Plano Básico (entrega sua) 12% por pedido e, no Plano Entrega (entregador da plataforma), 23%. Pedido pago pelo app tem mais 3,2%, e há mensalidade de R$ 110 ou R$ 150 para quem vende acima de R$ 1.800 no mês."
+        },
+        {
+          "table": {
+            "head": [
+              "Exemplo: pedido de R$ 60",
+              "Taxas",
+              "Fica com a hamburgueria"
+            ],
+            "rows": [
+              [
+                "iFood Plano Básico, pago na entrega",
+                "12% = R$ 7,20",
+                "R$ 52,80"
+              ],
+              [
+                "iFood Plano Básico, pago pelo app",
+                "15,2% = R$ 9,12",
+                "R$ 50,88"
+              ],
+              [
+                "iFood Plano Entrega, pago pelo app",
+                "26,2% = R$ 15,72",
+                "R$ 44,28"
+              ],
+              [
+                "Seu link, pago na entrega ou no seu Pix",
+                "nenhuma comissão por pedido",
+                "R$ 60,00"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "No Plano Entrega, o entregador é da plataforma; no Básico e no seu link, a entrega é custo seu, coberto pela taxa de entrega. Exemplo de mês: 600 pedidos de R$ 60 no Plano Básico pagos pelo app são R$ 5.472 de taxas. Se 180 desses pedidos (30%) passarem para o seu link, ficam R$ 1.641,60 a mais no caixa."
+        },
+        {
+          "tip": "Não precisa sair do app de uma vez. Use o seu link para o cliente que já conhece a casa, com cupom só para quem pede direto. A conta completa está em [delivery próprio sem comissão](/guia/delivery-proprio-sem-comissao)."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar a hamburgueria no Mostralo",
+      "blocks": [
+        {
+          "p": "No Mostralo, o mesmo cadastro serve para o cardápio online, o balcão e a cozinha. O passo a passo:"
+        },
+        {
+          "ol": [
+            "**Cadastre os lanches em Produtos,** com foto e preço. Use **Variações** para simples e duplo, cada uma com o seu preço.",
+            "**Crie os grupos de adicionais:** ponto da carne obrigatório, tirar ingrediente sem custo e extras pagos com limite de escolhas. Ligue cada grupo aos lanches certos.",
+            "**Configure a entrega:** regiões com a taxa de cada uma, retirada no balcão, tempo de entrega mostrado na loja e pedidos agendados, se quiser espalhar o pico.",
+            "**Organize a cozinha:** a tela da Cozinha mostra a fila com adicionais e tempo de espera, que muda de cor aos 5, 10 e 15 minutos. Com o app Mostralo Pedidos, no Android, o pedido sai sozinho na impressora térmica.",
+            "**No pico,** mude o tempo de entrega, desligue o produto que acabou ou pause novos pedidos em Horário de funcionamento.",
+            "**Avise o cliente:** com o WhatsApp da loja conectado ao Mostralo, as mensagens automáticas avisam quando o pedido é confirmado, sai para entrega ou fica pronto para retirar.",
+            "**Veja os números** em Relatórios: vendas por dia, por produto e por canal, para saber o que vende no pico."
+          ]
+        },
+        {
+          "p": "Veja também a página da [hamburgueria no Mostralo](/nicho-hamburguerias) e todos os recursos em [funcionalidades](/funcionalidades)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: o sistema para hamburgueria que segura o pico da noite",
+    "p": [
+      "Com o Mostralo, sua hamburgueria tem cardápio online com o seu endereço, adicionais que chegam escritos, fila da cozinha com tempo de espera e impressão automática pelo app. Você ajusta o tempo de entrega, pausa o que acabou e aceita pedido agendado para tirar movimento do pico. Os pedidos do seu link não pagam comissão por pedido (receber online pelo Mostralo tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Cardápio online com variações e adicionais obrigatórios e com limite",
+      "Tela da cozinha com tempo de espera e impressão automática pelo app Mostralo Pedidos",
+      "Tempo de entrega editável, pausa de pedidos e pedidos agendados",
+      "Regiões de entrega com taxa, retirada no balcão e relatórios por canal"
+    ]
+  },
+  "faq": [
+    [
+      "Qual o melhor sistema para hamburgueria delivery?",
+      "O que recebe o pedido com os adicionais escritos, coloca delivery e retirada na mesma fila da cozinha, imprime sozinho, deixa mudar o tempo de entrega e pausar pedidos no pico e não cobra comissão por pedido no seu próprio link."
+    ],
+    [
+      "Qual o horário de pico da hamburgueria?",
+      "O jantar. Pelos dados do iFood de maio de 2025 a abril de 2026, mais de 80% dos pedidos de hambúrguer acontecem à noite, com pico por volta das 20h. O lanche da tarde, perto das 17h, foi o horário que mais cresceu."
+    ],
+    [
+      "Como diminuir o atraso no delivery da hamburgueria?",
+      "Mostre um tempo de entrega que a cozinha cumpre, suba o prazo no pico, pause pedidos quando a fila passar da capacidade, aceite pedido agendado para tirar parte do movimento das 20h e agrupe entregas da mesma região."
+    ],
+    [
+      "Quanto o iFood cobra de uma hamburgueria?",
+      "Pelas condições publicadas em junho de 2026, 12% por pedido no Plano Básico e 23% no Plano Entrega, mais 3,2% quando o pedido é pago pelo app, e mensalidade de R$ 110 ou R$ 150 acima de R$ 1.800 de vendas no mês. Confira o seu contrato, porque as condições mudam."
+    ],
+    [
+      "O Mostralo cobra comissão por pedido da hamburgueria?",
+      "Não. Os pedidos do seu cardápio online não pagam comissão por pedido. Só existe taxa se você escolher receber o pagamento online pelo Mostralo."
+    ]
+  ],
+  "sources": [
+    [
+      "CNN Brasil: Dia do Hambúrguer, pedidos já somam mais de 150 milhões em plataforma (dados iFood, 28/05/2026)",
+      "https://www.cnnbrasil.com.br/economia/negocios/dia-do-hamburguer-pedidos-ja-somam-mais-de-150-milhoes-em-plataforma/"
+    ],
+    [
+      "Propmark: hambúrguer registra alta de 15% e ultrapassa 150 milhões de pedidos no iFood (28/05/2026)",
+      "https://propmark.com.br/negocios-e-consumo/hamburguer-registra-alta-de-15-no-consumo-e-ultrapassa-150-milhoes-de-pedidos-no-ifood"
+    ],
+    [
+      "Diário do Pará: como cadastrar uma loja, escolher plano e calcular taxas no iFood (20/06/2026)",
+      "https://diariodopara.com.br/seu-bolso/veja-como-cadastrar-uma-loja-escolher-plano-e-calcular-taxas-no-ifood/"
+    ],
+    [
+      "Saipos: planos iFood, taxas e mensalidade (atualizado em 23/06/2025)",
+      "https://saipos.com/integracoes/ifood/planos-ifood"
+    ]
+  ],
+  "related": [
+    "sistema-para-lanchonete",
+    "combo-para-hamburgueria",
+    "delivery-proprio-sem-comissao",
+    "impressora-termica-para-pedidos",
+    "link-na-bio-cardapio-digital",
+    "como-calcular-taxa-de-entrega"
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "slug": "cardapio-digital-para-restaurante",
+  "title": "Cardápio digital para restaurante: à la carte e executivo",
+  "h1": "Cardápio digital para restaurante: à la carte, executivo do almoço e pedido na mesa num cardápio só",
+  "description": "Cardápio digital para restaurante: como organizar categorias, prato com acompanhamento, porção para dois, executivo do almoço, pedido na mesa e taxa de serviço.",
+  "excerpt": "Como montar o cardápio digital do restaurante para o executivo do almoço, o à la carte, a mesa e o delivery: categorias, acompanhamentos, porção para dois, retirada marcada e taxa de serviço.",
+  "date": "2026-12-04",
+  "readMinutes": 8,
+  "category": "Delivery e pedidos",
+  "keywords": [
+    "cardápio digital para restaurante",
+    "cardápio digital restaurante à la carte",
+    "cardápio de prato executivo",
+    "cardápio online para restaurante",
+    "pedido na mesa restaurante",
+    "taxa de serviço no cardápio"
+  ],
+  "image": "/images/guias/cardapio-digital-para-restaurante.jpg",
+  "imageAlt": "Dona de restaurante no salão confere o cardápio digital para restaurante no celular, ao lado de uma mesa posta com prato executivo, enquanto clientes almoçam ao fundo",
+  "intro": [
+    "Um bom **cardápio digital para restaurante** usa um cadastro só para três jeitos de pedir: na mesa, para retirar e para entregar. Ele separa o executivo do almoço do à la carte, transforma acompanhamento e ponto da carne em escolha pronta e deixa claro o que é para uma pessoa e o que serve duas.",
+    "Neste guia você vê como organizar as categorias, como montar o prato com acompanhamento e a porção para dois com uma conta que fecha, como fazer o executivo andar rápido no almoço, o que muda no pedido na mesa e na taxa de serviço e como escolher o que vai para o delivery. No fim, o passo a passo no Mostralo."
+  ],
+  "sections": [
+    {
+      "h2": "Cardápio digital para restaurante: um cadastro para três jeitos de pedir",
+      "blocks": [
+        {
+          "p": "O restaurante tem ritmos diferentes no mesmo dia. No almoço, o cliente tem pouco tempo e quer o executivo. À noite e no fim de semana, ele escolhe com calma no à la carte. E, nos dois horários, alguém pede para retirar ou para entregar."
+        },
+        {
+          "table": {
+            "head": [
+              "Ponto",
+              "Executivo do almoço",
+              "À la carte"
+            ],
+            "rows": [
+              [
+                "Quando",
+                "Dias úteis, perto do meio-dia",
+                "Noite e fim de semana"
+              ],
+              [
+                "O que o cliente quer",
+                "Rapidez e preço fechado",
+                "Escolher, dividir e pedir mais uma rodada"
+              ],
+              [
+                "Escolhas no pedido",
+                "Prato do dia, acompanhamento e bebida",
+                "Entrada, prato, ponto da carne e porção"
+              ],
+              [
+                "Onde o cardápio ajuda",
+                "Pedido antecipado e retirada com hora marcada",
+                "Pedido na mesa e conta somada sozinha"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Para ter uma referência de preço, a pesquisa do Procon-SP de junho de 2026, feita na cidade de São Paulo, encontrou prato executivo de frango por R$ 45,00 em média e prato feito por R$ 40,04. O valor muda muito de bairro para bairro, então use a pesquisa como referência, não como tabela."
+        }
+      ]
+    },
+    {
+      "h2": "Como organizar as categorias do cardápio digital",
+      "blocks": [
+        {
+          "p": "O cliente decide rolando a tela. A ordem das categorias faz a venda: primeiro o que ele veio buscar, depois o que aumenta a conta. Uma ordem que funciona para a maioria dos restaurantes:"
+        },
+        {
+          "ol": [
+            "Executivo ou prato do dia, só no horário do almoço.",
+            "Entradas e porções para compartilhar.",
+            "Pratos principais, separados por carne, frango, peixe e massa quando a lista for grande.",
+            "Pratos para dois.",
+            "Acompanhamentos avulsos.",
+            "Sobremesas.",
+            "Bebidas."
+          ]
+        },
+        {
+          "ul": [
+            "**Nome claro:** Filé à parmegiana com arroz e fritas diz mais do que Especial da casa.",
+            "**Descrição com medida:** gramatura da carne, o que acompanha e quantas pessoas serve.",
+            "**Foto real do prato:** a do seu prato, na sua louça, com luz natural.",
+            "**Poucas categorias:** de 5 a 8 já cobrem quase todo restaurante; mais do que isso faz o cliente se perder."
+          ]
+        },
+        {
+          "tip": "Coloque em destaque os 4 ou 5 pratos que mais saem e que viajam bem. Eles aparecem primeiro e servem tanto para quem está na mesa quanto para quem pede em casa."
+        }
+      ]
+    },
+    {
+      "h2": "Prato com acompanhamento, ponto da carne e porção para dois",
+      "blocks": [
+        {
+          "p": "É no detalhe que o pedido do restaurante dá errado: o acompanhamento que ninguém anotou, o ponto da carne esquecido, a porção que o cliente achou que era para dois. No cardápio digital, cada detalhe vira uma escolha:"
+        },
+        {
+          "ul": [
+            "**Acompanhamentos inclusos:** grupo obrigatório com mínimo e máximo de 2 escolhas, sem custo (arroz, fritas, purê, salada, farofa).",
+            "**Ponto da carne:** grupo obrigatório com 1 escolha (mal passado, ao ponto, bem passado).",
+            "**Acompanhamento extra:** grupo opcional, com preço em cada item.",
+            "**Tamanho:** individual e para dois como variações do mesmo prato, cada uma com o seu preço."
+          ]
+        },
+        {
+          "img": "/images/guias/cardapio-digital-para-restaurante-2.jpg",
+          "alt": "Diagrama do cardápio digital para restaurante: categorias com o executivo só no almoço, prato com tamanho individual ou para dois, acompanhamentos e ponto da carne obrigatórios, e pedido na mesa, retirada com hora marcada e delivery",
+          "caption": "Cardápio digital para restaurante: um cardápio para a mesa, a retirada e o delivery (preços de exemplo)"
+        },
+        {
+          "p": "Exemplo de porção para dois: o filé com fritas individual custa R$ 68 e serve uma pessoa. A versão para dois sai por R$ 119, ou R$ 59,50 por pessoa. Dois individuais dariam R$ 136, então o casal economiza R$ 17 (12,5%) e o restaurante vende um prato maior numa mesa só. Confira na ficha técnica se o custo da porção para dois cabe nesse preço, com a conta do guia de [margem de lucro](/guia/como-calcular-margem-de-lucro)."
+        }
+      ]
+    },
+    {
+      "h2": "Executivo do almoço: rápido no salão e com hora marcada para retirada",
+      "blocks": [
+        {
+          "p": "O executivo vive de velocidade. Quanto menos o cliente espera para pedir e receber, mais mesas giram no almoço. O cardápio digital ajuda de três jeitos:"
+        },
+        {
+          "ul": [
+            "**Executivo só no horário dele:** ligue os pratos do executivo perto das 11h e desligue no fim do almoço, para que não apareçam à noite.",
+            "**Pedido antecipado para retirada:** quem trabalha perto pede às 11h e escolhe retirar às 12h15. Chega, paga e leva, sem fila.",
+            "**Pedido de empresa:** o escritório que almoça junto manda os pedidos com antecedência para o mesmo horário, e a cozinha prepara em lote."
+          ]
+        },
+        {
+          "p": "Exemplo: um restaurante serve 60 executivos entre 11h30 e 14h. Se 15 chegam como pedido agendado antes das 11h30, a cozinha já sabe quanto de cada prato separar e o salão fica para quem senta. A conta e as dicas de horário marcado estão em [pedido para retirada no balcão](/guia/pedido-para-retirada-no-balcao)."
+        },
+        {
+          "p": "Se o restaurante também vende marmita ou kit da semana, o guia de [cardápio digital para marmitaria](/guia/cardapio-digital-para-marmitaria) mostra como organizar os dois cardápios."
+        }
+      ]
+    },
+    {
+      "h2": "Pedido na mesa e taxa de serviço",
+      "blocks": [
+        {
+          "p": "No salão, o cardápio digital pode só mostrar os pratos ou também receber o pedido. Com o QR Code na mesa, o cliente pede pelo celular, o item entra na comanda da mesa e segue para a cozinha. O garçom fica livre para servir e tirar dúvida. O passo a passo está em [cardápio QR Code na mesa](/guia/cardapio-qr-code-na-mesa)."
+        },
+        {
+          "p": "Na hora da conta, entra a taxa de serviço. Segundo o Procon-SP, em reportagem de junho de 2026, ela é opcional para o cliente e o restaurante precisa informar o percentual antes, no cardápio ou na entrada. Por isso:"
+        },
+        {
+          "ul": [
+            "Escreva o percentual da taxa de serviço no cardápio digital, na descrição da loja ou na categoria de bebidas, que todo mundo abre.",
+            "No fechamento, inclua a taxa só se o cliente concordar.",
+            "Exemplo: conta de R$ 180 com 10% de serviço fica R$ 198. Se o cliente não quiser pagar a taxa, a conta é R$ 180."
+          ]
+        },
+        {
+          "p": "Para fechar a conta da mesa sem item esquecido, veja também o guia de [comanda digital](/guia/comanda-digital-para-bar)."
+        },
+        {
+          "tip": "Algumas cidades e estados têm lei que obriga a ter cardápio impresso além do digital. Confira a regra da sua cidade; o guia do cardápio QR Code na mesa traz exemplos. Este guia é informativo e não substitui a orientação do Procon ou de um advogado."
+        }
+      ]
+    },
+    {
+      "h2": "Delivery do restaurante: o que viaja bem",
+      "blocks": [
+        {
+          "p": "Numa pesquisa da Abrasel encomendada pela 99Food, com 1.710 empresários em agosto de 2026, 78% disseram que o salão e o delivery saem da mesma linha de produção, e 35% contaram que a qualidade cai no pico, com o delivery como o canal mais afetado. No restaurante, isso pede escolha:"
+        },
+        {
+          "ul": [
+            "**Divulgue no link do delivery os pratos que aguentam a viagem:** carnes com molho, massas ao sugo, arroz e feijão, saladas com molho à parte.",
+            "**Avise na descrição** quando um prato é melhor no salão, como fritura crocante ou prato gratinado servido na hora.",
+            "**Embalagem certa:** molho e salada separados, fritura em embalagem com saída de vapor.",
+            "**Retirada e entrega com taxa certa:** a conta da taxa está no guia de [taxa de entrega](/guia/como-calcular-taxa-de-entrega)."
+          ]
+        },
+        {
+          "p": "Para o cliente que conheceu o restaurante pelo Instagram, deixe o cardápio a um toque, como mostra o guia de [link na bio com cardápio digital](/guia/link-na-bio-cardapio-digital). Mais guias de mesa e delivery em [Delivery e pedidos](/conteudos/categoria/delivery-e-pedidos)."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar o cardápio do restaurante no Mostralo",
+      "blocks": [
+        {
+          "p": "No Mostralo, o mesmo cardápio serve para a mesa, a retirada, o delivery e o balcão. O passo a passo:"
+        },
+        {
+          "ol": [
+            "**Crie as categorias** na ordem do cardápio: executivo, entradas, principais, pratos para dois, acompanhamentos, sobremesas e bebidas.",
+            "**Cadastre os pratos** com foto, descrição e preço. Use **Variações** para individual e para dois e marque como destaque os que mais saem.",
+            "**Monte os grupos de adicionais:** acompanhamentos com mínimo e máximo de escolhas, ponto da carne obrigatório e extras pagos. Ligue cada grupo aos pratos certos.",
+            "**No almoço,** ligue os pratos do executivo; no fim do horário, desligue. Prato desligado some do cardápio na hora.",
+            "**Ative pedidos agendados** para a retirada com hora marcada e configure as regiões e a taxa de entrega.",
+            "**Ligue a mesa:** cada mesa ganha o seu QR Code, e o pedido entra na comanda. Você escolhe se o garçom aprova antes de ir para a cozinha.",
+            "**Feche a conta** pela comanda, com forma de pagamento, desconto e taxa de serviço só quando o cliente aceitar. Com o app Mostralo Pedidos, no Android, os pedidos saem na impressora térmica."
+          ]
+        },
+        {
+          "p": "Veja todos os recursos em [funcionalidades](/funcionalidades)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: o cardápio digital para restaurante que serve a mesa, a retirada e o delivery",
+    "p": [
+      "Com o Mostralo, seu restaurante tem um cardápio digital com o seu endereço, onde o cliente escolhe acompanhamentos, ponto da carne e tamanho sem erro, pede na mesa pelo QR Code ou marca a hora de retirar o executivo. A comanda soma a conta, com taxa de serviço só quando o cliente aceita, e os pedidos do seu link não pagam comissão por pedido (receber online pelo Mostralo tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Categorias, variações e grupos de acompanhamento com mínimo e máximo",
+      "QR Code por mesa com pedido direto na comanda e aprovação do garçom",
+      "Pedidos agendados para retirada do almoço e entrega por região com taxa",
+      "Comanda com taxa de serviço, desconto e impressão pelo app Mostralo Pedidos"
+    ]
+  },
+  "faq": [
+    [
+      "Como fazer um cardápio digital para restaurante?",
+      "Separe as categorias na ordem em que o cliente decide (executivo, entradas, principais, pratos para dois, sobremesas e bebidas), cadastre cada prato com foto real, descrição com gramatura e preço, e transforme acompanhamento e ponto da carne em escolhas obrigatórias. Depois, use o mesmo cardápio na mesa, na retirada e no delivery."
+    ],
+    [
+      "Dá para ter cardápio de almoço e de jantar diferentes?",
+      "Sim. Deixe o executivo numa categoria própria e ligue os pratos dele só no horário do almoço. À noite, eles somem e fica o à la carte. No Mostralo, você liga e desliga os pratos no painel; a troca não é automática pelo relógio."
+    ],
+    [
+      "O restaurante pode cobrar taxa de serviço de 10%?",
+      "Pode sugerir, mas o pagamento é opcional para o cliente. Segundo o Procon-SP, o percentual precisa ser informado antes, no cardápio ou na entrada, e só entra na conta se o cliente aceitar."
+    ],
+    [
+      "Como colocar porção para duas pessoas no cardápio digital?",
+      "Cadastre o prato com duas variações, individual e para dois, cada uma com o seu preço, e escreva na descrição quantas pessoas cada uma serve. No exemplo do guia, o individual custa R$ 68 e o para dois, R$ 119."
+    ],
+    [
+      "Cardápio QR Code substitui o cardápio impresso?",
+      "Depende da cidade. Algumas cidades e estados têm lei que exige o cardápio impresso disponível. Confira a regra local antes de tirar o cardápio de papel das mesas."
+    ]
+  ],
+  "sources": [
+    [
+      "Procon-SP: pesquisa de preços em restaurantes, levantamento de junho de 2026 (28/07/2026)",
+      "https://www.procon.sp.gov.br/wp-content/uploads/2026/07/Pesquisa-Restaurantes-div-julho26.pdf"
+    ],
+    [
+      "Acessa.com / Folhapress: tire dúvidas sobre taxa de serviço em restaurantes (03/06/2026)",
+      "https://www.acessa.com/noticias/2026/06/amp/328407-tire-duvidas-sobre-taxa-de-servico-em-restaurantes-que-chega-a-custar-15-em-sp.html"
+    ],
+    [
+      "Meio & Mensagem: delivery cresce, mas restaurantes ainda enfrentam gargalos (pesquisa Abrasel e 99Food, agosto de 2026)",
+      "https://www.meioemensagem.com.br/marketing/delivery-cresce-mas-restaurantes-ainda-enfrentam-gargalos"
+    ]
+  ],
+  "related": [
+    "cardapio-qr-code-na-mesa",
+    "comanda-digital-para-bar",
+    "cardapio-digital-para-marmitaria",
+    "pedido-para-retirada-no-balcao",
+    "link-na-bio-cardapio-digital",
+    "delivery-proprio-sem-comissao"
+  ]
+}

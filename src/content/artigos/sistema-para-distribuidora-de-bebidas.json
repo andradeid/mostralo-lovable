@@ -1,0 +1,298 @@
+{
+  "slug": "sistema-para-distribuidora-de-bebidas",
+  "title": "Sistema para distribuidora de bebidas: pedido e entrega",
+  "h1": "Sistema para distribuidora de bebidas e disk-bebidas: pedido rápido, entrega gelada e idade conferida na porta",
+  "description": "Sistema para distribuidora de bebidas e disk-bebidas: pedido rápido, fardo e combo com gelo, pico de sábado, idade mínima de 18 anos conferida na entrega e taxa.",
+  "excerpt": "O que um sistema para distribuidora de bebidas precisa ter: pedido em poucos toques, fardo e combo com gelo, pico de sábado, cliente fixo e a idade de quem recebe conferida na entrega.",
+  "date": "2026-12-04",
+  "readMinutes": 8,
+  "category": "Por segmento",
+  "keywords": [
+    "sistema para distribuidora de bebidas",
+    "sistema para disk bebidas",
+    "programa para distribuidora de bebidas",
+    "delivery de bebidas",
+    "venda de bebida alcoólica para menor",
+    "combo de cerveja com gelo"
+  ],
+  "image": "/images/guias/sistema-para-distribuidora-de-bebidas.jpg",
+  "imageAlt": "Dono de distribuidora de bebidas confere um pedido no celular ao lado de fardos de cerveja, sacos de gelo e um freezer cheio de latas: a rotina que um sistema para distribuidora de bebidas organiza",
+  "intro": [
+    "Um bom **sistema para distribuidora de bebidas** recebe o pedido em poucos toques, com unidade, fardo, gelada ou natural e combo com gelo já escritos, mostra o pico de sábado antes de ele chegar e deixa a regra da idade clara do cardápio até a porta: bebida alcoólica só para maiores de 18 anos, com documento conferido na entrega.",
+    "Neste guia você vê o que o sistema precisa ter, o que diz a lei sobre venda para menores e como conferir a idade na entrega, como montar o cardápio com fardos e combos, como segurar o pico da noite e do fim de semana, como atender o bar e o cliente fixo e o passo a passo no Mostralo. Os preços são exemplos."
+  ],
+  "sections": [
+    {
+      "h2": "O que um sistema para distribuidora de bebidas precisa ter",
+      "blocks": [
+        {
+          "p": "O cliente do disk-bebidas tem pressa e sabe o que quer: a cerveja de sempre, gelada, e um saco de gelo. O sistema precisa fazer esse pedido sair rápido e certo:"
+        },
+        {
+          "table": {
+            "head": [
+              "Função",
+              "Por que importa na distribuidora",
+              "Pergunta para fazer"
+            ],
+            "rows": [
+              [
+                "Loja online com busca e categorias",
+                "O cliente acha a marca em segundos",
+                "Abre rápido no celular, sem baixar app?"
+              ],
+              [
+                "Unidade, fardo e combo",
+                "Lata avulsa e fardo de 12 com preços diferentes",
+                "Cada tamanho tem o seu preço?"
+              ],
+              [
+                "Escolhas obrigatórias",
+                "Gelada ou natural e a confirmação de idade no pedido",
+                "Dá para exigir uma escolha antes de fechar?"
+              ],
+              [
+                "Pedido agendado",
+                "Festa de sábado pedida na quinta",
+                "O cliente escolhe dia e horário?"
+              ],
+              [
+                "Estoque que baixa com o pedido",
+                "Não vender a marca que acabou",
+                "O produto zerado sai da loja sozinho?"
+              ],
+              [
+                "PDV com leitor de código",
+                "Balcão rápido, porque bebida já vem com código de barras",
+                "Lê o código e soma o item sozinho?"
+              ],
+              [
+                "Regiões, taxa e pedido mínimo",
+                "Entrega que cobre o custo da moto",
+                "Mostra o pedido mínimo antes do carrinho?"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "h2": "Venda para menor de 18 anos: o que diz a lei e como conferir na entrega",
+      "blocks": [
+        {
+          "p": "É a regra que não pode falhar. O Estatuto da Criança e do Adolescente proíbe vender bebida alcoólica a menores de 18 anos, e a Lei 13.106/2015 transformou isso em crime:"
+        },
+        {
+          "ul": [
+            "**Crime:** vender, fornecer, servir, ministrar ou entregar bebida alcoólica a criança ou adolescente, ainda que de graça, tem pena de detenção de 2 a 4 anos e multa (art. 243 do ECA).",
+            "**Pena maior:** a Lei 15.234, de 7 de outubro de 2025, aumenta a pena de um terço até a metade se o menor consumir a bebida.",
+            "**Multa e interdição:** o art. 258-C do ECA prevê multa de R$ 3.000 a R$ 10.000 e interdição do estabelecimento até o pagamento."
+          ]
+        },
+        {
+          "p": "Repare que entregar também está na lei. No delivery, a responsabilidade não acaba no clique: um estudo da Fiocruz para o Ministério da Justiça, publicado em 2024, mostrou que a verificação mais comum na venda online de bebidas era uma caixinha de autodeclaração, das menos rigorosas e fácil de burlar. Por isso, a conferência que vale é a da porta:"
+        },
+        {
+          "ol": [
+            "Escreva na descrição da loja e de cada bebida alcoólica: venda proibida para menores de 18 anos, documento com foto na entrega.",
+            "Coloque nas bebidas alcoólicas uma escolha obrigatória de confirmação de idade. Ela avisa o cliente e aparece no pedido, mas não substitui o documento.",
+            "Na entrega e na retirada, peça documento com foto de quem recebe. Menor de idade ou sem documento: a bebida não fica, volta com o entregador.",
+            "Combine antes, por escrito na loja, como fica o pagamento quando a entrega é recusada por falta de documento.",
+            "Treine cada entregador e cada pessoa do balcão, inclusive quem cobre a folga."
+          ]
+        },
+        {
+          "img": "/images/guias/sistema-para-distribuidora-de-bebidas-2.jpg",
+          "alt": "Diagrama do sistema para distribuidora de bebidas: pedido com confirmação de idade, pedido impresso, documento com foto conferido na porta, entrega para maiores de 18 anos e combo de cerveja com gelo e carvão",
+          "caption": "Sistema para distribuidora de bebidas: a idade conferida na entrega e o cardápio com fardo e combo (preços de exemplo)"
+        },
+        {
+          "tip": "Este guia é informativo e não substitui a orientação de um advogado. Regras locais, como horário de venda de bebidas, podem existir na sua cidade: confira na prefeitura."
+        }
+      ]
+    },
+    {
+      "h2": "Cardápio da distribuidora: unidade, fardo, gelada e combo com gelo",
+      "blocks": [
+        {
+          "p": "O cardápio da distribuidora vende melhor quando o cliente não precisa perguntar nada. Organize por tipo (cervejas, refrigerantes, águas, destilados, vinhos, gelo e carvão) e use tamanhos e escolhas:"
+        },
+        {
+          "table": {
+            "head": [
+              "Exemplo",
+              "Preço",
+              "Por lata"
+            ],
+            "rows": [
+              [
+                "Lata 350 ml avulsa",
+                "R$ 4,49",
+                "R$ 4,49"
+              ],
+              [
+                "Fardo com 12 latas",
+                "R$ 49,90",
+                "R$ 4,16"
+              ],
+              [
+                "Combo: 12 latas, gelo 5 kg e carvão 3 kg",
+                "R$ 84,90",
+                "nenhum"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "No combo do exemplo, os itens separados somam R$ 87,88 (12 latas a R$ 4,49 = R$ 53,88, mais R$ 12,00 do gelo e R$ 22,00 do carvão). O cliente vê R$ 2,98 de vantagem, e você faz uma viagem com um pedido maior."
+        },
+        {
+          "ul": [
+            "**Gelada ou natural:** escolha obrigatória sem custo nas cervejas e refrigerantes.",
+            "**Gelo e carvão sugeridos:** ao colocar o fardo no carrinho, o cliente vê a sugestão de gelo e carvão.",
+            "**Leve mais, pague menos:** para fardos e caixas, veja as contas do guia [leve 3 pague 2](/guia/promocao-leve-x-pague-y)."
+          ]
+        },
+        {
+          "p": "Se a sua cidade tem açougue parceiro, o combo pode virar churrasco completo. As ideias de kit estão no guia de [sistema para açougue](/guia/sistema-para-acougue)."
+        }
+      ]
+    },
+    {
+      "h2": "Pico da noite e do fim de semana: entrega, pedido agendado e estoque",
+      "blocks": [
+        {
+          "p": "O disk-bebidas vive da noite e do fim de semana, e dezembro é o mês mais forte. Para as festas de 2026, a Associação Mineira de Supermercados projetou, nos supermercados de Minas Gerais, alta nas vendas de cerveja sem álcool (10%), vinho (8%), cerveja (6,7%), sucos (6,4%), refrigerantes (5,3%) e destilados (4,6%) em relação a 2025."
+        },
+        {
+          "p": "Exemplo: com 2 motos e entregas de 20 minutos ida e volta, a distribuidora faz 6 entregas por hora. No sábado, das 18h às 22h, cabem 24 entregas. Se chegam 36 pedidos, 12 vão esperar. Três saídas:"
+        },
+        {
+          "ul": [
+            "**Pedido agendado:** quem vai fazer churrasco no sábado pede na quinta e escolhe receber às 11h, quando a moto está livre.",
+            "**Tempo de entrega honesto:** no pico, aumente o prazo mostrado na loja em vez de prometer 30 minutos.",
+            "**Combo maior:** um pedido com fardo, gelo e carvão é uma viagem só, no lugar de três."
+          ]
+        },
+        {
+          "p": "No pico, o pior é vender a marca que acabou. Com estoque que baixa a cada pedido, o produto que zera fica indisponível e sai da loja. As dicas estão em [controle de estoque para delivery](/guia/controle-de-estoque-para-delivery), e o planejamento das festas em [delivery no Natal e Ano Novo](/guia/delivery-no-natal-e-ano-novo)."
+        }
+      ]
+    },
+    {
+      "h2": "Cliente fixo, bar do bairro e balcão com leitor de código",
+      "blocks": [
+        {
+          "p": "Boa parte da distribuidora é cliente que volta: o bar que repõe toda semana, o condomínio, a família que pede todo sábado. Trate cada grupo de um jeito:"
+        },
+        {
+          "ul": [
+            "**Etiquetas de clientes:** marque bar, condomínio e atacado para mandar a oferta certa, como mostra o guia de [etiquetas de clientes](/guia/etiquetas-de-clientes).",
+            "**Cupom para quem pede pelo link:** traz o cliente que hoje liga ou manda mensagem para o pedido escrito.",
+            "**Balcão rápido:** bebida quase sempre tem código de barras. Com o leitor no caixa, a venda sai sem procurar produto, como explica o guia de [leitor de código de barras](/guia/leitor-de-codigo-de-barras).",
+            "**Custo certo:** lance a entrada de cada compra para o custo médio acompanhar o preço do fornecedor."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Taxa de entrega, pedido mínimo e pagamento na porta",
+      "blocks": [
+        {
+          "p": "A entrega de bebida pesa e às vezes é longe. Três regras deixam a conta em ordem:"
+        },
+        {
+          "ol": [
+            "**Taxa por região:** cada bairro com a sua taxa, com a conta do guia de [taxa de entrega](/guia/como-calcular-taxa-de-entrega).",
+            "**Pedido mínimo:** evita mandar a moto por uma lata. O valor aparece no topo da loja, antes do carrinho.",
+            "**Frete grátis a partir de um valor:** puxa o fardo em vez da lata avulsa. Veja quando compensa em [frete grátis a partir de um valor](/guia/frete-gratis-a-partir-de-um-valor)."
+          ]
+        },
+        {
+          "p": "Na porta, aceite as formas que você configurou: dinheiro com troco, cartão na maquininha ou Pix. E a conferência do documento acontece antes de entregar a bebida, não depois de receber."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar a distribuidora no Mostralo",
+      "blocks": [
+        {
+          "p": "No Mostralo, a loja online, o balcão e o estoque usam o mesmo cadastro. O passo a passo:"
+        },
+        {
+          "ol": [
+            "**Cadastre as bebidas** por categoria, com foto, preço e código de barras. Use **Variações** para lata e fardo, cada uma com o seu preço, e ligue o controle de estoque.",
+            "**Crie os grupos de escolha:** Gelada ou natural, obrigatório e sem custo, e Confirmação de idade, obrigatório nas bebidas alcoólicas. Escreva a regra dos 18 anos na descrição da loja e das bebidas.",
+            "**Monte os combos** como produtos (fardo com gelo e carvão) e use o upsell para sugerir gelo e carvão quando o cliente põe a cerveja no carrinho.",
+            "**Configure a entrega:** regiões com taxa, pedido mínimo, tempo de entrega mostrado na loja e pedidos agendados com dia e horário.",
+            "**Receba e imprima:** com o app Mostralo Pedidos, no Android, o pedido sai na impressora térmica com as escolhas escritas, inclusive a confirmação de idade, para o entregador conferir o documento.",
+            "**No balcão,** venda pelo PDV com leitor de código de barras e feche o caixa no fim do dia."
+          ]
+        },
+        {
+          "p": "Veja também a página da [distribuidora no Mostralo](/nicho-distribuidoras) e todos os recursos em [funcionalidades](/funcionalidades)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: o sistema para distribuidora de bebidas que entrega rápido e dentro da lei",
+    "p": [
+      "Com o Mostralo, sua distribuidora tem loja online com o seu endereço, lata e fardo com preços próprios, combos com gelo e carvão, escolha de gelada ou natural e confirmação de idade no pedido, para o entregador conferir o documento na porta. O estoque baixa a cada venda, o balcão lê o código de barras e os pedidos do seu link não pagam comissão por pedido (receber online pelo Mostralo tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Variações de lata e fardo, combos e upsell de gelo e carvão",
+      "Escolhas obrigatórias de gelada ou natural e de confirmação de idade",
+      "Pedidos agendados, regiões com taxa, pedido mínimo e tempo de entrega",
+      "PDV com leitor de código de barras, estoque e impressão pelo app Mostralo Pedidos"
+    ]
+  },
+  "faq": [
+    [
+      "Qual o melhor sistema para distribuidora de bebidas?",
+      "O que recebe o pedido em poucos toques, tem lata, fardo e combo com preços próprios, exige escolhas como gelada ou natural, aceita pedido agendado, baixa o estoque a cada venda, lê código de barras no balcão e não cobra comissão por pedido no seu link."
+    ],
+    [
+      "Disk-bebidas pode entregar cerveja para menor de 18 anos?",
+      "Não. Vender, servir ou entregar bebida alcoólica a menor de 18 anos é crime pelo art. 243 do ECA, com detenção de 2 a 4 anos e multa, e a pena aumenta se o menor consumir. Na entrega, peça documento com foto de quem recebe."
+    ],
+    [
+      "A confirmação de idade no site basta?",
+      "Não. A autodeclaração avisa o cliente e fica registrada no pedido, mas é fácil de burlar. A conferência que vale é a do documento com foto na entrega ou na retirada."
+    ],
+    [
+      "Como montar combo de cerveja com gelo?",
+      "Some o preço dos itens separados e dê uma vantagem pequena que caiba na sua margem. No exemplo do guia, 12 latas, gelo de 5 kg e carvão de 3 kg somam R$ 87,88 e o combo sai por R$ 84,90."
+    ],
+    [
+      "O Mostralo cobra comissão por pedido da distribuidora?",
+      "Não. Os pedidos do seu link não pagam comissão por pedido. Só existe taxa se você escolher receber o pagamento online pelo Mostralo."
+    ]
+  ],
+  "sources": [
+    [
+      "Planalto: Lei 13.106/2015, que torna crime vender bebida alcoólica a menores (art. 243 e art. 258-C do ECA)",
+      "https://planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13106.htm"
+    ],
+    [
+      "Câmara dos Deputados: Lei 15.234, de 7 de outubro de 2025 (aumento de pena no art. 243 do ECA)",
+      "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15234-7-outubro-2025-798104-publicacaooriginal-176651-pl.html"
+    ],
+    [
+      "Ministério da Justiça / Fiocruz: comércio eletrônico de bebidas alcoólicas em São Paulo (relatório, 2024)",
+      "https://www.gov.br/mj/pt-br/assuntos/sua-protecao/politicas-sobre-drogas/obid/publicacoes-5/vol-9_comercio-eletronico-de-bebidas-alcoolicas-em-sao-paulos.pdf"
+    ],
+    [
+      "Diário do Comércio: indústria de bebidas de Minas espera alta na demanda nas festas de fim de ano (17/11/2026)",
+      "https://diariodocomercio.com.br/economia/industria-bebidas-minas-fim-ano/"
+    ]
+  ],
+  "related": [
+    "sistema-para-acougue",
+    "controle-de-estoque-para-delivery",
+    "leitor-de-codigo-de-barras",
+    "delivery-no-natal-e-ano-novo",
+    "frete-gratis-a-partir-de-um-valor",
+    "etiquetas-de-clientes"
+  ]
+}

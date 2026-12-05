@@ -1,0 +1,331 @@
+{
+  "slug": "comissao-de-barbeiro",
+  "title": "Comissão de barbeiro: quanto pagar e como calcular",
+  "h1": "Comissão de barbeiro: quanto pagar, como calcular e fechar o mês sem briga",
+  "description": "Comissão de barbeiro: os modelos (porcentagem, valor fixo, produto, salão parceiro), quanto dá para pagar, desconto, cartão e o fechamento do mês.",
+  "excerpt": "Como definir a comissão de barbeiro com conta na mão: modelos de comissão, quanto sobra para a barbearia em cada porcentagem, desconto e taxa de cartão, produto, Lei do Salão Parceiro e fechamento.",
+  "date": "2026-12-04",
+  "readMinutes": 8,
+  "category": "Gestão e vendas",
+  "keywords": [
+    "comissão de barbeiro",
+    "quanto pagar de comissão para barbeiro",
+    "como calcular comissão de barbearia",
+    "comissão de barbeiro sobre produto",
+    "salão parceiro barbearia",
+    "fechamento de comissão"
+  ],
+  "image": "/images/guias/comissao-de-barbeiro.jpg",
+  "imageAlt": "Dono de barbearia no balcão ao lado das cadeiras, conferindo no celular o fechamento da comissão de barbeiro da semana",
+  "intro": [
+    "A **comissão de barbeiro** é a parte do valor de cada atendimento que fica com o barbeiro, em porcentagem ou em valor fixo. A lei não define um percentual: ele é combinado entre a barbearia e o barbeiro. O certo é fazer a conta antes, porque a porcentagem decide quanto sobra para pagar aluguel, produtos e o próprio dono.",
+    "Neste guia você vê os modelos mais usados, a conta de quanto sobra em cada porcentagem, como tratar desconto, taxa de cartão e serviço dividido, a comissão sobre produto, o que muda com a Lei do Salão Parceiro e como fechar a semana ou o mês sem discussão."
+  ],
+  "sections": [
+    {
+      "h2": "Comissão de barbeiro: os modelos mais usados",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Modelo",
+              "Como funciona",
+              "Bom para"
+            ],
+            "rows": [
+              [
+                "Porcentagem por serviço",
+                "O barbeiro recebe uma parte de cada atendimento",
+                "A maioria das barbearias"
+              ],
+              [
+                "Valor fixo por serviço",
+                "Mesmo valor por atendimento, como R$ 20 por corte",
+                "Tabela simples, poucos serviços"
+              ],
+              [
+                "Porcentagem sobre produto",
+                "Parte da venda de pomada, óleo ou shampoo",
+                "Incentivar a venda no balcão"
+              ],
+              [
+                "Salão parceiro (cota-parte)",
+                "Contrato da Lei 13.352/2016: a barbearia retém a parte dela e repassa a do barbeiro",
+                "Barbeiro com CNPJ, sem carteira assinada"
+              ],
+              [
+                "Aluguel de cadeira",
+                "O barbeiro paga um valor fixo e fica com o que atende",
+                "Barbeiro com clientela própria"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Nenhuma lei fixa a porcentagem. Um artigo da Comunidade Sebrae do Paraná sobre comissão em salão lembra que o percentual é negociado e deve partir dos custos do negócio. É isso que a próxima conta mostra."
+        }
+      ]
+    },
+    {
+      "h2": "Quanto pagar: a conta que mostra o limite",
+      "blocks": [
+        {
+          "p": "Exemplo: uma barbearia com 3 cadeiras fatura R$ 30.000 por mês em serviços. Os custos fixos (aluguel, energia, água, internet, sistema e contador) somam R$ 7.000, e os variáveis (produtos usados no atendimento e taxas de cartão) R$ 3.000. Antes da comissão, sobram R$ 20.000."
+        },
+        {
+          "table": {
+            "head": [
+              "Comissão",
+              "Vai para os barbeiros",
+              "Sobra para a barbearia",
+              "Sobra sobre o faturamento"
+            ],
+            "rows": [
+              [
+                "40%",
+                "R$ 12.000",
+                "R$ 8.000",
+                "26,7%"
+              ],
+              [
+                "50%",
+                "R$ 15.000",
+                "R$ 5.000",
+                "16,7%"
+              ],
+              [
+                "60%",
+                "R$ 18.000",
+                "R$ 2.000",
+                "6,7%"
+              ]
+            ]
+          }
+        },
+        {
+          "img": "/images/guias/comissao-de-barbeiro-2.jpg",
+          "alt": "Comissão de barbeiro: quanto sobra para a barbearia com comissão de 40%, 50% e 60% sobre R$ 30.000 de faturamento, e o cálculo por corte com desconto e serviço dividido",
+          "caption": "Comissão de barbeiro: a mesma barbearia com três porcentagens diferentes (valores de exemplo)."
+        },
+        {
+          "p": "Com 60%, a barbearia fica com R$ 2.000 para reformar, comprar cadeira nova e pagar o dono. Antes de subir a porcentagem para segurar um barbeiro, veja se o preço do corte está certo com a conta de [como calcular a margem de lucro](/guia/como-calcular-margem-de-lucro)."
+        }
+      ]
+    },
+    {
+      "h2": "Como calcular a comissão por corte: desconto, cartão e serviço dividido",
+      "blocks": [
+        {
+          "p": "A briga quase nunca é sobre a porcentagem. É sobre a base: em cima de qual valor ela é calculada. Combine estes casos por escrito:"
+        },
+        {
+          "ul": [
+            "**Valor cheio:** Exemplo: corte de R$ 50 com 50% dá R$ 25 para o barbeiro.",
+            "**Com desconto ou cupom:** a regra mais justa é calcular sobre o valor cobrado. Corte de R$ 50 com 10% de desconto sai por R$ 45, e a comissão fica em R$ 22,50.",
+            "**Taxa de cartão:** se combinar que a taxa sai antes, com uma taxa de exemplo de 3%, os R$ 50 viram R$ 48,50 e a comissão de 50% fica em R$ 24,25.",
+            "**Serviço dividido:** corte com um barbeiro e barba com outro viram dois atendimentos. Corte de R$ 50 dá R$ 25 para um; barba de R$ 35 dá R$ 17,50 para o outro.",
+            "**Valor fixo:** R$ 20 por corte equivale a 40% num corte de R$ 50, mas a 57% num corte promocional de R$ 35. Revise o fixo quando fizer promoção."
+          ]
+        },
+        {
+          "p": "Falta sem aviso e atendimento cancelado normalmente não geram comissão, porque ninguém foi atendido. Por isso o lembrete antes do horário ajuda os dois lados, como mostra o guia de [agenda online para barbearia](/guia/agenda-online-para-barbearia)."
+        }
+      ]
+    },
+    {
+      "h2": "Comissão sobre produto: pomada, óleo e shampoo",
+      "blocks": [
+        {
+          "p": "No produto, a barbearia paga o custo da mercadoria. Por isso a comissão costuma ser menor que a do serviço. Duas formas de fazer:"
+        },
+        {
+          "table": {
+            "head": [
+              "Forma",
+              "Conta de exemplo (pomada que custa R$ 18 e sai por R$ 45)",
+              "Sobra para a barbearia"
+            ],
+            "rows": [
+              [
+                "10% sobre a venda",
+                "R$ 4,50 para o barbeiro",
+                "R$ 45 − R$ 18 − R$ 4,50 = R$ 22,50"
+              ],
+              [
+                "20% sobre a margem",
+                "Margem de R$ 27; R$ 5,40 para o barbeiro",
+                "R$ 27 − R$ 5,40 = R$ 21,60"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Comissão sobre a margem protege a barbearia quando o fornecedor sobe o preço. Seja qual for a regra, anote quem vendeu cada produto no dia, para não depender de memória no fechamento."
+        }
+      ]
+    },
+    {
+      "h2": "Salão parceiro: quando a comissão vira cota-parte",
+      "blocks": [
+        {
+          "p": "A Lei 13.352/2016, a Lei do Salão Parceiro, vale expressamente para barbeiros. Nela, a barbearia centraliza os pagamentos, retém a cota-parte dela e os tributos do barbeiro e repassa o resto. Os pontos principais:"
+        },
+        {
+          "ul": [
+            "Contrato escrito, assinado diante de duas testemunhas e homologado pelo sindicato da categoria.",
+            "O contrato precisa trazer o percentual retido em cada serviço, quando o barbeiro recebe, o uso de equipamentos e aviso prévio de pelo menos 30 dias para encerrar.",
+            "O barbeiro pode ser MEI ou microempresa.",
+            "Sem contrato, ou com o barbeiro fazendo função diferente da combinada, a lei diz que há vínculo de emprego (art. 1º-C)."
+          ]
+        },
+        {
+          "p": "Em outubro de 2021 o STF julgou a lei constitucional, mas deixou claro que o contrato é nulo se for usado para esconder uma relação de emprego. Em março de 2026, a Agência Sebrae lembrou que a nota fiscal de serviço segue o padrão nacional desde janeiro de 2026 e é cruzada com a declaração do Simples, então a cota-parte declarada precisa bater com as notas."
+        },
+        {
+          "tip": "Este guia é informativo e não substitui a orientação de um contador ou advogado sobre contrato de parceria, tributos e vínculo de trabalho."
+        }
+      ]
+    },
+    {
+      "h2": "Fechamento da comissão: semanal, quinzenal ou mensal",
+      "blocks": [
+        {
+          "p": "Escolha um período e não mude sem avisar. Semanal agrada o barbeiro; mensal dá menos trabalho. O fechamento segue sempre os mesmos passos:"
+        },
+        {
+          "ol": [
+            "Liste os atendimentos concluídos de cada barbeiro no período.",
+            "Confira descontos, cortesias e serviços divididos.",
+            "Some a comissão de produto, se houver.",
+            "Mostre a lista ao barbeiro antes de pagar.",
+            "Pague e guarde o comprovante junto com a lista."
+          ]
+        },
+        {
+          "p": "Exemplo de uma semana, com dois barbeiros a 50% e um com valor fixo de R$ 20:"
+        },
+        {
+          "table": {
+            "head": [
+              "Barbeiro",
+              "Atendimentos",
+              "Valor dos serviços",
+              "Regra",
+              "Comissão"
+            ],
+            "rows": [
+              [
+                "Barbeiro 1",
+                "62",
+                "R$ 3.100",
+                "50%",
+                "R$ 1.550"
+              ],
+              [
+                "Barbeiro 2",
+                "48",
+                "R$ 2.400",
+                "50%",
+                "R$ 1.200"
+              ],
+              [
+                "Barbeiro 3",
+                "35",
+                "R$ 1.750",
+                "R$ 20 fixo",
+                "R$ 700"
+              ],
+              [
+                "Total",
+                "145",
+                "R$ 7.250",
+                "nenhum",
+                "R$ 3.450"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Para entregar os números ao contador no fim do mês, veja [relatório de vendas para o contador](/guia/relatorio-de-vendas-para-o-contador)."
+        }
+      ]
+    },
+    {
+      "h2": "Como o Mostralo calcula a comissão do barbeiro",
+      "blocks": [
+        {
+          "ol": [
+            "Em Agendamento, Profissionais, edite cada barbeiro e escolha o Tipo de Comissão: Porcentagem ou Valor Fixo, com o valor.",
+            "Quando o atendimento fica Concluído, a comissão é gerada sobre o valor daquele atendimento. Com a automação de status ligada, o atendimento é concluído sozinho alguns minutos depois do fim.",
+            "Em Comissões, veja por barbeiro o que está pendente e o que foi pago, filtre o período e exporte a lista.",
+            "Selecione as pendências e toque em Registrar Pagamento: escolha Pix, transferência, dinheiro ou outro, anote a referência e anexe o comprovante.",
+            "Cada barbeiro entra no próprio painel e vê as suas comissões em Minhas Comissões."
+          ]
+        },
+        {
+          "p": "A regra fica gravada em cada comissão: se você mudar a porcentagem de um barbeiro, o que já foi gerado não muda. A regra é uma por barbeiro, não por serviço, e a comissão de produto você fecha à parte. O Mostralo não cobra comissão por atendimento; só existe taxa por transação se você escolher receber o sinal pelo Pix do Mostralo. Veja a página para [barbearias](/nicho-barbearias), a [Gestão 360](/gestao-360) e outros guias em [Gestão e vendas](/conteudos/categoria/gestao-e-vendas)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: a comissão de cada barbeiro calculada a cada atendimento",
+    "p": [
+      "Com o Mostralo, cada barbeiro tem a própria agenda e a própria regra de comissão. Quando o atendimento é concluído, a comissão já entra na lista dele; no fechamento, você confere, registra o pagamento com comprovante e o barbeiro acompanha tudo no painel dele. A gente deixa tudo pronto para você. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Comissão por porcentagem ou valor fixo para cada barbeiro",
+      "Comissão gerada sozinha quando o atendimento é concluído",
+      "Pendências e pagamentos com comprovante, e lista para exportar",
+      "Painel do barbeiro com agenda e Minhas Comissões"
+    ]
+  },
+  "faq": [
+    [
+      "Quanto pagar de comissão para barbeiro?",
+      "Não existe percentual definido em lei. Faça a conta: some custos fixos e variáveis, veja quanto sobra antes da comissão e teste porcentagens diferentes. No exemplo deste guia, com 50% a barbearia fica com 16,7% do faturamento; com 60%, com 6,7%."
+    ],
+    [
+      "A comissão do barbeiro é calculada antes ou depois do desconto?",
+      "O mais comum e mais justo é calcular sobre o valor que o cliente pagou. O importante é combinar por escrito, assim como a regra da taxa de cartão."
+    ],
+    [
+      "Barbeiro ganha comissão sobre produto vendido?",
+      "Pode ganhar, se estiver combinado. Costuma ser menor que a do serviço, porque a barbearia paga o custo do produto. Dá para calcular sobre a venda ou sobre a margem."
+    ],
+    [
+      "A Lei do Salão Parceiro vale para barbearia?",
+      "Vale. A Lei 13.352/2016 cita o barbeiro entre os profissionais que podem ser parceiros, com contrato escrito, duas testemunhas e homologação no sindicato. Sem esse contrato, pode haver vínculo de emprego."
+    ],
+    [
+      "Como o barbeiro confere a comissão dele?",
+      "No Mostralo, cada barbeiro tem um painel próprio com a agenda e a lista Minhas Comissões, com o que está pendente e o que já foi pago."
+    ]
+  ],
+  "sources": [
+    [
+      "Planalto: Lei 13.352/2016 (Lei do Salão Parceiro)",
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13352.htm"
+    ],
+    [
+      "STF: contrato de parceria entre salões e profissionais de beleza é constitucional (28/10/2021)",
+      "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=475633"
+    ],
+    [
+      "Agência Sebrae de Notícias: Lei Salão Parceiro, o que donos e profissionais da beleza precisam saber (31/03/2026)",
+      "https://agenciasebrae.com.br/economia-e-politica/lei-salao-parceiro-tudo-o-que-donos-e-profissionais-da-beleza-precisam-saber/"
+    ],
+    [
+      "Comunidade Sebrae PR: Como fazer o cálculo de comissão em um salão",
+      "https://sebraepr.com.br/comunidade/artigo/como-fazer-o-calculo-de-comissao-em-um-salao"
+    ]
+  ],
+  "related": [
+    "agenda-online-para-barbearia",
+    "agenda-para-salao-de-beleza",
+    "como-calcular-margem-de-lucro",
+    "relatorio-de-vendas-para-o-contador",
+    "agenda-de-barbearia-no-fim-de-ano",
+    "novo-limite-do-mei-2027"
+  ]
+}

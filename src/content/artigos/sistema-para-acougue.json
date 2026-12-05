@@ -1,0 +1,320 @@
+{
+  "slug": "sistema-para-acougue",
+  "title": "Sistema para açougue: pedido de churrasco, quilo e entrega",
+  "h1": "Sistema para açougue: kit de churrasco pelo link, venda por quilo no balcão e entrega sem briga de peso",
+  "description": "Sistema para açougue: como vender carne online com peso certo, kit churrasco por pessoa, encomenda do fim de semana, regra da carne moída e entrega.",
+  "excerpt": "Como o açougue vende pelo link sem briga de peso: pacote de peso fixo, peça com peso mínimo, kit churrasco por número de pessoas, encomenda do sábado, regra da carne moída e entrega no frio.",
+  "date": "2026-12-04",
+  "readMinutes": 8,
+  "category": "Por segmento",
+  "keywords": [
+    "sistema para açougue",
+    "programa para açougue",
+    "açougue delivery",
+    "kit churrasco por pessoa",
+    "vender carne pela internet",
+    "pedido de churrasco online"
+  ],
+  "image": "/images/guias/sistema-para-acougue.jpg",
+  "imageAlt": "Açougueiro de avental branco confere um pedido no celular atrás do balcão refrigerado, com cortes de carne e bandejas de churrasco prontas para entrega: rotina organizada por um sistema para açougue",
+  "intro": [
+    "Um bom **sistema para açougue** junta o balcão, onde a carne é pesada na hora, com o pedido pelo link, onde o cliente escolhe o corte, o preparo e o dia de buscar ou receber. O segredo para vender online sem briga é decidir antes como o peso será cobrado: pacote de peso fixo, peça com peso mínimo ou orçamento para pedido grande.",
+    "Neste guia você vê o que o sistema precisa resolver, os três jeitos de vender carne online, a conta do kit churrasco por número de pessoas, como organizar a encomenda do fim de semana, a regra da carne moída e os cuidados na entrega. No fim, o passo a passo no Mostralo. Os preços são exemplos para você trocar pelos seus."
+  ],
+  "sections": [
+    {
+      "h2": "O que um sistema para açougue precisa resolver",
+      "blocks": [
+        {
+          "p": "O açougue vende de dois jeitos ao mesmo tempo: no balcão, com a carne pesada na frente do cliente, e por mensagem, com o cliente pedindo do celular para buscar ou receber. Cada um tem um problema diferente:"
+        },
+        {
+          "table": {
+            "head": [
+              "Situação",
+              "O problema",
+              "O que o sistema faz"
+            ],
+            "rows": [
+              [
+                "Balcão",
+                "Peso digitado errado e fila no sábado",
+                "PDV com produto por quilo e valor calculado pelo peso"
+              ],
+              [
+                "Pedido pelo WhatsApp",
+                "Corte, peso e preparo perdidos na conversa",
+                "Loja online com corte, peso e preparo como escolha"
+              ],
+              [
+                "Churrasco do fim de semana",
+                "Tudo chega na sexta à noite",
+                "Pedido agendado com dia e horário"
+              ],
+              [
+                "Entrega",
+                "Taxa calculada na hora e cliente fora de casa",
+                "Regiões com taxa e horário marcado"
+              ],
+              [
+                "Cliente fixo e restaurante",
+                "Preço e frequência de cabeça",
+                "Etiquetas de clientes para separar quem compra toda semana"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "E o preço da carne muda: pelos dados do IBGE publicados pelo InfoMoney, as carnes subiram 5,68% nos 12 meses até março de 2026, acima do IPCA de 4,14%. Preço que muda pede cardápio que você atualiza em um lugar só, para o balcão e o link."
+        }
+      ]
+    },
+    {
+      "h2": "Como vender carne online se o peso nunca é exato",
+      "blocks": [
+        {
+          "p": "No balcão, o cliente vê a balança. No pedido online, ele não vê. Por isso, escolha um destes três jeitos para cada tipo de corte e escreva a regra na descrição do produto:"
+        },
+        {
+          "table": {
+            "head": [
+              "Jeito de vender",
+              "Bom para",
+              "Como funciona"
+            ],
+            "rows": [
+              [
+                "Pacote de peso fixo",
+                "Bife, cubos, carne para moer, linguiça, frango",
+                "Variações de 500 g e 1 kg; você corta até o peso do pacote"
+              ],
+              [
+                "Peça com peso mínimo",
+                "Picanha, maminha, fraldinha",
+                "Preço pelo peso mínimo; a peça maior sai a favor do cliente"
+              ],
+              [
+                "Orçamento pelo WhatsApp",
+                "Costela inteira, cupim, pedido de festa",
+                "Você pesa, manda o valor e lança a venda no caixa por quilo"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Exemplo de peça com peso mínimo: picanha a R$ 89,90 o quilo, anunciada como peça de 1,1 kg ou mais, custa R$ 98,89. Se as suas peças pesam 1,2 kg em média, você entrega 0,1 kg a mais por peça, ou R$ 8,99. Se esse valor pesar na margem, prefira peças menores ou o pacote de peso fixo."
+        },
+        {
+          "tip": "Seja qual for o jeito, pese sempre na balança aprovada que o cliente pode conferir na retirada. As regras da balança e a conta do preço do quilo pelo rendimento da peça estão no guia de [produto por quilo no PDV](/guia/produto-por-quilo-no-pdv)."
+        }
+      ]
+    },
+    {
+      "h2": "Kit churrasco: quanto de carne por pessoa e como montar",
+      "blocks": [
+        {
+          "p": "O cliente que pede churrasco quase sempre pergunta quanto comprar. Responder isso no cardápio vende mais do que responder no WhatsApp. Uma reportagem do Correio Braziliense de 2025 traz a referência mais usada: entre 350 e 400 gramas de carne por adulto. A conta sobe quando a festa é longa ou quando o grupo come mais carne."
+        },
+        {
+          "p": "Exemplo de kit para 10 pessoas, com 400 g por pessoa (4 kg):"
+        },
+        {
+          "table": {
+            "head": [
+              "Corte",
+              "Quantidade",
+              "Preço do quilo",
+              "Valor"
+            ],
+            "rows": [
+              [
+                "Picanha",
+                "1,2 kg",
+                "R$ 89,90",
+                "R$ 107,88"
+              ],
+              [
+                "Contra-filé",
+                "1,0 kg",
+                "R$ 54,90",
+                "R$ 54,90"
+              ],
+              [
+                "Linguiça toscana",
+                "1,0 kg",
+                "R$ 24,90",
+                "R$ 24,90"
+              ],
+              [
+                "Coxinha da asa",
+                "0,8 kg",
+                "R$ 22,90",
+                "R$ 18,32"
+              ],
+              [
+                "Total",
+                "4,0 kg",
+                "nenhum",
+                "R$ 206,00"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Vendido como kit por R$ 199,90, o cliente vê R$ 6,10 de vantagem e você vende 4 kg num pedido só. Para 15 pessoas (6 kg), a soma é R$ 309,00 e o kit pode sair por R$ 299,90; para 20 pessoas (8 kg), R$ 412,00 e R$ 399,90. Cadastre os três tamanhos como variações do mesmo kit."
+        },
+        {
+          "img": "/images/guias/sistema-para-acougue-2.jpg",
+          "alt": "Diagrama do sistema para açougue: três jeitos de cobrar o peso no pedido online (pacote de peso fixo, peça com peso mínimo e orçamento) e o kit churrasco para 10, 15 e 20 pessoas",
+          "caption": "Sistema para açougue: como cobrar o peso no link e o kit churrasco por pessoas (preços de exemplo)"
+        },
+        {
+          "ul": [
+            "Ofereça como adicional o que completa o churrasco: pão de alho, carvão, sal grosso e farofa.",
+            "Deixe o tempero como escolha sem custo: sem tempero, sal grosso ou temperado da casa.",
+            "Se vender cerveja e gelo, ou tiver uma distribuidora parceira, veja as ideias de combo do guia de [sistema para distribuidora de bebidas](/guia/sistema-para-distribuidora-de-bebidas)."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Encomenda do fim de semana: pedido agendado e preparo do corte",
+      "blocks": [
+        {
+          "p": "O churrasco de sábado é decidido na quinta e na sexta. Se tudo chega por mensagem na sexta à noite, o sábado de manhã vira fila. Com pedido agendado, o cliente escolhe o dia e o horário de buscar ou receber, e você vê na sexta quanto cortar de cada peça."
+        },
+        {
+          "ol": [
+            "Defina a antecedência mínima: por exemplo, pedidos até sexta às 18h para sábado.",
+            "Limite quantos pedidos cabem em cada horário de retirada, para o balcão não lotar às 9h.",
+            "Na sexta, separe e porcione os pedidos do sábado na ordem dos horários.",
+            "No sábado, o pedido já está embalado e etiquetado com o nome: o cliente confere o peso e leva."
+          ]
+        },
+        {
+          "p": "O preparo também vira escolha no pedido, sem custo ou com custo: inteira, em bifes, em cubos, em tiras ou para moer. O pedido chega escrito, e quem corta não precisa adivinhar. Para o cliente que só passa para buscar, veja o guia de [pedido para retirada no balcão](/guia/pedido-para-retirada-no-balcao)."
+        }
+      ]
+    },
+    {
+      "h2": "Carne moída no pedido online: confira a regra da sua cidade",
+      "blocks": [
+        {
+          "p": "A carne moída é o item com mais regra no açougue, e a regra muda de lugar para lugar:"
+        },
+        {
+          "ul": [
+            "Em Feira de Santana (BA), uma lei municipal de 2021 obriga a moer a carne no ato da venda e na presença do consumidor, segundo reportagem de junho de 2026.",
+            "A vigilância sanitária de Jundiaí (SP) orienta que a carne moída embalada antes no açougue seja preparada em local exclusivo e climatizado, em pacotes de até 1 kg, guardada entre 0 °C e 4 °C e vendida em até 2 dias."
+          ]
+        },
+        {
+          "p": "Na prática: se a sua cidade exige moer na frente do cliente, não venda carne moída pronta para entrega. Venda o corte como carne para moer e moa na retirada, com o cliente vendo. Na dúvida, pergunte à vigilância sanitária do seu município antes de colocar o item no link."
+        },
+        {
+          "tip": "Este guia é informativo e não substitui a orientação da vigilância sanitária da sua cidade ou de um profissional da área de alimentos."
+        }
+      ]
+    },
+    {
+      "h2": "Entrega de carne: frio, horário e região",
+      "blocks": [
+        {
+          "p": "Carne não pode esperar no portão. Três cuidados resolvem a maior parte das entregas:"
+        },
+        {
+          "ul": [
+            "**Frio do balcão até a porta:** caixa térmica com gelo reciclável e pedidos embalados por cliente. A mesma orientação de Jundiaí manda guardar a carne refrigerada entre 0 °C e 4 °C.",
+            "**Horário combinado:** com o pedido agendado, o cliente escolhe a janela em que está em casa e a carne não volta.",
+            "**Regiões e taxa:** defina os bairros que você atende e a taxa de cada um, com a conta do guia de [taxa de entrega](/guia/como-calcular-taxa-de-entrega). Um pedido mínimo para entrega evita viagem para um pacote de linguiça."
+          ]
+        },
+        {
+          "p": "Restaurante, marmitaria e o churrasqueiro de todo sábado merecem atenção própria. Marque esses clientes com etiquetas, como mostra o guia de [etiquetas de clientes](/guia/etiquetas-de-clientes), para mandar a oferta certa a quem compra toda semana."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar o açougue no Mostralo",
+      "blocks": [
+        {
+          "p": "No Mostralo, o balcão e o link usam o mesmo cadastro de produtos. O passo a passo:"
+        },
+        {
+          "ol": [
+            "**Balcão por quilo:** em Produtos, ligue **Vendido por quilo** nos cortes do balcão. No PDV, o operador digita o peso e o valor sai calculado. O Mostralo não se conecta à balança: o peso é digitado olhando o mostrador.",
+            "**Produtos do link:** cadastre os cortes vendidos online com **Variações** de 500 g e 1 kg, cada uma com o seu preço, e a peça com peso mínimo com a regra na descrição.",
+            "**Preparo e tempero:** crie grupos de adicionais, como Preparo (inteira, bifes, cubos, para moer) e Tempero, e ligue aos cortes certos.",
+            "**Kit churrasco:** um produto com variações para 10, 15 e 20 pessoas e adicionais de pão de alho e carvão. Use o upsell para sugerir carvão e farofa quando o cliente coloca a carne no carrinho.",
+            "**Encomenda do sábado:** ative pedidos agendados com antecedência mínima e limite por horário. Configure as regiões, a taxa de entrega e o pedido mínimo, que aparece no topo da loja.",
+            "**Pedidos na mão:** com o app Mostralo Pedidos, no Android, o pedido sai impresso na térmica para colar na embalagem.",
+            "**Caixa do dia:** abra e feche o caixa no PDV, com sangria, como mostra o guia de [abertura e fechamento de caixa](/guia/abertura-e-fechamento-de-caixa)."
+          ]
+        },
+        {
+          "p": "Veja também a página do [açougue no Mostralo](/para-acougues) e todos os recursos em [funcionalidades](/funcionalidades)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: o sistema para açougue que vende no balcão e no link",
+    "p": [
+      "Com o Mostralo, seu açougue vende por quilo no balcão e recebe pedidos de churrasco pelo link, com corte, peso e preparo escolhidos pelo cliente, dia e horário de buscar ou receber e entrega por região com taxa. Os pedidos do seu link não pagam comissão por pedido (receber online pelo Mostralo tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "PDV com produto vendido por quilo e caixa com abertura, sangria e fechamento",
+      "Loja online com variações de peso, preparo do corte e kit churrasco por pessoas",
+      "Pedidos agendados com antecedência e limite por horário para o fim de semana",
+      "Regiões de entrega com taxa, pedido mínimo e impressão pelo app Mostralo Pedidos"
+    ]
+  },
+  "faq": [
+    [
+      "Qual o melhor sistema para açougue pequeno?",
+      "O que vende por quilo no caixa com o valor calculado pelo peso, recebe pedidos online com corte e preparo escritos, aceita encomenda com dia e horário e não cobra comissão por pedido no seu próprio link. Também ajuda ter regiões de entrega com taxa e caixa com fechamento do dia."
+    ],
+    [
+      "Como vender carne pela internet se o peso varia?",
+      "Use pacotes de peso fixo (500 g e 1 kg) para bife, cubos e linguiça, peça com peso mínimo para cortes inteiros como a picanha e orçamento pelo WhatsApp para peças grandes. Escreva a regra na descrição de cada produto."
+    ],
+    [
+      "Quanto de carne comprar por pessoa no churrasco?",
+      "A referência mais usada fica entre 350 e 400 gramas de carne por adulto. Para festa longa ou para quem come mais carne, aumente. No exemplo do guia, o kit para 10 pessoas tem 4 kg."
+    ],
+    [
+      "O açougue pode vender carne moída por delivery?",
+      "Depende da regra da sua cidade. Há lugares que exigem moer na presença do consumidor, como Feira de Santana. Nesses casos, venda o corte como carne para moer e moa na retirada. Confira com a vigilância sanitária do seu município."
+    ],
+    [
+      "O sistema do Mostralo se conecta à balança do açougue?",
+      "Não. No PDV, o operador digita o peso mostrado na balança e o Mostralo calcula o valor. Produto vendido por quilo não tem controle de estoque no sistema."
+    ]
+  ],
+  "sources": [
+    [
+      "InfoMoney: churrasco salgado, inflação da carne e da cerveja supera o IPCA em 12 meses (dados IBGE, 16/04/2026)",
+      "https://www.infomoney.com.br/economia/inflacao-carne-cerveja-acima-ipca-2026/"
+    ],
+    [
+      "NSC Total: o que diz a lei da carne moída que proibiu moer o produto sem o cliente ver (12/06/2026)",
+      "https://www.nsctotal.com.br/?p=7941731"
+    ],
+    [
+      "Vigilância Sanitária de Jundiaí: boas práticas para açougues (folheto, 2024)",
+      "https://visa.jundiai.sp.gov.br/wp-content/uploads/2024/06/BP-ACOUGUE-folheto-.pdf"
+    ],
+    [
+      "Correio Braziliense: quanto de carne comprar para o churrasco (26/04/2025)",
+      "https://www.correiobraziliense.com.br/diversao-e-arte/2025/04/7124973-quanto-de-carne-comprar-para-o-churrasco-veja-o-calculo-ideal.html"
+    ]
+  ],
+  "related": [
+    "produto-por-quilo-no-pdv",
+    "sistema-para-distribuidora-de-bebidas",
+    "sistema-para-mercadinho",
+    "etiquetas-de-clientes",
+    "pedido-para-retirada-no-balcao",
+    "como-calcular-taxa-de-entrega"
+  ]
+}

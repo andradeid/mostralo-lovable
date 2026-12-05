@@ -1,0 +1,248 @@
+{
+  "slug": "botao-de-agendar-e-pedir-no-google",
+  "title": "Botão de agendar no Google: como colocar no seu perfil",
+  "h1": "Botão de agendar no Google e de fazer pedido: como colocar o seu link no Perfil da Empresa",
+  "description": "Botão de agendar no Google passo a passo: qual link colar no Perfil da Empresa, o que o Google aceita, o botão de pedido de comida e os links de terceiros.",
+  "excerpt": "Passo a passo para colocar o botão de agendar e o de pedido de comida no Perfil da Empresa no Google com o seu próprio link: quem pode, quais links o Google aceita e como escolher o link preferido.",
+  "date": "2026-12-04",
+  "readMinutes": 8,
+  "category": "Guias",
+  "keywords": [
+    "botão de agendar no google",
+    "link de agendamento no google",
+    "botão de pedido no google",
+    "como colocar link de agendamento no perfil da empresa",
+    "google meu negócio agendamento",
+    "link de pedido online no google"
+  ],
+  "image": "/images/guias/botao-de-agendar-e-pedir-no-google.jpg",
+  "imageAlt": "Dono de barbearia no balcão com o celular na mão, colando o link da agenda para criar o botão de agendar no Google do Perfil da Empresa",
+  "intro": [
+    "Para ter o **botão de agendar no Google**, entre no seu Perfil da Empresa, abra a parte de agendamento, toque em adicionar link, cole o endereço da sua página de agendamento e salve. O botão aparece na Pesquisa e no Maps, e quem encontra o seu negócio marca o horário sem ligar nem mandar mensagem. Com restaurante e delivery, o caminho é o mesmo, na parte de pedido de comida.",
+    "Neste guia você vê quem pode ter o botão, quais links o Google aceita e quais recusa, qual link colar em cada tipo de negócio, o passo a passo dos dois botões e como fazer o seu link aparecer antes do link de um aplicativo."
+  ],
+  "sections": [
+    {
+      "h2": "O que é o botão de agendar no Google",
+      "blocks": [
+        {
+          "p": "No Perfil da Empresa, o Google mostra botões de ação ao lado de ligar, rotas e site. Os mais úteis para negócio local são três:"
+        },
+        {
+          "table": {
+            "head": [
+              "Botão",
+              "Para quem",
+              "Link que você cola"
+            ],
+            "rows": [
+              [
+                "Agendamento",
+                "Barbearia, salão, nail, clínica, consultório, estética automotiva, quadra",
+                "A sua página de agendamento"
+              ],
+              [
+                "Pedido de comida (retirada e entrega)",
+                "Restaurante, pizzaria, lanchonete, açaí, padaria",
+                "A sua loja ou cardápio com pedido"
+              ],
+              [
+                "Cardápio",
+                "Quem serve comida",
+                "Um link só, para ver o cardápio"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Esses links podem vir de você ou de provedores parceiros do Google. Este guia trata do link que você mesmo cadastra. Não é a integração de reserva feita direto dentro do Google por empresas parceiras: aqui o cliente toca no botão e vai para a sua página."
+        }
+      ]
+    },
+    {
+      "h2": "Quem pode ter o botão e quais links o Google aceita",
+      "blocks": [
+        {
+          "p": "Pelas regras da Central de Ajuda do Perfil da Empresa, o perfil precisa estar verificado, e nem toda categoria tem todos os botões: um salão pode ter agendamento, mas não pedido de comida. O link também passa por checagem:"
+        },
+        {
+          "table": {
+            "head": [
+              "O Google aceita",
+              "O Google recusa"
+            ],
+            "rows": [
+              [
+                "Página só do seu negócio (ou da sua unidade, se tiver mais de uma)",
+                "Link de rede social, como o perfil do Instagram"
+              ],
+              [
+                "Página onde o cliente conclui a ação: marca o horário ou faz o pedido",
+                "Link de conversa, como o do WhatsApp"
+              ],
+              [
+                "Página que abre normal, sem captcha e sem bloquear o robô do Google",
+                "Link de loja de aplicativo e encurtador de link"
+              ],
+              [
+                "Um link por domínio em cada tipo de botão",
+                "Segundo link do mesmo domínio no mesmo botão"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "O Google confere os links no máximo uma vez por dia e pode tirar o que parar de funcionar. Por isso, o link do WhatsApp não serve como botão de agendar: ele abre uma conversa, e a marcação não acontece na página."
+        }
+      ]
+    },
+    {
+      "h2": "Qual link colar em cada tipo de negócio",
+      "blocks": [
+        {
+          "ul": [
+            "**Agenda com horário marcado:** a página de agendamento. No Mostralo, é o endereço mostralo.com.br/agendar/ seguido do nome da sua loja, onde o cliente escolhe serviço, profissional e horário.",
+            "**Delivery e retirada:** o link da loja, com o cardápio e o pedido. No Mostralo, é mostralo.com.br/loja/ seguido do nome da loja, ou o seu domínio próprio, se você ligou um.",
+            "**Cardápio:** o mesmo link da loja serve para quem só quer olhar o cardápio."
+          ]
+        },
+        {
+          "p": "Barbearia que também vende produto pode ter as duas coisas, mas o botão de agendamento leva sempre para a agenda. Veja como a página funciona em [agenda online para barbearia](/guia/agenda-online-para-barbearia) e na página para [barbearias](/nicho-barbearias)."
+        }
+      ]
+    },
+    {
+      "h2": "Passo a passo: botão de agendar no Google",
+      "blocks": [
+        {
+          "ol": [
+            "Entre na conta Google que administra o perfil e abra business.google.com, ou pesquise o nome do seu negócio no Google com essa conta.",
+            "Na Pesquisa, toque na opção de agendamento ou reservas do painel do perfil. No app do Google Maps, toque em Editar perfil e escolha a parte de agendamento.",
+            "Toque em Adicionar link. Se já houver links, toque em Adicionar outro link.",
+            "Cole o endereço da sua página de agendamento e toque em Salvar.",
+            "Se houver mais de um link, use Escolher link preferido e marque o seu. Ele aparece em primeiro, como preferido pela empresa.",
+            "Abra o perfil numa janela anônima e teste o botão até o fim: escolha um horário e veja se a página carrega no celular."
+          ]
+        },
+        {
+          "img": "/images/guias/botao-de-agendar-e-pedir-no-google-2.jpg",
+          "alt": "Passo a passo do botão de agendar no Google: abrir o Perfil da Empresa, agendamento, adicionar link, colar o link da agenda, salvar e escolher o link preferido, com os links que o Google recusa",
+          "caption": "Botão de agendar no Google: os passos no Perfil da Empresa e os links que não passam na checagem."
+        },
+        {
+          "tip": "Os nomes dos menus mudam de vez em quando e variam entre a Pesquisa, o Maps e o celular. Se não achar, procure no perfil a parte que fala de agendamento, reservas ou pedidos."
+        }
+      ]
+    },
+    {
+      "h2": "Passo a passo: botão de pedido de comida",
+      "blocks": [
+        {
+          "ol": [
+            "No painel do perfil, abra a parte de pedido de comida (retirada e entrega).",
+            "Se os pedidos estiverem desligados, ative Aceitar pedidos no seu perfil e confirme.",
+            "Toque em Adicionar um link, cole o link da sua loja e salve.",
+            "Escolha o seu link como preferencial e marque se ele vale para retirada, entrega ou as duas.",
+            "Espere algumas horas: o Google avisa que as mudanças podem demorar para aparecer na Pesquisa e no Maps."
+          ]
+        },
+        {
+          "p": "Atenção: se você desligar Aceitar pedidos, o Google esconde todos os links de pedido, inclusive os seus. Para cardápio, use o campo de cardápio no editar perfil. E para a loja ter os produtos na aba Shopping, veja [produtos no Google Shopping](/guia/produtos-no-google-shopping)."
+        }
+      ]
+    },
+    {
+      "h2": "Link de aplicativo que aparece sem você pedir",
+      "blocks": [
+        {
+          "p": "Às vezes o perfil já mostra o link de um aplicativo de delivery ou de agenda que você usa ou usou. Esses links vêm de provedores parceiros do Google. Você tem duas saídas:"
+        },
+        {
+          "ul": [
+            "**Manter os dois e escolher o preferido:** o seu link aparece em primeiro e o cliente decide.",
+            "**Remover o provedor:** na parte de agendamento, use Remover provedor. O provedor tem até cinco dias para tirar o link; se não tirar, você pode denunciar."
+          ]
+        },
+        {
+          "p": "Para delivery, faz diferença o cliente cair na sua loja: no pedido direto você não paga comissão de aplicativo (no Mostralo, só existe taxa por transação se você escolher receber pelo pagamento online dele). A conta está em [delivery próprio sem comissão](/guia/delivery-proprio-sem-comissao)."
+        }
+      ]
+    },
+    {
+      "h2": "Depois do botão: o que faz o cliente marcar de verdade",
+      "blocks": [
+        {
+          "p": "O botão leva o cliente até a porta. O que acontece depois depende da página:"
+        },
+        {
+          "ul": [
+            "Horários livres de verdade nos próximos dias, com feriados e folgas bloqueados.",
+            "Página leve, que abre rápido no 4G, com foto, endereço e preço dos serviços.",
+            "Confirmação e lembrete no WhatsApp antes do horário, para o cliente não esquecer.",
+            "Pedido de avaliação no Google depois do atendimento, que ajuda o perfil a subir na busca. O passo a passo está em [como conseguir avaliações no Google](/guia/como-conseguir-avaliacoes-no-google).",
+            "Teste mensal: toque no seu próprio botão e marque um horário de teste."
+          ]
+        },
+        {
+          "p": "Mais guias para vender com o Google e o WhatsApp em [Guias](/conteudos/categoria/guias)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: o link certo para o botão de agendar e o de pedido no Google",
+    "p": [
+      "Com o Mostralo, você tem a página de agendamento, com agenda por profissional, e a loja com cardápio e pedido, cada uma com o seu link para colar no Perfil da Empresa no Google. O cliente marca ou pede ali mesmo, recebe a confirmação e o lembrete no WhatsApp, e depois do atendimento recebe o pedido de avaliação no Google. A gente deixa tudo pronto para você. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Página de agendamento com serviço, profissional e horário livre",
+      "Loja com cardápio, retirada e delivery próprio, também no seu domínio",
+      "Lembrete no WhatsApp antes do horário e pedido de avaliação no Google depois",
+      "Pedido sem comissão; taxa só se você escolher o pagamento online do Mostralo"
+    ]
+  },
+  "faq": [
+    [
+      "Como colocar o botão de agendar no Google?",
+      "No Perfil da Empresa, abra a parte de agendamento, toque em Adicionar link, cole o endereço da sua página de agendamento e salve. Se houver outros links, escolha o seu como preferido."
+    ],
+    [
+      "Posso usar o link do WhatsApp no botão de agendar do Google?",
+      "Não. As regras do Google não aceitam links de conversa, de rede social, de loja de aplicativo nem encurtadores. O link precisa levar a uma página onde o cliente conclui o agendamento."
+    ],
+    [
+      "Qualquer negócio pode ter o botão de pedido de comida?",
+      "Não. O perfil precisa estar verificado e a categoria precisa ser elegível. Um salão, por exemplo, pode ter agendamento, mas não pedido de comida."
+    ],
+    [
+      "Quanto tempo o link demora para aparecer no Google?",
+      "O Google avisa que as mudanças nos pedidos podem levar algumas horas para aparecer na Pesquisa e no Maps, e confere os links no máximo uma vez por dia."
+    ],
+    [
+      "Como tirar o link de um aplicativo do meu perfil no Google?",
+      "Na parte de agendamento, use Remover provedor. O provedor tem até cinco dias para tirar o link. Outra saída é manter os dois e escolher o seu link como preferido."
+    ]
+  ],
+  "sources": [
+    [
+      "Ajuda do Perfil da Empresa no Google: políticas para links de empresas locais",
+      "https://support.google.com/business/answer/13769188?hl=pt-BR"
+    ],
+    [
+      "Ajuda do Perfil da Empresa no Google: gerenciar os links da empresa local",
+      "https://support.google.com/business/answer/6218037?hl=pt-BR"
+    ],
+    [
+      "Ajuda do Perfil da Empresa no Google: gerenciar pedidos de comida para retirada e entrega",
+      "https://support.google.com/business/answer/10842217?hl=pt-BR"
+    ]
+  ],
+  "related": [
+    "como-conseguir-avaliacoes-no-google",
+    "agenda-online-para-barbearia",
+    "delivery-proprio-sem-comissao",
+    "produtos-no-google-shopping",
+    "agenda-online-para-psicologo",
+    "cardapio-digital-para-pizzaria"
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "slug": "agenda-para-designer-de-sobrancelhas",
+  "title": "Agenda para designer de sobrancelhas: retorno e lembrete",
+  "h1": "Agenda para designer de sobrancelhas: manutenção, retorno no prazo certo e lembrete",
+  "description": "Agenda para designer de sobrancelhas: duração de cada serviço, retorno da henna e do design marcado na hora, retoque da micropigmentação, sinal e faltas.",
+  "excerpt": "Como organizar a agenda da designer de sobrancelhas: tempo de cada serviço, clientes por dia, retorno da henna e do design no prazo, retoque da micropigmentação com sinal e lembrete contra faltas.",
+  "date": "2026-12-04",
+  "readMinutes": 8,
+  "category": "Por segmento",
+  "keywords": [
+    "agenda para designer de sobrancelhas",
+    "agendamento para designer de sobrancelhas",
+    "manutenção de sobrancelha",
+    "retorno da henna na sobrancelha",
+    "retoque de micropigmentação",
+    "agenda online para sobrancelha"
+  ],
+  "image": "/images/guias/agenda-para-designer-de-sobrancelhas.jpg",
+  "imageAlt": "Designer de sobrancelhas no estúdio, ao lado da maca e do espelho iluminado, conferindo no celular a agenda para designer de sobrancelhas com os retornos da semana",
+  "intro": [
+    "Uma boa **agenda para designer de sobrancelhas** é feita de retornos: cada serviço tem um tempo certo na agenda e um prazo para a cliente voltar. Quando o próximo horário já sai marcado antes de a cliente levantar da maca, e o lembrete chega antes do dia, a agenda enche com quem já é cliente e a falta diminui.",
+    "Neste guia você monta a duração de cada serviço, faz a conta de quantas clientes cabem no dia, organiza o retorno da henna e do design, o retoque da micropigmentação com sinal, a regra de atraso e falta e o passo a passo no Mostralo."
+  ],
+  "sections": [
+    {
+      "h2": "Por que a agenda da designer de sobrancelhas depende do retorno",
+      "blocks": [
+        {
+          "p": "Sobrancelha cresce, a henna desbota e a micropigmentação pede retoque. Ou seja, quase toda cliente tem uma próxima data. Se ninguém marca essa data, ela volta quando lembrar, ou vai para outra profissional."
+        },
+        {
+          "table": {
+            "head": [
+              "Serviço",
+              "Quanto dura o efeito",
+              "Retorno para marcar"
+            ],
+            "rows": [
+              [
+                "Design com henna",
+                "Cerca de 15 a 20 dias",
+                "Entre 15 e 20 dias"
+              ],
+              [
+                "Design com tintura",
+                "Cerca de 10 a 15 dias",
+                "Entre 10 e 15 dias"
+              ],
+              [
+                "Design simples (pinça ou linha)",
+                "Depende do crescimento dos pelos",
+                "Exemplo de ponto de partida: 15 a 30 dias"
+              ],
+              [
+                "Micropigmentação",
+                "A cor desbota entre seis meses e dois anos",
+                "Retoque cerca de 1 mês depois"
+              ],
+              [
+                "Brow lamination",
+                "Varia por produto",
+                "Siga a orientação do fabricante"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Os prazos de henna, tintura e retoque vêm de especialista ouvida pelo Correio Braziliense; o tempo da micropigmentação, de dermatologista da Sociedade Brasileira de Dermatologia ouvida pela Drogasil. Ajuste pela sua experiência com cada cliente."
+        }
+      ]
+    },
+    {
+      "h2": "Duração de cada serviço e quantas clientes cabem no dia",
+      "blocks": [
+        {
+          "p": "Cadastre cada serviço com o tempo real e um intervalo depois, para limpar, esterilizar e preparar a próxima. Exemplo de tabela:"
+        },
+        {
+          "table": {
+            "head": [
+              "Serviço",
+              "Duração",
+              "Intervalo depois",
+              "Ocupa na agenda"
+            ],
+            "rows": [
+              [
+                "Design simples",
+                "30 min",
+                "10 min",
+                "40 min"
+              ],
+              [
+                "Design com henna",
+                "45 min",
+                "10 min",
+                "55 min"
+              ],
+              [
+                "Brow lamination",
+                "60 min",
+                "10 min",
+                "70 min"
+              ],
+              [
+                "Micropigmentação",
+                "2 h",
+                "15 min",
+                "2 h 15 min"
+              ],
+              [
+                "Retoque da micropigmentação",
+                "60 min",
+                "15 min",
+                "75 min"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Exemplo: das 9h às 18h, com 1 hora de almoço, são 8 horas, ou 480 minutos. Um dia com 3 designs com henna (165 minutos), 4 designs simples (160 minutos) e 1 micropigmentação (135 minutos) ocupa 460 minutos e sobram 20 para um atraso. Mais que isso, a agenda atrasa todo mundo."
+        },
+        {
+          "img": "/images/guias/agenda-para-designer-de-sobrancelhas-2.jpg",
+          "alt": "Agenda para designer de sobrancelhas: o dia com henna, design simples e micropigmentação somando 460 de 480 minutos, e a linha de retorno da henna em 15 dias e do retoque em 30 dias",
+          "caption": "Agenda para designer de sobrancelhas: o dia que cabe e os retornos já marcados (valores de exemplo)."
+        },
+        {
+          "tip": "Use os intervalos para a limpeza de verdade. A cartilha de boas práticas do Sebrae para estabelecimentos de beleza lembra que instrumentos precisam ser esterilizados em autoclave ou outro método aprovado pela Vigilância Sanitária, e que só se usam cosméticos regularizados."
+        }
+      ]
+    },
+    {
+      "h2": "Retorno no prazo: marque antes de a cliente sair",
+      "blocks": [
+        {
+          "p": "O melhor lembrete de retorno é o horário já marcado. Termine o atendimento, mostre a agenda e combine a próxima data na hora."
+        },
+        {
+          "p": "Exemplo: uma cliente faz design com henna na segunda, 7 de dezembro de 2026. Com retorno de 15 dias, a próxima vez cai na terça, 22 de dezembro, bem antes do Natal. Marcando ali mesmo, ela garante o horário na semana mais disputada do ano, e o retorno seguinte já fica para quarta, 6 de janeiro."
+        },
+        {
+          "ul": [
+            "Marque o retorno pelo painel, em Novo Agendamento, com a cliente ainda no estúdio.",
+            "Quem preferir marcar depois recebe o link da página de agendamento.",
+            "Use etiquetas como Henna, Micropigmentação e Retoque pendente para achar rápido quem está para voltar. Veja como em [etiquetas de clientes](/guia/etiquetas-de-clientes)."
+          ]
+        },
+        {
+          "templates": [
+            {
+              "title": "Chamada de retorno",
+              "text": "Oi, [nome]! Já faz [dias] dias do seu design com [serviço]. É a hora boa para a manutenção. Tenho [opção 1] e [opção 2]. Ou escolha outro horário pelo link: [link]."
+            }
+          ]
+        },
+        {
+          "p": "A repetição automática do Mostralo é semanal. Para retornos de 15 ou 30 dias, o caminho é marcar a próxima data no fim de cada atendimento. A mesma ideia vale para a manutenção de unhas, explicada em [agenda para nail designer](/guia/agenda-para-nail-designer)."
+        }
+      ]
+    },
+    {
+      "h2": "Micropigmentação: retoque marcado no mesmo dia e sinal",
+      "blocks": [
+        {
+          "p": "A micropigmentação ocupa mais de duas horas e tem retoque cerca de um mês depois. Uma falta nesse horário custa caro. Por isso, dois cuidados:"
+        },
+        {
+          "ul": [
+            "**Sinal para segurar o horário:** Exemplo: micropigmentação de R$ 600 com sinal de 30%. A cliente paga R$ 180 no Pix para confirmar e os outros R$ 420 no dia.",
+            "**Retoque marcado no dia do procedimento:** já saia com a data, mais ou menos 30 dias depois, na agenda e no papel de cuidados."
+          ]
+        },
+        {
+          "p": "Escreva a regra do sinal antes do pagamento: até quantos dias antes dá para remarcar sem perder o valor e o que acontece com a falta. Se o produto que você usa pede teste de alergia antes da primeira aplicação, crie um serviço curto chamado Teste de alergia e marque com a antecedência que o fabricante indica."
+        },
+        {
+          "tip": "Alergia e condição de pele são dados de saúde, que a LGPD trata como sensíveis. Guarde isso na ficha da cliente, não nas observações da agenda nem na mensagem do WhatsApp."
+        }
+      ]
+    },
+    {
+      "h2": "Atraso, falta e lembrete",
+      "blocks": [
+        {
+          "p": "Exemplo: com 45 atendimentos por semana, cerca de 180 no mês, e valor médio de R$ 50, faltas de 10% deixam 18 horários vazios, ou R$ 900. Se caírem para 5%, voltam 9 horários, ou R$ 450."
+        },
+        {
+          "ul": [
+            "Lembrete no WhatsApp na véspera ou algumas horas antes, com o link para remarcar.",
+            "Limite para cancelar e remarcar pelo link, por exemplo 12 ou 24 horas antes.",
+            "Regra de atraso clara: num serviço de 30 minutos, 10 minutos de atraso podem virar remarcação.",
+            "Pedido de avaliação no Google depois do atendimento, que traz cliente nova pela busca. Veja [como conseguir avaliações no Google](/guia/como-conseguir-avaliacoes-no-google)."
+          ]
+        },
+        {
+          "templates": [
+            {
+              "title": "Regra de atraso (na confirmação)",
+              "text": "Oi, [nome]! Seu horário de [serviço] está confirmado para [dia] às [hora]. Tolerância de [minutos] minutos; depois disso, a gente remarca para não atrasar a próxima cliente. Para remarcar, use o link até [prazo]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Como montar a agenda de sobrancelhas no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Em Serviços, cadastre cada serviço com duração, intervalo depois e preço. Na micropigmentação, defina um sinal próprio em valor ou porcentagem.",
+            "Em Profissionais, cadastre você e, se tiver, as colegas, com horários, almoço, folgas e quais serviços cada uma faz.",
+            "Em Configurações, escolha o intervalo entre horários, o limite para cancelamento e, em Pagamentos, como receber o sinal: Pix da própria loja, que você confere, ou Pix pelo Mostralo, com confirmação automática e taxa sobre o sinal.",
+            "Com o WhatsApp conectado, ligue a confirmação e o lembrete, de 1 a 48 horas antes, e cole o link de avaliação do Google.",
+            "Coloque o link da página de agendamento na bio do Instagram e no botão de agendar do Google, como mostra o guia do [botão de agendar no Google](/guia/botao-de-agendar-e-pedir-no-google).",
+            "No fim de cada atendimento, marque o retorno em Novo Agendamento e etiquete a cliente."
+          ]
+        },
+        {
+          "p": "Trabalha dentro de uma clínica ou salão com outras profissionais? Veja [agenda para clínica de estética](/guia/agenda-para-clinica-de-estetica), a página para [nail designers](/nicho-nail-designers) e mais guias em [Por segmento](/conteudos/categoria/por-segmento)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: a agenda da designer de sobrancelhas com retorno e lembrete",
+    "p": [
+      "Com o Mostralo, a cliente marca pelo link da bio, cada serviço ocupa o tempo certo na agenda e o lembrete no WhatsApp chega antes do horário. Você marca o retorno no fim do atendimento, cobra sinal na micropigmentação e a cliente recebe o pedido de avaliação no Google depois. Não há comissão por atendimento; só existe taxa se você escolher receber o sinal pelo Pix do Mostralo. A gente deixa tudo pronto para você. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Duração e intervalo por serviço, com agenda por profissional",
+      "Sinal pelo Pix por serviço, com valor ou porcentagem",
+      "Lembrete no WhatsApp e remarcação pelo link dentro do prazo",
+      "Pedido de avaliação no Google e etiquetas para achar quem precisa voltar"
+    ]
+  },
+  "faq": [
+    [
+      "De quanto em quanto tempo a cliente volta para fazer a sobrancelha?",
+      "Depende do serviço. Henna dura cerca de 15 a 20 dias e tintura de 10 a 15 dias, então o retorno costuma cair nesse prazo. No design simples, depende do crescimento dos pelos de cada cliente."
+    ],
+    [
+      "Quando marcar o retoque da micropigmentação?",
+      "O retoque costuma ser feito cerca de um mês depois da primeira aplicação. Marque a data no dia do procedimento, junto com as orientações de cuidado."
+    ],
+    [
+      "Vale cobrar sinal para design de sobrancelha?",
+      "Para serviço curto, o lembrete costuma bastar. Para micropigmentação e outros serviços longos, o sinal pelo Pix ajuda a segurar o horário. Escreva antes a regra de remarcação e de falta."
+    ],
+    [
+      "Quantas clientes uma designer de sobrancelhas atende por dia?",
+      "Some a duração e o intervalo de cada serviço e compare com as horas de trabalho. No exemplo do guia, 8 horas comportam 3 designs com henna, 4 designs simples e 1 micropigmentação, com 20 minutos de folga."
+    ],
+    [
+      "A agenda manda mensagem de retorno sozinha?",
+      "No Mostralo, a agenda manda confirmação, lembrete antes do horário e pedido de avaliação depois. O retorno você marca no fim do atendimento ou chama a cliente com o modelo de mensagem deste guia."
+    ]
+  ],
+  "sources": [
+    [
+      "Correio Braziliense: Micropigmentação, tintura ou henna, as diferenças entre as técnicas (16/01/2024)",
+      "https://www.correiobraziliense.com.br/ciencia-e-saude/2024/01/6787955-micropigmentacao-tintura-ou-henna-as-diferencas-entre-as-tecnicas-que-valorizam-o-olhar.html"
+    ],
+    [
+      "Drogasil: Micropigmentação das sobrancelhas, como é feita, riscos e cuidados",
+      "https://www.drogasil.com.br/blog/beleza/maquiagem/micropigmentacao"
+    ],
+    [
+      "Sebrae: Gestão de estabelecimentos de beleza, normas e boas práticas (2026)",
+      "https://sebrae.com.br/content/dam/portal-sebrae/na/midias/documentos/pdfs/ebook_gestao-estabelecimentos-beleza-normas-boas-praticas_2026-09-03.pdf"
+    ]
+  ],
+  "related": [
+    "agenda-para-nail-designer",
+    "agenda-para-clinica-de-estetica",
+    "etiquetas-de-clientes",
+    "como-conseguir-avaliacoes-no-google",
+    "salao-de-beleza-no-fim-de-ano",
+    "botao-de-agendar-e-pedir-no-google"
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "slug": "agenda-online-para-psicologo",
+  "title": "Agenda online para psicólogo: marcação, lembrete e ética",
+  "h1": "Agenda online para psicólogo: marcação, lembrete e menos faltas, com ética e sigilo",
+  "description": "Agenda online para psicólogo: sessão semanal fixa, lembrete sem expor o paciente, regra de falta combinada antes e o que o CFP permite na divulgação do link.",
+  "excerpt": "Como usar uma agenda online no consultório de psicologia: sessão semanal no mesmo horário, lembrete que não quebra o sigilo, regra de falta escrita e o que o Código de Ética permite divulgar.",
+  "date": "2026-12-04",
+  "readMinutes": 8,
+  "category": "Agendamento",
+  "keywords": [
+    "agenda online para psicólogo",
+    "sistema de agendamento para psicólogo",
+    "agenda para consultório de psicologia",
+    "lembrete de sessão de terapia",
+    "falta em sessão de psicologia",
+    "publicidade psicólogo CFP"
+  ],
+  "image": "/images/guias/agenda-online-para-psicologo.jpg",
+  "imageAlt": "Psicóloga no consultório, sentada perto da poltrona, conferindo no celular a agenda online para psicólogo com as sessões da semana",
+  "intro": [
+    "Uma **agenda online para psicólogo** serve para uma coisa: marcar, lembrar e remarcar sessões sem você passar o dia no WhatsApp. O paciente escolhe o horário pelo link, recebe um lembrete neutro antes da sessão e remarca dentro do prazo que você definiu. O atendimento, a conversa clínica e o prontuário ficam fora dela.",
+    "Neste guia você vê como deixar a sessão semanal no mesmo horário, quanto as faltas custam no consultório, como escrever o lembrete sem expor o paciente, o que o Código de Ética do CFP diz sobre divulgar o link e por que vale desligar o pedido de avaliação pública."
+  ],
+  "sections": [
+    {
+      "h2": "O que uma agenda online para psicólogo deve fazer (e o que não deve)",
+      "blocks": [
+        {
+          "p": "A agenda organiza o horário. Ela não é canal de atendimento. O atendimento mediado por tecnologia tem regra própria, a Resolução CFP 9/2024, que trata de sigilo, dos recursos usados e do contrato com o paciente. Por isso, separe bem as duas coisas:"
+        },
+        {
+          "table": {
+            "head": [
+              "A agenda faz",
+              "A agenda não faz"
+            ],
+            "rows": [
+              [
+                "Mostra os horários livres e marca a sessão",
+                "Conversa sobre o caso ou faz triagem"
+              ],
+              [
+                "Repete a sessão toda semana no mesmo horário",
+                "Guarda evolução, diagnóstico ou prontuário"
+              ],
+              [
+                "Manda confirmação e lembrete com dia, hora e profissional",
+                "Fala do motivo da consulta na mensagem"
+              ],
+              [
+                "Deixa o paciente remarcar dentro do prazo combinado",
+                "Substitui o contrato terapêutico"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "No cadastro do paciente ficam nome e telefone (o e-mail é opcional). O resto continua no seu prontuário, no sistema ou no arquivo que você já usa."
+        }
+      ]
+    },
+    {
+      "h2": "Sessão semanal no mesmo horário: marque a série de uma vez",
+      "blocks": [
+        {
+          "p": "Na psicoterapia, o horário fixo faz parte do combinado. Em vez de marcar uma sessão por vez, crie uma série semanal logo depois da primeira sessão."
+        },
+        {
+          "p": "Exemplo: um paciente começa às terças, às 18h, em 5 de janeiro de 2027. Com a repetição semanal de 12 semanas, a agenda reserva de 05/01 a 23/03. A terça de Carnaval (09/02) está bloqueada no consultório, então a série pula essa data e cria 11 sessões. Você vê isso antes de salvar."
+        },
+        {
+          "img": "/images/guias/agenda-online-para-psicologo-2.jpg",
+          "alt": "Agenda online para psicólogo com sessão semanal às terças 18h em série de 12 semanas, Carnaval pulado, lembrete neutro e regra de falta",
+          "caption": "Agenda online para psicólogo: a sessão fixa em série, o lembrete neutro e a conta das faltas (valores de exemplo)."
+        },
+        {
+          "ul": [
+            "Use sessão de 50 minutos com 10 minutos de intervalo depois, para anotar e receber o próximo paciente.",
+            "Na décima semana, combine a renovação e crie a próxima série.",
+            "Se o paciente encerrar o processo, cancele \"esta e as próximas\" de uma vez e libere os horários."
+          ]
+        },
+        {
+          "p": "O passo a passo da repetição está em [agendamento recorrente para cliente fixo](/guia/agendamento-recorrente-cliente-fixo). A lógica é parecida com as sessões em série da [agenda para fisioterapia](/guia/agenda-para-fisioterapia)."
+        }
+      ]
+    },
+    {
+      "h2": "Quanto as faltas custam no consultório",
+      "blocks": [
+        {
+          "p": "Exemplo: uma psicóloga atende 25 sessões por semana, cerca de 100 por mês, a R$ 150. Se 10% ficam vazias por falta sem aviso, são 10 sessões, ou R$ 1.500 no mês. Se as faltas caírem para 5%, voltam 5 sessões, ou R$ 750."
+        },
+        {
+          "p": "O lembrete ajuda, mas a regra combinada antes ajuda mais. O Código de Ética pede que o valor seja informado ao paciente antes do início do trabalho (art. 4º, b). Aproveite esse momento para deixar por escrito:"
+        },
+        {
+          "ul": [
+            "Até quantas horas antes dá para desmarcar sem custo (por exemplo, 24 horas).",
+            "O que acontece com a falta sem aviso: se a sessão é cobrada ou reposta.",
+            "Como remarcar: pelo link, dentro do prazo, ou falando com você.",
+            "O que acontece quando quem falta é você: a sessão sempre é reposta."
+          ]
+        },
+        {
+          "tip": "Este guia é informativo e não substitui as orientações do seu Conselho Regional de Psicologia nem de um advogado sobre contrato e cobrança."
+        }
+      ]
+    },
+    {
+      "h2": "Lembrete de sessão sem quebrar o sigilo",
+      "blocks": [
+        {
+          "p": "O sigilo é dever do psicólogo (art. 9º do Código de Ética), e informação de saúde é dado sensível na LGPD. O celular do paciente pode ser lido por outra pessoa. Por isso, a mensagem fala só de dia, hora e profissional:"
+        },
+        {
+          "ul": [
+            "Dê ao serviço um nome neutro, como \"Sessão\" ou \"Atendimento\". Esse nome aparece na página e nas mensagens.",
+            "Nunca use nome de serviço com queixa ou diagnóstico, como \"Terapia para ansiedade\".",
+            "Na descrição do serviço, peça para não escrever o motivo da consulta no campo de observações.",
+            "Mande o lembrete na véspera ou algumas horas antes, com o link para remarcar."
+          ]
+        },
+        {
+          "templates": [
+            {
+              "title": "Lembrete da sessão",
+              "text": "Olá, [nome]. Lembrete do seu horário com [profissional] amanhã, [dia], às [hora]. Se precisar remarcar, use o link até [prazo]: [link]."
+            },
+            {
+              "title": "Confirmação da série",
+              "text": "Olá, [nome]. Seus horários com [profissional] ficaram às [dia da semana], às [hora], de [data inicial] a [data final]. Você recebe um lembrete antes de cada um."
+            },
+            {
+              "title": "Depois de uma falta",
+              "text": "Olá, [nome]. Senti sua falta hoje às [hora]. Quer manter o próximo horário, [dia] às [hora]? Se precisar mudar, me avise por aqui."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "O que o CFP permite na divulgação da agenda",
+      "blocks": [
+        {
+          "p": "O link de agendamento vai para o Instagram, o Google e o cartão de visita. Antes de divulgar, confira o artigo 20 do Código de Ética (Resolução CFP 10/2005) e a cartilha de publicidade do CRP-MG, revista em abril de 2026:"
+        },
+        {
+          "table": {
+            "head": [
+              "Pode",
+              "Não pode"
+            ],
+            "rows": [
+              [
+                "Nome completo, a palavra psicóloga ou psicólogo, o CRP e o número de registro",
+                "Usar o preço como propaganda, com primeira sessão grátis, desconto, pacote promocional ou cupom"
+              ],
+              [
+                "Só títulos e qualificações que você tem",
+                "Prometer resultado ou fazer divulgação sensacionalista"
+              ],
+              [
+                "Técnicas reconhecidas pela profissão",
+                "Expor dado, mensagem ou imagem que identifique o paciente"
+              ],
+              [
+                "Link para marcar horário, com os horários livres",
+                "Depoimento de paciente (a cartilha desaconselha, mesmo com autorização)"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "A página de agendamento mostra o valor de cada serviço. Isso é informação para quem já decidiu marcar. O que o Código proíbe é transformar o preço em chamariz (art. 20, d). Na dúvida, pergunte ao seu CRP antes de anunciar."
+        },
+        {
+          "tip": "Coloque o número do CRP no campo de especialidade do profissional. Assim ele aparece ao lado do nome na página de agendamento."
+        }
+      ]
+    },
+    {
+      "h2": "Avaliação no Google: por que deixar desligada no consultório",
+      "blocks": [
+        {
+          "p": "Em barbearia e salão, pedir avaliação no Google depois do atendimento é ótimo para aparecer na busca. No consultório de psicologia, o pedido convida o paciente a contar em público que faz terapia, e a avaliação vira um depoimento, que a cartilha do CRP-MG desaconselha."
+        },
+        {
+          "ul": [
+            "Deixe desligado o pedido de avaliação no Google e a exibição pública de avaliações.",
+            "Se quiser saber se o paciente está satisfeito com horários e recepção, use uma pesquisa interna, que só você vê. Veja como em [pesquisa de satisfação do cliente](/guia/pesquisa-de-satisfacao-do-cliente).",
+            "Para ser encontrado no Google sem pedir avaliação, mantenha o Perfil da Empresa completo e coloque o botão de agendar, como explica o guia do [botão de agendar no Google](/guia/botao-de-agendar-e-pedir-no-google)."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Como montar a agenda do consultório no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Em Profissionais, cadastre cada psicólogo com nome completo e o CRP no campo de especialidade, os horários de cada dia, o intervalo e as folgas.",
+            "Em Serviços, crie \"Sessão\" com 50 minutos e 10 minutos de intervalo depois. Se fizer entrevista inicial mais longa, crie um serviço só para ela.",
+            "Em Configurações, defina o limite para cancelamento (por exemplo, 24 horas). O paciente remarca ou cancela pelo link só dentro do prazo.",
+            "Com o WhatsApp do consultório conectado, ligue a confirmação e o lembrete, de 1 a 48 horas antes, e troque o texto pelo modelo neutro.",
+            "Em Avaliações, deixe desligados o pedido de avaliação e a exibição pública.",
+            "Depois da primeira sessão, crie a série semanal do paciente pela agenda, em Novo Agendamento. A série marcada pelo painel não manda confirmação sozinha: envie o modelo \"Confirmação da série\".",
+            "Bloqueie feriados e férias com antecedência e divulgue o link na bio e no Google."
+          ]
+        },
+        {
+          "p": "Consultório com mais de um psicólogo? Cada um tem a própria agenda, e o paciente só vê os horários de quem atende. Veja mais guias em [Agendamento](/conteudos/categoria/agendamento) e todos os recursos em [funcionalidades](/funcionalidades)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: a agenda online do consultório, com sessão fixa e lembrete neutro",
+    "p": [
+      "Com o Mostralo, cada psicólogo tem a própria agenda, a sessão semanal vira uma série marcada de uma vez e o paciente recebe um lembrete no WhatsApp com o texto que você escreveu. Quem precisa remarcar faz isso pelo link, dentro do prazo que você definiu, e o pedido de avaliação pública fica desligado. A gente deixa tudo pronto para você. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Agenda por psicólogo, com horários, intervalo, folgas e bloqueios",
+      "Sessão semanal em série, com cancelamento desta e das próximas",
+      "Confirmação e lembrete no WhatsApp com texto que você controla",
+      "Paciente remarca pelo link só dentro do limite que você definiu"
+    ]
+  },
+  "faq": [
+    [
+      "Psicólogo pode ter agenda online com link para marcar?",
+      "Pode. O link é um meio de marcar horário. O cuidado está na divulgação: nome completo, CRP e número em todo anúncio, sem usar o preço como propaganda e sem prometer resultado, como pede o artigo 20 do Código de Ética."
+    ],
+    [
+      "O que escrever no lembrete da sessão de terapia?",
+      "Só dia, hora, nome do profissional e o link para remarcar. Não cite o motivo da consulta nem use nome de serviço com queixa ou diagnóstico, porque outra pessoa pode ver o celular do paciente."
+    ],
+    [
+      "Posso cobrar a sessão quando o paciente falta?",
+      "Depende do que foi combinado antes do início do trabalho, como pede o Código de Ética ao tratar dos honorários. Deixe por escrito o prazo para desmarcar e o que acontece com a falta sem aviso. Na dúvida, consulte o seu CRP."
+    ],
+    [
+      "Vale pedir avaliação no Google aos pacientes?",
+      "Não é recomendável. A avaliação expõe que a pessoa faz terapia e funciona como depoimento, que a cartilha de publicidade do CRP-MG desaconselha. Se quiser medir satisfação, use uma pesquisa interna."
+    ],
+    [
+      "A agenda online pode ser usada para atender por mensagem?",
+      "Não. A agenda serve para marcar, lembrar e remarcar. O atendimento online segue a Resolução CFP 9/2024, com contrato, recursos definidos e cuidado com o sigilo."
+    ]
+  ],
+  "sources": [
+    [
+      "Código de Ética Profissional do Psicólogo, Resolução CFP 10/2005 (PDF)",
+      "https://www.tjsp.jus.br/Download/Corregedoria/pdf/cod_etica_psico.pdf"
+    ],
+    [
+      "CRP-MG: Orientações sobre publicidade profissional, 2ª edição (abril de 2026)",
+      "https://acervodigital.crp04.org.br/wp-content/uploads/tainacan-items/9483/81624/CRP-MG_Cartilha-Publicidade-profissional-abril-2026.pdf"
+    ],
+    [
+      "Resolução CFP 9/2024 (Psicologia mediada por tecnologias digitais)",
+      "https://www.normasbrasil.com.br/norma/resolucao-9-2024_462577.html"
+    ]
+  ],
+  "related": [
+    "agendamento-recorrente-cliente-fixo",
+    "agenda-para-fisioterapia",
+    "pesquisa-de-satisfacao-do-cliente",
+    "botao-de-agendar-e-pedir-no-google",
+    "etiquetas-de-clientes",
+    "agenda-para-clinica-de-estetica"
+  ]
+}

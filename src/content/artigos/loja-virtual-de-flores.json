@@ -1,0 +1,335 @@
+{
+  "slug": "loja-virtual-de-flores",
+  "title": "Loja virtual de flores: entrega com data, cartão e Pix",
+  "h1": "Loja virtual de flores: entrega com data marcada, mensagem no cartão e pagamento no Pix",
+  "description": "Loja virtual de flores sem confusão no WhatsApp: catálogo com tamanhos e extras, entrega com data e janela de horário, mensagem do cartão, taxa e Pix.",
+  "excerpt": "Como montar a loja virtual da floricultura: buquês com tamanhos e extras, entrega com dia e janela de horário, mensagem no cartão sem erro, taxa por bairro, Pix antes da entrega e as datas que lotam.",
+  "date": "2026-12-04",
+  "readMinutes": 8,
+  "category": "Por segmento",
+  "keywords": [
+    "loja virtual de flores",
+    "floricultura online",
+    "como vender flores pela internet",
+    "entrega de flores com data marcada",
+    "cardápio digital para floricultura",
+    "site para floricultura"
+  ],
+  "image": "/images/guias/loja-virtual-de-flores.jpg",
+  "imageAlt": "Florista no balcão da floricultura, entre buquês de rosas, conferindo no celular um pedido da loja virtual de flores",
+  "intro": [
+    "Uma **loja virtual de flores** funciona quando o cliente escolhe o buquê, os extras, o dia e a janela de entrega, escreve a mensagem do cartão e paga no Pix num link só. Assim a floricultura recebe o pedido completo, na data certa, sem montar tudo por conversa no WhatsApp.",
+    "Neste guia você monta o catálogo com tamanhos e extras, organiza a entrega por dia e horário com limite por janela, evita erro na mensagem do cartão, define a taxa por bairro e prepara a loja para as datas que lotam. No fim, o passo a passo no Mostralo."
+  ],
+  "sections": [
+    {
+      "h2": "Por que a floricultura perde venda no WhatsApp",
+      "blocks": [
+        {
+          "p": "Flor é compra de data. Segundo o Instituto Brasileiro de Floricultura (Ibraflor), o Dia dos Namorados responde por cerca de 10% do volume anual de vendas do setor e só perde para o Dia das Mães, e a venda online cresce justamente nessas datas, com pedido de entrega rápida e arranjo personalizado (CNN Brasil, junho de 2026). Em 2024, a floricultura movimentou R$ 21,23 bilhões no país, segundo Ibraflor e Cepea."
+        },
+        {
+          "p": "Nos dias de pico, a conversa não dá conta. O cliente pergunta preço, manda o endereço errado, esquece o nome de quem recebe e some antes de pagar. Todo pedido de flores precisa ter estes campos:"
+        },
+        {
+          "table": {
+            "head": [
+              "Campo",
+              "Exemplo",
+              "Se faltar"
+            ],
+            "rows": [
+              [
+                "Produto e tamanho",
+                "Buquê de 12 rosas vermelhas",
+                "Arranjo errado"
+              ],
+              [
+                "Dia e janela de entrega",
+                "Sábado, 12/06, das 10h às 11h",
+                "Entrega fora do momento"
+              ],
+              [
+                "Endereço de quem recebe",
+                "Rua, número, apartamento e ponto de referência",
+                "Volta do entregador"
+              ],
+              [
+                "Nome e telefone de quem recebe",
+                "Ana, 61 9xxxx-xxxx",
+                "Portaria não libera"
+              ],
+              [
+                "Mensagem do cartão",
+                "Feliz aniversário, mãe. Com amor, Pedro",
+                "Cartão em branco ou com nome errado"
+              ],
+              [
+                "Pagamento",
+                "Pago no Pix antes da entrega",
+                "Arranjo pronto que ninguém pagou"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "h2": "Catálogo da loja virtual de flores: tamanhos, extras e foto honesta",
+      "blocks": [
+        {
+          "p": "Organize o catálogo do jeito que o cliente decide: primeiro a ocasião, depois o arranjo, depois o tamanho e os extras."
+        },
+        {
+          "ul": [
+            "**Categorias por ocasião:** Aniversário, Amor, Maternidade, Condolências, Plantas e Cestas.",
+            "**Tamanho como variação:** Exemplo: buquê de 6 rosas por R$ 90, de 12 por R$ 160 e de 24 por R$ 290.",
+            "**Extras como adicionais:** caixa de bombons, pelúcia, balão e vaso, cada um com preço e limite de escolha.",
+            "**Descrição completa:** quantas hastes, tamanho aproximado, se vai em vaso ou papel, cuidados com a água."
+          ]
+        },
+        {
+          "p": "A foto vende, mas também promete. O Código de Defesa do Consumidor diz que a oferta obriga quem anuncia e que a informação deve ser clara (artigos 30 e 31). Se a cor ou a flor pode mudar por causa da estação, escreva isso na descrição e diga como você substitui: por flor de valor igual ou maior, avisando o cliente antes."
+        },
+        {
+          "p": "Já vende pelo catálogo do WhatsApp? Os produtos podem ir para a loja sem digitar tudo de novo, como explica o guia do [catálogo do WhatsApp para loja virtual](/guia/catalogo-whatsapp-para-loja-virtual)."
+        }
+      ]
+    },
+    {
+      "h2": "Entrega com data e janela de horário: quantos pedidos cabem",
+      "blocks": [
+        {
+          "p": "Flor para aniversário precisa chegar no dia, e muitas vezes numa hora certa. Na loja, o cliente marca o dia e a janela; você define a antecedência mínima (o tempo para montar), a máxima e quantos pedidos cabem em cada janela."
+        },
+        {
+          "p": "Exemplo: no Dia dos Namorados de 2027, um sábado, a floricultura tem 2 entregadores. Cada um faz 3 entregas por hora, das 9h às 19h. São 2 vezes 3 vezes 10 horas, ou 60 entregas no dia. Com janelas de 1 hora, o limite é de 6 pedidos por janela."
+        },
+        {
+          "img": "/images/guias/loja-virtual-de-flores-2.jpg",
+          "alt": "Loja virtual de flores: fluxo do pedido com buquê, dia e janela de entrega, mensagem do cartão e Pix, e a conta de 60 entregas no Dia dos Namorados com 6 por janela",
+          "caption": "Loja virtual de flores: o pedido chega completo e o limite por janela segura o dia de pico (valores de exemplo)."
+        },
+        {
+          "table": {
+            "head": [
+              "Conta",
+              "Resultado"
+            ],
+            "rows": [
+              [
+                "Entregadores",
+                "2"
+              ],
+              [
+                "Entregas por hora de cada um",
+                "3"
+              ],
+              [
+                "Horas de entrega (9h às 19h)",
+                "10"
+              ],
+              [
+                "Entregas no dia",
+                "2 × 3 × 10 = 60"
+              ],
+              [
+                "Limite por janela de 1 hora",
+                "60 ÷ 10 = 6"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": "Em data forte, abra os pedidos com uma ou duas semanas de antecedência. Quem marca cedo paga antes e você compra as flores sabendo quantos arranjos vai montar."
+        }
+      ]
+    },
+    {
+      "h2": "Mensagem no cartão e entrega surpresa sem erro",
+      "blocks": [
+        {
+          "p": "O erro que mais dói na floricultura é o cartão: nome trocado, frase cortada, assinatura que entrega a surpresa. Peça tudo escrito, no campo de observações do pedido, que aceita até 500 caracteres. Deixe o modelo na descrição de cada produto:"
+        },
+        {
+          "templates": [
+            {
+              "title": "Instrução para o cliente (na descrição do produto)",
+              "text": "Em Observações do pedido, escreva: 1. Mensagem do cartão. 2. Assinatura (ou \"anônimo\"). 3. Nome e telefone de quem recebe. 4. Se é surpresa (não ligamos antes para quem recebe)."
+            },
+            {
+              "title": "Confirmação do pedido",
+              "text": "Oi, [nome]! Seu pedido de [produto] está confirmado para [dia], entre [janela]. Cartão: \"[mensagem]\", assinado por [assinatura]. Entrega para [quem recebe] no [endereço]. Se algo estiver diferente, responda até [prazo]."
+            },
+            {
+              "title": "Entrega feita",
+              "text": "Oi, [nome]! As flores foram entregues para [quem recebe] às [hora]. Obrigado por escolher a [floricultura]."
+            }
+          ]
+        },
+        {
+          "p": "Na hora de montar, imprima o pedido e prenda no arranjo. A pessoa que escreve o cartão copia do papel, não da memória."
+        }
+      ]
+    },
+    {
+      "h2": "Taxa de entrega por bairro ou distância",
+      "blocks": [
+        {
+          "p": "Cobrar a mesma taxa para a cidade toda faz você perder dinheiro nas entregas longe e perder venda nas perto. Divida em faixas:"
+        },
+        {
+          "table": {
+            "head": [
+              "Faixa",
+              "Taxa de exemplo",
+              "Observação"
+            ],
+            "rows": [
+              [
+                "Até 3 km",
+                "R$ 10",
+                "Bairros vizinhos"
+              ],
+              [
+                "De 3 a 6 km",
+                "R$ 15",
+                "A maior parte dos pedidos"
+              ],
+              [
+                "De 6 a 10 km",
+                "R$ 22",
+                "Moto ida e volta"
+              ],
+              [
+                "Hospital, cemitério ou condomínio grande",
+                "Mesma faixa",
+                "Peça bloco, ala ou portaria nas observações"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "A conta de quanto cobrar por quilômetro está em [como calcular a taxa de entrega](/guia/como-calcular-taxa-de-entrega). Também vale deixar a retirada no balcão aberta: muita gente compra o buquê online e passa para buscar."
+        }
+      ]
+    },
+    {
+      "h2": "Pix e pagamento antes da entrega",
+      "blocks": [
+        {
+          "p": "Flor é perecível e personalizada. O pagamento antes da entrega protege a loja do arranjo pronto que ninguém pagou. As opções mais comuns:"
+        },
+        {
+          "table": {
+            "head": [
+              "Forma",
+              "Como funciona",
+              "Cuidado"
+            ],
+            "rows": [
+              [
+                "Chave Pix da loja",
+                "Cliente paga e manda o comprovante",
+                "Você confere o pagamento antes de montar"
+              ],
+              [
+                "Pix online com confirmação automática",
+                "O pedido é confirmado quando o Pix cai",
+                "Tem taxa por transação"
+              ],
+              [
+                "Cartão online",
+                "Bom para quem compra de outra cidade",
+                "Tem taxa do meio de pagamento"
+              ],
+              [
+                "Pagar na entrega",
+                "Só para cliente antigo",
+                "Risco de recusa na porta"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": "O artigo 49 do Código de Defesa do Consumidor dá 7 dias para desistir de compra feita fora da loja e não traz exceção expressa para produto perecível. Escreva na loja como funciona o cancelamento antes da montagem e o que você faz se a flor chegar danificada. Este guia é informativo e não substitui a orientação de um advogado."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar a loja virtual de flores no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Cadastre os arranjos com foto e descrição, ou traga os produtos do catálogo do WhatsApp. Tamanhos viram variações; bombons, pelúcia e balão viram adicionais.",
+            "Em Minha Loja, na Entrega, ligue os Pedidos Agendados no modo Normal + Agendado, para vender na hora e por encomenda.",
+            "Defina a antecedência mínima e máxima, o intervalo entre horários e, no bloco Encomendas, o limite por dia e por horário.",
+            "Configure as áreas de entrega por raio ou desenhando o bairro no mapa, cada uma com a sua taxa, e ligue a retirada no balcão.",
+            "Em Pagamento, escolha as formas: chave Pix da loja, Pix online com confirmação automática ou o Mercado Pago da loja, com Pix e cartão.",
+            "Com o app Mostralo Pedidos no Android, o pedido chega e sai impresso na térmica para prender no arranjo.",
+            "Coloque o link na bio do Instagram, no WhatsApp e no Google, e ligue o seu domínio próprio se tiver."
+          ]
+        },
+        {
+          "p": "Para aparecer de graça na aba Shopping do Google, veja [produtos no Google Shopping](/guia/produtos-no-google-shopping). Para entender por que a loja própria não cobra comissão por pedido, leia [delivery próprio sem comissão](/guia/delivery-proprio-sem-comissao). Mais guias em [Por segmento](/conteudos/categoria/por-segmento)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: a loja virtual da floricultura, com data de entrega e Pix",
+    "p": [
+      "Com o Mostralo, sua floricultura tem uma loja online com o seu endereço, onde o cliente escolhe o arranjo, os extras, o dia e a janela de entrega, escreve a mensagem do cartão e paga no Pix ou no cartão. Não há comissão por pedido; só existe taxa por transação se você escolher receber pelo pagamento online do Mostralo. A gente deixa tudo pronto para você, com garantia de 7 dias. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Pedidos agendados com dia, horário e limite por janela",
+      "Tamanhos e extras com preço, e produtos vindos do catálogo do WhatsApp",
+      "Taxa de entrega por raio ou bairro desenhado no mapa, e retirada no balcão",
+      "App Mostralo Pedidos que recebe e imprime o pedido sozinho na térmica"
+    ]
+  },
+  "faq": [
+    [
+      "Como o cliente escolhe a data de entrega das flores na loja virtual?",
+      "Na finalização, ele toca em Agendar para depois e escolhe o dia e a janela de horário. A loja só mostra os horários dentro da antecedência que você definiu e que ainda têm vaga no limite."
+    ],
+    [
+      "Onde o cliente escreve a mensagem do cartão?",
+      "No campo de observações do pedido, que aceita até 500 caracteres. Coloque na descrição do produto o modelo com mensagem, assinatura, nome e telefone de quem recebe e se é surpresa."
+    ],
+    [
+      "Quanto cobrar de taxa de entrega de flores?",
+      "Divida em faixas de distância ou por bairro e cubra o custo da moto ou do entregador em cada faixa. Os valores deste guia são exemplos; faça a sua conta com o custo real da entrega."
+    ],
+    [
+      "A loja virtual de flores cobra comissão por pedido?",
+      "No Mostralo, não. Só existe taxa por transação se você escolher receber pelo pagamento online do Mostralo. Com a chave Pix da própria loja, não há taxa do Mostralo sobre o pedido."
+    ],
+    [
+      "Qual a data que mais vende flores?",
+      "Segundo o Ibraflor, o Dia das Mães é a primeira data do ano, e o Dia dos Namorados vem em segundo, com cerca de 10% do volume anual de vendas."
+    ]
+  ],
+  "sources": [
+    [
+      "CNN Brasil: Vendas de flores devem crescer 8% no Dia dos Namorados (10/06/2026)",
+      "https://www.cnnbrasil.com.br/agro/vendas-de-flores-devem-crescer-8-no-dia-dos-namorados/"
+    ],
+    [
+      "Notícias Agrícolas: Floricultura cresce e movimenta R$ 21 bi no Brasil em 2024 (03/12/2025)",
+      "https://www.noticiasagricolas.com.br/noticias/flores-e-plantas/411929-floricultura-cresce-e-movimenta-r-21-bi-no-brasil.amp.html"
+    ],
+    [
+      "Planalto: Código de Defesa do Consumidor, Lei 8.078/1990 (texto compilado)",
+      "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+    ]
+  ],
+  "related": [
+    "catalogo-whatsapp-para-loja-virtual",
+    "como-calcular-taxa-de-entrega",
+    "delivery-proprio-sem-comissao",
+    "produtos-no-google-shopping",
+    "cesta-de-natal-por-encomenda",
+    "impressora-termica-para-pedidos"
+  ]
+}

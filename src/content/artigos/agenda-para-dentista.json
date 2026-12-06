@@ -1,0 +1,386 @@
+{
+  "slug": "agenda-para-dentista",
+  "title": "Agenda para dentista: tempo certo e menos faltas",
+  "h1": "Agenda para dentista: tempo certo para cada procedimento, retornos marcados e menos faltas",
+  "description": "Agenda para dentista: quanto tempo reservar por procedimento, quantos pacientes cabem no dia, retornos, lembrete contra faltas e o que o CFO permite divulgar.",
+  "excerpt": "Como montar a agenda do consultório odontológico: tempo de cada procedimento com o preparo da sala, pacientes por dia, retornos, faltas, lembrete com sigilo e regras do CFO.",
+  "date": "2026-12-06",
+  "readMinutes": 8,
+  "category": "Por segmento",
+  "keywords": [
+    "agenda para dentista",
+    "agenda odontológica online",
+    "agendamento para consultório odontológico",
+    "sistema de agendamento para dentista",
+    "falta de paciente no dentista",
+    "publicidade odontológica CFO"
+  ],
+  "image": "/images/guias/agenda-para-dentista.jpg",
+  "imageAlt": "Dentista no consultório odontológico ao lado da cadeira, conferindo a agenda do dia no celular",
+  "audio": {
+    "src": "/audio/guias/agenda-para-dentista.mp3",
+    "duration": 638.8,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 47.99,
+        "target": "s1"
+      },
+      {
+        "t": 135.38,
+        "target": "s2"
+      },
+      {
+        "t": 211.33,
+        "target": "s3"
+      },
+      {
+        "t": 283.68,
+        "target": "s4"
+      },
+      {
+        "t": 381.59,
+        "target": "s5"
+      },
+      {
+        "t": 489.42,
+        "target": "s6"
+      },
+      {
+        "t": 529.73,
+        "target": "s7"
+      },
+      {
+        "t": 591.16,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Uma boa **agenda para dentista** reserva o tempo real de cada procedimento, já somando o preparo da sala, deixa cada dentista só com os serviços que faz e manda um lembrete no WhatsApp na véspera. Com isso, o dia não atrasa, não sobra buraco e menos paciente falta.",
+    "Neste guia você vê uma tabela de tempos para copiar e ajustar, a conta de quantos pacientes cabem no dia, como marcar retornos de canal, aparelho e limpeza, quanto as faltas custam e o que o Código de Ética Odontológica permite na divulgação do consultório."
+  ],
+  "sections": [
+    {
+      "h2": "Por que a agenda do consultório odontológico é diferente",
+      "blocks": [
+        {
+          "p": "No salão, quase todo serviço cabe em 30 ou 60 minutos. No consultório, uma avaliação leva 20 minutos e uma sessão de canal passa de uma hora. E entre um paciente e outro a cadeira precisa ser limpa e o instrumental trocado. Quem marca tudo de 30 em 30 minutos atrasa o dia inteiro ou deixa horário vazio."
+        },
+        {
+          "table": {
+            "head": [
+              "Procedimento",
+              "Tempo na cadeira",
+              "Preparo da sala",
+              "Cadastrar com"
+            ],
+            "rows": [
+              [
+                "Consulta de avaliação",
+                "20 min",
+                "10 min",
+                "30 min"
+              ],
+              [
+                "Limpeza (profilaxia)",
+                "35 min",
+                "10 min",
+                "45 min"
+              ],
+              [
+                "Restauração",
+                "50 min",
+                "10 min",
+                "60 min"
+              ],
+              [
+                "Sessão de canal",
+                "75 min",
+                "15 min",
+                "90 min"
+              ],
+              [
+                "Manutenção de aparelho",
+                "20 min",
+                "10 min",
+                "30 min"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Os tempos são exemplo. Anote os seus por duas semanas e ajuste. Repare que todas as durações da última coluna são múltiplas de 15 minutos: isso evita sobra de 5 ou 10 minutos que ninguém consegue usar."
+        },
+        {
+          "tip": "No Mostralo, some o preparo da sala à duração do serviço. Assim nenhum horário encosta no outro, nem antes nem depois. Na descrição do serviço, diga quanto tempo o paciente fica na cadeira."
+        }
+      ]
+    },
+    {
+      "h2": "Quantos pacientes cabem na agenda de cada dentista",
+      "blocks": [
+        {
+          "p": "Exemplo: um dentista que atende das 8h às 12h e das 14h às 18h tem 480 minutos por dia. Um dia típico fica assim:"
+        },
+        {
+          "ul": [
+            "2 avaliações de 30 minutos: 60 minutos",
+            "3 limpezas de 45 minutos: 135 minutos",
+            "2 restaurações de 60 minutos: 120 minutos",
+            "1 sessão de canal de 90 minutos: 90 minutos",
+            "2 manutenções de aparelho de 30 minutos: 60 minutos"
+          ]
+        },
+        {
+          "img": "/images/guias/agenda-para-dentista-2.jpg",
+          "alt": "Diagrama da agenda para dentista: um dia de 480 minutos com avaliação, limpeza, restauração, canal e manutenção de aparelho, retornos marcados, custo das faltas e lembrete com sigilo",
+          "caption": "Agenda para dentista: 10 pacientes em 465 de 480 minutos, com o preparo da sala somado a cada procedimento."
+        },
+        {
+          "p": "Somando, são 465 minutos e 10 pacientes, com 15 minutos de folga para um atraso. Para os horários se encaixarem, escolha 15 minutos em **Intervalo entre horários**. Com 30 minutos, uma limpeza de 45 deixa um buraco de 15 minutos depois dela."
+        },
+        {
+          "p": "Se a clínica tem especialistas, ligue cada serviço só a quem faz. O paciente que escolhe sessão de canal vê só os dias e horários do endodontista, e quem escolhe manutenção de aparelho vê só a agenda do ortodontista. O Mostralo organiza a agenda por profissional, não por cadeira: se dois dentistas dividem a mesma cadeira, separe os turnos nos horários de cada um."
+        }
+      ]
+    },
+    {
+      "h2": "Retornos: canal em sessões, aparelho todo mês e limpeza a cada 6 meses",
+      "blocks": [
+        {
+          "p": "Retorno que não fica marcado é paciente que some. Cada tipo pede um jeito:"
+        },
+        {
+          "table": {
+            "head": [
+              "Retorno",
+              "Frequência",
+              "Como marcar"
+            ],
+            "rows": [
+              [
+                "Canal em várias sessões",
+                "toda semana",
+                "série semanal no dia da primeira sessão"
+              ],
+              [
+                "Manutenção de aparelho",
+                "todo mês",
+                "a próxima antes do paciente sair"
+              ],
+              [
+                "Limpeza preventiva",
+                "a cada 6 meses",
+                "etiqueta com o mês do retorno e mensagem no começo do mês"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "A série semanal marca de 2 a 12 semanas de uma vez, no mesmo dia e horário, e mostra antes de salvar quais datas estão livres e quais serão puladas. Para o aparelho, que é mensal, a recepção marca a próxima manutenção no painel enquanto o paciente ainda está no consultório. Veja mais em [agendamento recorrente para cliente fixo](/guia/agendamento-recorrente-cliente-fixo)."
+        },
+        {
+          "p": "Para a limpeza, coloque no paciente uma etiqueta como Retorno junho. No começo de cada mês, filtre a etiqueta e mande a mensagem abaixo com o link de agendamento. O jeito de organizar está em [etiquetas de clientes](/guia/etiquetas-de-clientes)."
+        },
+        {
+          "templates": [
+            {
+              "title": "Retorno de limpeza",
+              "text": "Oi, [nome]! Já faz 6 meses da sua última limpeza aqui no consultório. Quer marcar a próxima? Escolha o melhor dia e horário por este link: [link]. Qualquer dúvida, é só responder aqui."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Falta de paciente no dentista: quanto custa e como reduzir",
+      "blocks": [
+        {
+          "p": "Exemplo: 10 pacientes por dia em 22 dias são 220 consultas por mês para cada dentista. Se 1 em cada 10 falta, são 22 horários perdidos. Com um valor médio de exemplo de R$ 180 por consulta, a cadeira deixa de faturar R$ 3.960 no mês. Se as faltas caem para 1 em cada 20, voltam 11 horários, ou R$ 1.980 por mês."
+        },
+        {
+          "ol": [
+            "Ligue a confirmação: o paciente recebe o resumo do horário no WhatsApp logo depois de marcar.",
+            "Mande o lembrete 24 horas antes, e não só 2 horas. Na véspera ainda dá tempo de colocar outro paciente no horário.",
+            "Defina o limite para cancelar, por exemplo 24 horas. Até ali o paciente remarca ou cancela sozinho pelo link da mensagem.",
+            "Combine a regra de falta por escrito e repita no lembrete."
+          ]
+        },
+        {
+          "p": "Atenção ao texto do lembrete: o modelo que vem pronto começa com \"Faltam poucas horas\" e traz o serviço e o valor. Se for mandar na véspera, troque o começo. E tire o nome do procedimento: um lembrete com \"extração\" ou \"canal\" aparece na tela do celular para quem estiver perto. O sigilo vale também aqui, como explicamos em [agenda online para psicólogo](/guia/agenda-online-para-psicologo)."
+        },
+        {
+          "templates": [
+            {
+              "title": "Lembrete na véspera",
+              "text": "Oi, [cliente]! Lembrando da sua consulta no dia [data], às [horario], com [profissional]. Se não puder vir, remarque pelo link até 24 horas antes: [link]."
+            },
+            {
+              "title": "Confirmação de agendamento",
+              "text": "Oi, [cliente]! Sua consulta está marcada para [data], às [horario], com [profissional]. Chegue 10 minutos antes. Para remarcar ou cancelar, use este link: [link]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "O que o CFO permite na divulgação do consultório",
+      "blocks": [
+        {
+          "p": "A publicidade do dentista segue o Código de Ética Odontológica (Resolução CFO 118/2012) e normas que vieram depois. Em junho de 2025, depois de uma decisão do Cade, o CFO mudou alguns pontos (Resolução CFO 271/2025). O resumo:"
+        },
+        {
+          "table": {
+            "head": [
+              "Situação",
+              "Pode?",
+              "Base"
+            ],
+            "rows": [
+              [
+                "Nome e número do CRO em toda divulgação (na clínica, também o do responsável técnico)",
+                "obrigatório",
+                "art. 43"
+              ],
+              [
+                "Preço, serviço gratuito ou forma de pagamento na propaganda",
+                "não",
+                "art. 44, I"
+              ],
+              [
+                "Foto de diagnóstico e resultado final (antes e depois)",
+                "sim, pelo dentista que fez, com termo de consentimento assinado e sem promessa de resultado",
+                "Resolução 196/2019"
+              ],
+              [
+                "Foto ou vídeo durante o procedimento",
+                "não, só em publicação científica",
+                "Resolução 196/2019"
+              ],
+              [
+                "Especialidade sem registro no CFO",
+                "não",
+                "art. 44, II"
+              ],
+              [
+                "Cartão de desconto",
+                "deixou de ser infração em 2025",
+                "Resolução 271/2025"
+              ],
+              [
+                "Telemarketing ativo, carro de som e panfletagem para aliciar paciente",
+                "não",
+                "art. 44, XIV"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Um cuidado com a página de agendamento: ela mostra o valor de cada serviço cadastrado, e um serviço com valor zero aparece como R$ 0,00. Como o Código proíbe propaganda com preço e anúncio de serviço gratuito, mande o link na conversa com quem já pediu horário e não use a página em anúncio ou post. Antes de colocar o link na bio ou no Google, confirme com o CRO do seu estado."
+        },
+        {
+          "tip": "Este guia é informativo e não substitui a orientação do CRO do seu estado nem de um advogado. As regras mudam: confira a versão atual do Código antes de publicar."
+        }
+      ]
+    },
+    {
+      "h2": "Dados clínicos ficam fora da agenda",
+      "blocks": [
+        {
+          "p": "Anamnese, histórico de saúde e o que foi feito em cada dente são dados sensíveis pela LGPD e vão no prontuário, que o Código de Ética manda manter atualizado e guardado (art. 17). A agenda precisa só de nome, telefone, serviço, dentista e horário."
+        },
+        {
+          "ul": [
+            "O campo de observações do agendamento é para recado prático, como \"chega depois do trabalho\".",
+            "Quem só marca horário não precisa ver o prontuário.",
+            "Use etiquetas neutras, como Retorno junho ou Convênio, nunca o nome de um problema de saúde."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Como montar a agenda do consultório no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Cadastre cada dentista com os horários de cada dia da semana, o intervalo do almoço e as folgas. No campo Especialidade, coloque a área e o número do CRO.",
+            "Crie os serviços com a duração já somando o preparo da sala e a descrição com o tempo na cadeira.",
+            "Ligue cada serviço só aos dentistas que fazem.",
+            "Em Regras, escolha 15 minutos em Intervalo entre horários.",
+            "Defina o limite para cancelar, por exemplo 24 horas.",
+            "Com o WhatsApp conectado, ligue a confirmação e o lembrete na véspera, com o texto sem o nome do procedimento.",
+            "Marque o canal em série semanal, a próxima manutenção do aparelho antes do paciente sair e a etiqueta do retorno da limpeza."
+          ]
+        },
+        {
+          "p": "Para ver outras agendas da área da saúde, leia [agenda para fisioterapia](/guia/agenda-para-fisioterapia) ou veja todos os artigos de [agendamento](/conteudos/categoria/agendamento)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: a agenda do consultório com o tempo certo de cada procedimento",
+    "p": [
+      "Com o Mostralo, cada dentista tem a própria agenda, cada procedimento ocupa o tempo que precisa e o paciente recebe a confirmação e o lembrete no WhatsApp. Quem precisa remarcar faz isso pelo link, dentro do prazo que você definiu. A gente deixa tudo pronto para você. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Agenda por dentista, com horários, folgas e bloqueios",
+      "Duração por procedimento e serviço ligado só a quem faz",
+      "Série semanal para tratamentos em várias sessões",
+      "Confirmação, lembrete no WhatsApp e remarcação pelo link"
+    ]
+  },
+  "faq": [
+    [
+      "Quanto tempo reservar para cada consulta no dentista?",
+      "Depende do procedimento. Um exemplo: avaliação 30 minutos, limpeza 45, restauração 60, sessão de canal 90 e manutenção de aparelho 30, já com o preparo da sala. Anote os seus tempos por duas semanas e ajuste."
+    ],
+    [
+      "Quantos pacientes um dentista atende por dia?",
+      "Com 8 horas de atendimento e uma mistura de avaliações, limpezas, restaurações, um canal e manutenções de aparelho, cabem cerca de 10 pacientes, com uma pequena folga para atrasos."
+    ],
+    [
+      "Como reduzir as faltas no consultório odontológico?",
+      "Confirmação logo depois de marcar, lembrete no WhatsApp na véspera, limite para cancelar com remarcação pelo link e uma regra de falta combinada por escrito."
+    ],
+    [
+      "O dentista pode divulgar preço da consulta?",
+      "O Código de Ética Odontológica proíbe propaganda com preço, serviço gratuito ou forma de pagamento. Em caso de dúvida sobre um canal específico, consulte o CRO do seu estado."
+    ],
+    [
+      "Dentista pode postar antes e depois?",
+      "Pode publicar imagens de diagnóstico e de resultado final, feitas por ele, com termo de consentimento assinado pelo paciente e sem promessa de resultado. Vídeo ou foto durante o procedimento é proibido fora de publicação científica."
+    ]
+  ],
+  "sources": [
+    [
+      "Código de Ética Odontológica (Resolução CFO 118/2012)",
+      "https://www.normaslegais.com.br/legislacao/resolucao-cfo-118-2012.htm"
+    ],
+    [
+      "Resolução CFO 196/2019 (selfies e imagens de diagnóstico e resultado)",
+      "https://website.cfo.org.br/wp-content/uploads/2019/01/Resolu%c3%a7%c3%a3o-CFO-196-2019.pdf"
+    ],
+    [
+      "Resolução CFO 271/2025 (alterações no Código de Ética)",
+      "https://www.normasbrasil.com.br/norma/resolucao-271-2025_479955.html"
+    ],
+    [
+      "Em cumprimento a decisão do Cade, CFO altera o Código de Ética (LegisMap)",
+      "https://legismap.com.br/conteudos/artigos-e-noticias/em-cumprimento-a-decisao-do-cade-cfo-realiza-alteracoes-pontuais-no-codigo-de-etica"
+    ]
+  ],
+  "related": [
+    "agenda-para-fisioterapia",
+    "agenda-online-para-psicologo",
+    "agendamento-recorrente-cliente-fixo",
+    "etiquetas-de-clientes",
+    "agenda-para-clinica-de-estetica",
+    "pesquisa-de-satisfacao-do-cliente"
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "slug": "agenda-online-para-nutricionista",
+  "title": "Agenda online para nutricionista: consulta e retorno",
+  "h1": "Agenda online para nutricionista: tempo de cada consulta, retorno em 30 dias e menos faltas",
+  "description": "Agenda online para nutricionista: quanto tempo reservar para primeira consulta e retorno, quantos pacientes cabem por dia, retornos, faltas e regras do CFN.",
+  "excerpt": "Como montar a agenda online do consultório de nutrição: tempo mínimo de cada consulta, pacientes por dia, retorno em 30 dias, reavaliação, faltas, consulta online e regras do CFN.",
+  "date": "2026-12-07",
+  "readMinutes": 9,
+  "category": "Por segmento",
+  "keywords": [
+    "agenda online para nutricionista",
+    "agenda para nutricionista",
+    "sistema de agendamento para nutricionista",
+    "tempo de consulta nutricionista",
+    "retorno nutricionista 30 dias",
+    "publicidade nutricionista CFN"
+  ],
+  "image": "/images/guias/agenda-online-para-nutricionista.jpg",
+  "imageAlt": "Nutricionista no consultório, sentada à mesa com frutas e fita métrica, conferindo a agenda online do dia no celular",
+  "audio": {
+    "src": "/audio/guias/agenda-online-para-nutricionista.mp3",
+    "duration": 745.7,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 58.59,
+        "target": "s1"
+      },
+      {
+        "t": 154.15,
+        "target": "s2"
+      },
+      {
+        "t": 230.02,
+        "target": "s3"
+      },
+      {
+        "t": 315.21,
+        "target": "s4"
+      },
+      {
+        "t": 424.6,
+        "target": "s5"
+      },
+      {
+        "t": 488.75,
+        "target": "s6"
+      },
+      {
+        "t": 590.58,
+        "target": "s7"
+      },
+      {
+        "t": 694.53,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Uma boa **agenda online para nutricionista** separa a primeira consulta do retorno, reserva o tempo real de cada uma, já com as anotações, marca o retorno antes de o paciente sair e manda um lembrete no WhatsApp na véspera. Assim o dia não atrasa, o paciente não some depois da primeira consulta e menos gente falta.",
+    "Neste guia você vê o tempo mínimo que o Conselho Federal de Nutricionistas (CFN) define para cada consulta, uma tabela para copiar, a conta de quantos pacientes cabem no dia, como marcar retorno e reavaliação, quanto as faltas custam, o que muda na consulta online e o que o CFN permite na divulgação, antes e depois do novo Código de Ética."
+  ],
+  "sections": [
+    {
+      "h2": "Quanto tempo reservar para primeira consulta, retorno e reavaliação",
+      "blocks": [
+        {
+          "p": "O CFN definiu um tempo mínimo para o atendimento em consultório na Resolução CFN 600/2018: **45 minutos para a consulta inicial e 30 minutos para o retorno**. Esse é o tempo com o paciente. Na agenda, some o que vem depois: fechar as anotações, preparar o plano e arrumar a sala."
+        },
+        {
+          "table": {
+            "head": [
+              "Tipo de consulta",
+              "Mínimo do CFN",
+              "Anotações e preparo",
+              "Cadastrar com"
+            ],
+            "rows": [
+              [
+                "Primeira consulta",
+                "45 min",
+                "15 min",
+                "60 min"
+              ],
+              [
+                "Retorno",
+                "30 min",
+                "15 min",
+                "45 min"
+              ],
+              [
+                "Reavaliação com avaliação corporal",
+                "não definido (é um retorno)",
+                "15 min",
+                "60 min"
+              ],
+              [
+                "Primeira consulta online",
+                "45 min",
+                "15 min",
+                "60 min"
+              ],
+              [
+                "Retorno online",
+                "30 min",
+                "15 min",
+                "45 min"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Os tempos de anotação e da reavaliação são exemplo. Anote os seus por duas semanas e ajuste. Todas as durações da última coluna são múltiplas de 15 minutos: assim não sobra um pedaço de 5 ou 10 minutos que ninguém consegue usar."
+        },
+        {
+          "tip": "No Mostralo, coloque o tempo de anotação dentro da duração do serviço. O campo de intervalo do serviço não segura o horário seguinte, então somar na duração é o jeito de nenhuma consulta encostar na outra. Na descrição do serviço, diga quanto tempo o paciente fica com você e o que ele deve levar."
+        }
+      ]
+    },
+    {
+      "h2": "Quantos pacientes cabem na agenda da nutricionista por dia",
+      "blocks": [
+        {
+          "p": "Exemplo: uma nutricionista que atende das 8h às 12h e das 14h às 18h tem 480 minutos de consultório por dia. Um dia possível fica assim:"
+        },
+        {
+          "ul": [
+            "Manhã: 3 primeiras consultas de 60 minutos e 1 retorno de 45 minutos, que somam 225 minutos e deixam 15 minutos de folga antes do almoço.",
+            "Tarde: 1 reavaliação de 60 minutos e 4 retornos de 45 minutos, que somam exatamente 240 minutos."
+          ]
+        },
+        {
+          "img": "/images/guias/agenda-online-para-nutricionista-2.jpg",
+          "alt": "Agenda online para nutricionista: um dia com 3 primeiras consultas e 1 retorno de manhã, 1 reavaliação e 4 retornos à tarde, 9 pacientes em 8 horas",
+          "caption": "Agenda online para nutricionista: 9 pacientes em 8 horas, com o tempo de anotação já dentro de cada consulta."
+        },
+        {
+          "p": "No total, são 465 minutos e 9 pacientes, com 15 minutos de folga para um atraso. Para os horários se encaixarem, escolha 15 minutos em **Intervalo entre horários**. Com 30 minutos, um retorno de 45 deixa um buraco de 15 minutos depois dele."
+        },
+        {
+          "p": "Quer mais primeiras consultas? Troque dois retornos de 45 minutos por uma primeira consulta de 60 e sobram 30 minutos. A conta muda conforme a sua rotina, mas fazer a conta uma vez evita a agenda que promete o que não cabe."
+        }
+      ]
+    },
+    {
+      "h2": "Retorno em 30 dias e reavaliação: como não perder o paciente",
+      "blocks": [
+        {
+          "p": "O paciente que sai da primeira consulta sem o retorno marcado tem grande chance de sumir. Cada tipo de retorno pede um jeito de marcar:"
+        },
+        {
+          "table": {
+            "head": [
+              "Retorno",
+              "Frequência de exemplo",
+              "Como marcar"
+            ],
+            "rows": [
+              [
+                "Retorno do plano",
+                "a cada 30 dias",
+                "a próxima data antes de o paciente sair, no painel"
+              ],
+              [
+                "Acompanhamento semanal",
+                "toda semana, por um período",
+                "série semanal de 2 a 12 semanas no mesmo dia e horário"
+              ],
+              [
+                "Reavaliação com avaliação corporal",
+                "a cada 3 meses",
+                "etiqueta com o mês da reavaliação e mensagem com o link"
+              ],
+              [
+                "Paciente que não voltou",
+                "não se aplica",
+                "etiqueta e uma mensagem gentil, uma vez"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "A frequência é decisão sua, de acordo com cada paciente. Para o retorno de 30 dias, marque no painel enquanto o paciente ainda está na sala: ele sai com a data e recebe a confirmação no WhatsApp. A série semanal mostra antes de salvar quais datas estão livres e quais serão puladas. Veja como ela funciona em [agendamento recorrente para cliente fixo](/guia/agendamento-recorrente-cliente-fixo)."
+        },
+        {
+          "p": "Para a reavaliação, coloque no paciente uma etiqueta como Reavaliação março. No começo de cada mês, filtre a etiqueta e mande a mensagem abaixo com o link de agendamento. O jeito de organizar está em [etiquetas de clientes](/guia/etiquetas-de-clientes)."
+        },
+        {
+          "templates": [
+            {
+              "title": "Reavaliação",
+              "text": "Oi, [nome]! Já faz 3 meses da sua última avaliação aqui no consultório. Quer marcar a reavaliação? Escolha o melhor dia e horário por este link: [link]. Qualquer dúvida, é só responder aqui."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Falta em consulta de nutrição: quanto custa e como reduzir",
+      "blocks": [
+        {
+          "p": "Exemplo: 9 pacientes por dia em 20 dias de atendimento são 180 consultas por mês. Se 1 em cada 10 falta, são 18 horários perdidos. Com um valor de exemplo de R$ 200 por consulta, o consultório deixa de receber R$ 3.600 no mês. Se as faltas caem para 1 em cada 20, voltam 9 horários, ou R$ 1.800."
+        },
+        {
+          "ol": [
+            "Ligue a confirmação: o paciente recebe o resumo do horário no WhatsApp logo depois de marcar.",
+            "Mande o lembrete 24 horas antes, e não só 2 horas. Na véspera ainda dá tempo de colocar outro paciente no horário.",
+            "Defina o limite para cancelar, por exemplo 24 horas. Até ali o paciente remarca ou cancela sozinho pelo link que recebeu.",
+            "Combine por escrito, na primeira consulta, o que acontece com quem falta sem avisar."
+          ]
+        },
+        {
+          "p": "Atenção ao texto das mensagens. O lembrete que vem pronto começa com \"Faltam poucas horas\" e traz o serviço e o valor. Se for mandar na véspera, troque o começo. E dê aos serviços nomes neutros, como Primeira consulta e Retorno: um nome como \"consulta para emagrecimento\" aparece na tela do celular para quem estiver perto."
+        },
+        {
+          "templates": [
+            {
+              "title": "Lembrete na véspera",
+              "text": "Oi, [cliente]! Lembrando da sua consulta no dia [data], às [horario], com [profissional]. Se não puder vir, remarque pelo link até 24 horas antes: [link]."
+            },
+            {
+              "title": "Confirmação de agendamento",
+              "text": "Oi, [cliente]! Sua consulta está marcada para [data], às [horario], com [profissional]. Para remarcar ou cancelar, use este link: [link]."
+            }
+          ]
+        },
+        {
+          "p": "No Mostralo, os campos entre colchetes são preenchidos sozinhos com as variáveis da mensagem, como {cliente}, {data}, {horario}, {profissional} e {link}."
+        }
+      ]
+    },
+    {
+      "h2": "Consulta online: o que muda na agenda",
+      "blocks": [
+        {
+          "p": "A consulta online segue a **Resolução CFN 760/2023**, da telenutrição. Antes do primeiro atendimento, a nutricionista explica ao paciente as possibilidades e os limites da consulta a distância e pede que ele concorde com o termo de consentimento. O atendimento acontece em lugar reservado, com sigilo das imagens e das conversas, e os honorários e a continuidade são combinados com o paciente."
+        },
+        {
+          "ul": [
+            "Crie serviços separados para Primeira consulta online e Retorno online. Assim você vê na agenda quem vem ao consultório e quem entra pela chamada.",
+            "Na descrição do serviço online, explique como o link da chamada chega e o que o paciente precisa ter em mãos.",
+            "Mande o termo de consentimento junto com a confirmação da primeira consulta online, para ele chegar assinado.",
+            "Se você atende online só em alguns dias, use os horários da nutricionista para deixar esses dias com o turno certo."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Preço na agenda e o que o CFN permite na divulgação",
+      "blocks": [
+        {
+          "p": "O Código de Ética que vale hoje é o da **Resolução CFN 599/2018**. O CFN aprovou um novo Código (Resolução CFN 856/2026), e uma resolução publicada em 24 de julho de 2026 adiou o começo dele para **23 de janeiro de 2027**. O que muda para a agenda e a divulgação:"
+        },
+        {
+          "table": {
+            "head": [
+              "Na divulgação",
+              "Até 22/01/2027 (Res. 599/2018)",
+              "A partir de 23/01/2027 (Res. 856/2026)"
+            ],
+            "rows": [
+              [
+                "Valor da consulta",
+                "não pode ser usado como publicidade (art. 57)",
+                "pode, sem termos que iludam e com a sua identificação (art. 68)"
+              ],
+              [
+                "Promoção e sorteio de consulta",
+                "não (art. 57)",
+                "não (art. 68)"
+              ],
+              [
+                "Antes e depois de paciente, mesmo autorizado",
+                "não (art. 58)",
+                "não, nem composição corporal, exames ou gráficos (art. 69)"
+              ],
+              [
+                "Garantia de resultado",
+                "não (art. 56)",
+                "não (art. 69)"
+              ],
+              [
+                "Imagem de IA que simule resultado",
+                "nenhuma regra própria",
+                "não (arts. 38 e 69)"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Um cuidado com a página de agendamento: ela mostra o valor de cada serviço cadastrado. Até 22 de janeiro de 2027, mande o link na conversa com quem já pediu horário e não use a página em post, bio ou anúncio. Com o novo Código em vigor, a divulgação do valor passa a ser permitida, desde que sem promoção e com o seu nome e o número do CRN."
+        },
+        {
+          "tip": "Este guia é informativo e não substitui a leitura do Código de Ética, a orientação do seu CRN e do CFN nem a de um advogado. O texto do novo Código ainda pode ser ajustado até entrar em vigor: confira a versão atual antes de divulgar."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar a agenda online da nutricionista no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Cadastre cada nutricionista com os horários de cada dia da semana, o intervalo do almoço, as folgas e as férias. No campo Especialidade, coloque a área de atuação e o número do CRN.",
+            "Crie os serviços com nomes neutros (Primeira consulta, Retorno, Reavaliação, e as versões online), a duração já somando as anotações e a descrição com o que o paciente deve saber.",
+            "Ligue cada serviço só a quem faz. Numa clínica com duas ou mais nutricionistas, o paciente escolhe a profissional ou, se você ativar, qualquer uma que esteja livre.",
+            "Em Regras, escolha 15 minutos em Intervalo entre horários. Em Automação, defina o limite para cancelar e remarcar.",
+            "Em Comunicação, ligue a confirmação e o lembrete, escolha 24 horas antes e ajuste os textos com os modelos acima.",
+            "Crie as etiquetas de retorno e reavaliação e use o painel para marcar o retorno antes de o paciente sair."
+          ]
+        },
+        {
+          "p": "Dados de saúde ficam fora da agenda. Anamnese, exames, medidas e o plano alimentar vão no prontuário. O campo de observações do agendamento é para recado prático, como \"chega depois do trabalho\", e as etiquetas nunca levam o nome de uma doença."
+        },
+        {
+          "p": "Se você prefere que o paciente marque dentro da própria conversa do WhatsApp e do Direct do Instagram, com uma IA respondendo, veja o guia de [agenda para nutricionista pelo WhatsApp](https://siva.ia.br/guia/agenda-para-nutricionista). Para outras agendas da área da saúde, leia [agenda para dentista](/guia/agenda-para-dentista) e [agenda para fisioterapia](/guia/agenda-para-fisioterapia), ou veja todos os artigos de [agendamento](/conteudos/categoria/agendamento)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: a agenda online do consultório de nutrição com o tempo certo de cada consulta",
+    "p": [
+      "Com o Mostralo, cada nutricionista tem a própria agenda, primeira consulta e retorno ocupam o tempo que precisam e o paciente recebe a confirmação e o lembrete no WhatsApp. Quem precisa remarcar faz isso pelo link, dentro do prazo que você definiu. A gente deixa tudo pronto para você. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Agenda por nutricionista, com horários, folgas e bloqueios",
+      "Duração por tipo de consulta, presencial ou online",
+      "Retorno marcado no painel e série semanal para acompanhamento",
+      "Confirmação, lembrete no WhatsApp e remarcação pelo link"
+    ]
+  },
+  "faq": [
+    [
+      "Quanto tempo dura uma consulta com nutricionista?",
+      "A Resolução CFN 600/2018 define um mínimo de 45 minutos para a consulta inicial e de 30 minutos para o retorno em consultório. Na agenda, some o tempo de anotações: por exemplo, 60 minutos para a primeira consulta e 45 para o retorno."
+    ],
+    [
+      "Quantos pacientes uma nutricionista atende por dia?",
+      "Com 8 horas de consultório, uma mistura de 3 primeiras consultas, 1 reavaliação e 5 retornos cabe em 465 minutos: 9 pacientes, com 15 minutos de folga."
+    ],
+    [
+      "Quando marcar o retorno do paciente de nutrição?",
+      "Antes de ele sair da primeira consulta. O retorno de 30 dias marcado na hora, com confirmação e lembrete no WhatsApp, faz menos paciente sumir. Para reavaliações mais espaçadas, use uma etiqueta com o mês e mande o link de agendamento."
+    ],
+    [
+      "A nutricionista pode divulgar o preço da consulta?",
+      "Até 22 de janeiro de 2027 vale a Resolução CFN 599/2018, que proíbe usar o valor dos honorários como publicidade. O novo Código (Resolução CFN 856/2026), previsto para 23 de janeiro de 2027, permite divulgar valores sem termos enganosos e com identificação, mas continua proibindo promoção e sorteio."
+    ],
+    [
+      "Nutricionista pode postar antes e depois?",
+      "Não. O Código atual proíbe divulgar imagem corporal atribuindo resultado, mesmo com autorização por escrito, e o novo Código proíbe também mostrar composição corporal, exames e gráficos de pacientes fora do contexto científico."
+    ]
+  ],
+  "sources": [
+    [
+      "Código de Ética e de Conduta do Nutricionista (Resolução CFN 599/2018)",
+      "https://cfn.org.br/wp-content/uploads/resolucoes/Res_599_2018.html"
+    ],
+    [
+      "Resolução CFN 600/2018 (parâmetros e tempo mínimo de consulta)",
+      "https://cfn.org.br/wp-content/uploads/resolucoes/Res_600_2018.htm"
+    ],
+    [
+      "Resolução CFN 856/2026 (novo Código de Ética e de Conduta)",
+      "https://www.legisweb.com.br/legislacao/?id=494878"
+    ],
+    [
+      "Resolução do CFN que adia o novo Código para 23/01/2027 (DOU de 24/07/2026)",
+      "https://www.legisweb.com.br/legislacao/?id=498532"
+    ],
+    [
+      "CFN atualiza regras de telenutrição (Machado Meyer)",
+      "https://www.machadomeyer.com.br/pt/inteligencia-juridica/publicacoes-ij/life-sciences-e-saude/cfn-atualiza-regras-de-telenutricao"
+    ]
+  ],
+  "related": [
+    "agenda-para-dentista",
+    "agenda-para-fisioterapia",
+    "agenda-online-para-psicologo",
+    "agendamento-recorrente-cliente-fixo",
+    "etiquetas-de-clientes",
+    "agenda-para-estudio-de-pilates"
+  ]
+}

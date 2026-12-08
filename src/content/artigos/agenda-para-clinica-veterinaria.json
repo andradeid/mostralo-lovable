@@ -1,0 +1,397 @@
+{
+  "slug": "agenda-para-clinica-veterinaria",
+  "title": "Agenda para clínica veterinária: consulta e vacina",
+  "h1": "Agenda para clínica veterinária: consulta, vacina e retorno por veterinário, sem atraso e com menos faltas",
+  "description": "Agenda para clínica veterinária: tempo de consulta e vacina, quantos atendimentos cabem por veterinário, doses do filhote, urgência, faltas e regras do CFMV.",
+  "excerpt": "Como montar a agenda da clínica veterinária: agenda por veterinário, tempo de consulta, vacina e retorno, doses do filhote, urgência, cirurgia, faltas e o que o CFMV permite divulgar.",
+  "date": "2026-12-08",
+  "readMinutes": 9,
+  "category": "Por segmento",
+  "keywords": [
+    "agenda para clínica veterinária",
+    "agendamento online veterinário",
+    "sistema de agendamento para clínica veterinária",
+    "agenda de vacina pet",
+    "lembrete de vacina para tutor",
+    "publicidade veterinária CFMV"
+  ],
+  "image": "/images/guias/agenda-para-clinica-veterinaria.jpg",
+  "imageAlt": "Veterinária de uniforme verde no consultório, ao lado de um cachorro sentado na mesa de atendimento, conferindo a agenda da clínica veterinária no celular",
+  "audio": {
+    "src": "/audio/guias/agenda-para-clinica-veterinaria.mp3",
+    "duration": 779.8,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 65.67,
+        "target": "s1"
+      },
+      {
+        "t": 181.27,
+        "target": "s2"
+      },
+      {
+        "t": 264.18,
+        "target": "s3"
+      },
+      {
+        "t": 328.38,
+        "target": "s4"
+      },
+      {
+        "t": 422.61,
+        "target": "s5"
+      },
+      {
+        "t": 520.44,
+        "target": "s6"
+      },
+      {
+        "t": 611.4,
+        "target": "s7"
+      },
+      {
+        "t": 725.23,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Uma boa **agenda para clínica veterinária** separa a agenda de cada veterinário, dá a consulta, a vacina e o retorno o tempo real de cada um, deixa um espaço livre para a urgência, marca a próxima dose antes de o tutor sair e manda um lembrete no WhatsApp na véspera. Assim o dia não atrasa, o filhote não perde a dose e menos tutores faltam.",
+    "Neste guia você vê uma tabela de tempos por tipo de atendimento, a conta de quantos atendimentos cabem no dia de um veterinário, como organizar as doses do filhote e o reforço, o que fazer com dois pets do mesmo tutor, com a urgência e com a cirurgia, quanto custa a falta e o que a Resolução CFMV 1.649/2025 permite divulgar. No fim, o passo a passo para montar tudo no Mostralo."
+  ],
+  "sections": [
+    {
+      "h2": "Como dividir a agenda da clínica veterinária por veterinário e por atendimento",
+      "blocks": [
+        {
+          "p": "Os serviços veterinários movimentaram R$ 8,18 bilhões em 2025, alta de 6,7%, enquanto o setor pet inteiro cresceu 3,45%, abaixo da inflação, segundo a Abempet. Clínicas e hospitais ficaram com 17,5% do faturamento do setor. Mais procura com a mesma equipe significa agenda cheia, e agenda cheia sem método vira sala de espera lotada."
+        },
+        {
+          "p": "O primeiro passo é ter **uma agenda por veterinário**, e não uma agenda única da clínica. Cada um tem os próprios horários, folgas e serviços. O segundo é cadastrar cada tipo de atendimento com o tempo que ele ocupa de verdade, contando o atendimento, as anotações e a limpeza da mesa."
+        },
+        {
+          "table": {
+            "head": [
+              "Atendimento",
+              "Tempo com o pet",
+              "Anotações e limpeza",
+              "Cadastrar com"
+            ],
+            "rows": [
+              [
+                "Consulta clínica",
+                "30 min",
+                "15 min",
+                "45 min"
+              ],
+              [
+                "Retorno",
+                "20 min",
+                "10 min",
+                "30 min"
+              ],
+              [
+                "Vacina com avaliação",
+                "20 min",
+                "10 min",
+                "30 min"
+              ],
+              [
+                "Consulta com especialista",
+                "45 min",
+                "15 min",
+                "60 min"
+              ],
+              [
+                "Cirurgia",
+                "depende do caso",
+                "não",
+                "fora da página: bloqueio na agenda"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Os tempos são exemplo. Anote os seus por duas semanas e ajuste. Todas as durações são múltiplas de 15 minutos: assim não sobra um pedaço de 5 ou 10 minutos que ninguém consegue usar. A consulta com especialista, como dermatologia ou cardiologia, fica ligada só ao veterinário que faz. Consulta clínica, retorno e vacina podem ficar com todos."
+        },
+        {
+          "tip": "No Mostralo, coloque a limpeza e as anotações dentro da duração do serviço. O campo de intervalo do serviço não segura o horário seguinte, então somar na duração é o jeito de nenhum atendimento encostar no outro."
+        }
+      ]
+    },
+    {
+      "h2": "Quantos atendimentos cabem no dia de um veterinário",
+      "blocks": [
+        {
+          "p": "Exemplo: um veterinário que atende das 8h às 12h e das 14h às 18h tem 480 minutos de clínica por dia. Desses, 60 ficam fora da agenda para urgência: a agenda dele no sistema vai das 8h às 11h30 e das 14h às 17h30. Um dia possível fica assim:"
+        },
+        {
+          "ul": [
+            "Manhã, das 8h às 11h30: 2 consultas de 45 minutos, 3 vacinas de 30 e 1 retorno de 30, que somam exatamente 210 minutos.",
+            "Tarde, das 14h às 17h30: 4 consultas de 45 minutos e 1 retorno de 30, que também somam 210 minutos.",
+            "Das 11h30 às 12h e das 17h30 às 18h: encaixe de urgência, fora da agenda."
+          ]
+        },
+        {
+          "img": "/images/guias/agenda-para-clinica-veterinaria-2.jpg",
+          "alt": "Agenda para clínica veterinária: dia de um veterinário com 6 consultas, 3 vacinas e 2 retornos em 420 minutos e 60 minutos livres para urgência",
+          "caption": "Agenda para clínica veterinária: 11 atendimentos marcados e 1 hora por dia livre para urgência."
+        },
+        {
+          "p": "No total, são 11 atendimentos em 420 minutos e 1 hora livre para o pet que chega passando mal. Para os horários se encaixarem, escolha 15 minutos em **Intervalo entre horários**. Com 30 minutos, cada consulta de 45 deixa um buraco de 15 minutos depois dela."
+        },
+        {
+          "p": "Se a clínica tem dois veterinários, a conta dobra, e a urgência pode ficar com um só por turno: um fica com a agenda cheia e o outro guarda a meia hora livre. Em dia sem urgência, esse tempo serve para ligar para os tutores de retorno ou fechar os prontuários."
+        }
+      ]
+    },
+    {
+      "h2": "Vacina do filhote, reforço e retorno: como não deixar a dose atrasar",
+      "blocks": [
+        {
+          "p": "As diretrizes de vacinação da WSAVA, a associação mundial de veterinários de pequenos animais, recomendam começar as vacinas essenciais de cães e gatos entre 6 e 8 semanas de vida e repetir **a cada 2 a 4 semanas até 16 semanas ou mais**, com um reforço por volta dos 6 meses. O calendário de cada pet é decisão do veterinário. Para a agenda, o que importa é que cada tipo de volta pede um jeito de marcar:"
+        },
+        {
+          "table": {
+            "head": [
+              "Volta",
+              "Frequência de exemplo",
+              "Como marcar"
+            ],
+            "rows": [
+              [
+                "Próxima dose do filhote",
+                "a cada 3 semanas",
+                "no painel, antes de o tutor sair"
+              ],
+              [
+                "Retorno de consulta",
+                "7 a 15 dias",
+                "no painel, antes de o tutor sair"
+              ],
+              [
+                "Curativo ou tratamento semanal",
+                "toda semana, por um período",
+                "série semanal de 2 a 12 semanas"
+              ],
+              [
+                "Reforço periódico",
+                "conforme o calendário do pet",
+                "etiqueta com o mês e mensagem com o link"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "A série semanal repete o mesmo dia e horário toda semana. Ela serve para curativo e tratamento, não para as doses do filhote, que têm intervalo maior. Para essas, marque a próxima data no painel enquanto o tutor ainda está no balcão: ele sai com o dia marcado e recebe a confirmação no WhatsApp."
+        },
+        {
+          "p": "Para o reforço, coloque no tutor uma etiqueta como Vacina março. No começo de cada mês, filtre a etiqueta e mande a mensagem abaixo com o link de agendamento. O jeito de organizar está em [etiquetas de clientes](/guia/etiquetas-de-clientes)."
+        },
+        {
+          "templates": [
+            {
+              "title": "Aviso de reforço",
+              "text": "Oi, [nome]! Pelo calendário que combinamos, está chegando a hora do reforço da vacina do [pet]. Escolha o melhor dia e horário por este link: [link]. Qualquer dúvida, é só responder aqui."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Dois pets do mesmo tutor, urgência e cirurgia: o que fazer na agenda",
+      "blocks": [
+        {
+          "p": "Três situações bagunçam a agenda da clínica veterinária. Cada uma tem uma saída simples:"
+        },
+        {
+          "ul": [
+            "**Dois pets no mesmo dia.** Cada agendamento é um atendimento. Marque dois horários seguidos com o mesmo veterinário, um para cada pet, e peça ao tutor o nome, a espécie e a idade de cada um no campo de observações.",
+            "**Urgência.** Urgência não espera o horário livre. Diga na descrição da página de agendamento que, em caso de urgência, o tutor deve ligar ou vir direto. A meia hora fora da agenda de cada turno é para esse pet.",
+            "**Cirurgia.** Não cadastre a cirurgia como serviço da página. Marque a consulta de avaliação pela agenda e, depois de combinar a cirurgia com o tutor, bloqueie o horário na agenda do veterinário, com o motivo. Assim ninguém marca consulta por cima."
+          ]
+        },
+        {
+          "p": "A cirurgia fora da página também tem um motivo de regra: a página de agendamento mostra o valor de cada serviço, e a Resolução CFMV 1.649/2025 proíbe divulgar valor de cirurgia ou de procedimento que depende de avaliação prévia. Mais detalhes na seção sobre o CFMV, abaixo."
+        },
+        {
+          "p": "Se a clínica também faz banho e tosa, os tempos e o leva e traz estão no guia de [agenda para banho e tosa](/guia/agenda-para-banho-e-tosa). Os dois serviços podem ficar no mesmo link, cada um com os próprios profissionais."
+        }
+      ]
+    },
+    {
+      "h2": "Falta na clínica veterinária: quanto custa e como reduzir",
+      "blocks": [
+        {
+          "p": "Exemplo: 11 atendimentos por dia em 22 dias são 242 por mês. Se 1 em cada 10 tutores falta, são cerca de 24 horários perdidos. Com um valor de exemplo de R$ 150 por atendimento, a clínica deixa de receber R$ 3.600 no mês, só com um veterinário. Se as faltas caem para 1 em cada 20, são 12 horários perdidos e R$ 1.800 voltam para o caixa."
+        },
+        {
+          "ol": [
+            "Ligue a confirmação: o tutor recebe o resumo do horário no WhatsApp logo depois de marcar.",
+            "Mande o lembrete 24 horas antes, e não só 2 horas. Na véspera ainda dá tempo de colocar outro pet no horário.",
+            "Defina o limite para cancelar e remarcar, por exemplo 24 horas antes. Dentro desse prazo, o tutor remarca sozinho pelo link.",
+            "Use a meia hora de urgência para ligar para quem faltou e remarcar no mesmo dia."
+          ]
+        },
+        {
+          "p": "O lembrete que vem pronto no Mostralo começa com \"Faltam poucas horas\". Se for mandar na véspera, troque o começo pelo modelo abaixo."
+        },
+        {
+          "templates": [
+            {
+              "title": "Lembrete na véspera",
+              "text": "Oi, [cliente]! Lembrando do atendimento do seu pet no dia [data], às [horario], com [profissional]. Se não puder vir, remarque pelo link até 24 horas antes: [link]."
+            },
+            {
+              "title": "Confirmação de agendamento",
+              "text": "Oi, [cliente]! Seu horário está marcado: [servico] no dia [data], às [horario], com [profissional]. Endereço: [localizacao]. Se precisar remarcar, use este link: [link]."
+            }
+          ]
+        },
+        {
+          "p": "No Mostralo, os campos entre colchetes são preenchidos sozinhos com as variáveis da mensagem, como {cliente}, {data}, {horario}, {profissional} e {link}. Se muitos tutores perguntam preço, vacina e horário pelo WhatsApp antes de marcar, veja o guia de [WhatsApp para pet shop e clínica veterinária](https://siva.ia.br/guia/whatsapp-para-pet-shop)."
+        }
+      ]
+    },
+    {
+      "h2": "O que o CFMV permite divulgar: preço, responsável técnico e fotos",
+      "blocks": [
+        {
+          "p": "A publicidade na medicina veterinária segue a **Resolução CFMV 1.649/2025** e o Manual de Publicidade do CFMV. O que importa para a agenda e para o link de agendamento:"
+        },
+        {
+          "table": {
+            "head": [
+              "Na divulgação",
+              "Pode?",
+              "Onde está"
+            ],
+            "rows": [
+              [
+                "Nome e número no CRMV do responsável técnico",
+                "obrigatório em toda publicidade da clínica; no perfil da rede social, basta na página principal",
+                "Resolução 1.649/2025 e Manual"
+              ],
+              [
+                "Valor de consulta, vacina e exame",
+                "pode, sem sorteio, brinde, valor promocional ou grátis",
+                "Manual de Publicidade"
+              ],
+              [
+                "Valor de cirurgia ou de procedimento que depende de avaliação",
+                "não",
+                "art. 6º, inciso V"
+              ],
+              [
+                "Consulta grátis para atrair cliente",
+                "não",
+                "Manual de Publicidade"
+              ],
+              [
+                "Promessa de resultado",
+                "não",
+                "art. 6º, inciso III"
+              ],
+              [
+                "Foto do paciente",
+                "pode, com consentimento do tutor",
+                "art. 8º"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Na prática: consulta, retorno e vacina podem ficar na página de agendamento com o valor, porque ela mostra o preço de cada serviço. Cirurgia e procedimentos que dependem de avaliação ficam fora, como na seção anterior. E nada de nomes como Vacina em promoção ou Consulta grátis nos serviços."
+        },
+        {
+          "tip": "Este guia é informativo e não substitui a leitura da resolução, a orientação do seu CRMV nem a de um advogado. Confira a versão atual das regras antes de divulgar."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar a agenda da clínica veterinária no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Cadastre cada veterinário com os horários de cada dia da semana, o intervalo do almoço, as folgas e as férias. Termine a agenda de cada turno meia hora antes para deixar o encaixe de urgência. No campo Especialidade, coloque a área e o número do CRMV.",
+            "Crie os serviços com a duração que já inclui anotações e limpeza: Consulta clínica, Retorno, Vacina e Consulta com especialista. Na descrição, diga o que o tutor deve trazer, como a carteira de vacinação.",
+            "Ligue cada serviço a quem faz. Especialidade fica só com o especialista. Para consulta e vacina, ligue Permitir qualquer profissional, em Configurações, Automação: o tutor fica com o primeiro horário livre.",
+            "Em Regras, escolha 15 minutos em Intervalo entre horários.",
+            "Em Comunicação, ligue a confirmação e o lembrete 24 horas antes, com o texto da véspera.",
+            "Em Automação, defina o limite para cancelar e remarcar, por exemplo 24 horas.",
+            "Na descrição da página, escreva o que fazer em caso de urgência e peça o nome do pet nas observações.",
+            "Coloque o link de agendamento no WhatsApp da clínica e use as etiquetas para os reforços."
+          ]
+        },
+        {
+          "p": "Dados de saúde do pet ficam no prontuário, não na agenda. O campo de observações é para recado prático, como o nome do pet ou \"chega depois do trabalho\". Para ver outras agendas de saúde, veja a [agenda para dentista](/guia/agenda-para-dentista), a [agenda online para nutricionista](/guia/agenda-online-para-nutricionista) e a categoria [Por segmento](/conteudos/categoria/por-segmento). Se a clínica também vende ração e acessórios, a página de [pet shop](/nicho-pet-shop) mostra a loja online no mesmo link."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: a agenda da clínica veterinária com a agenda de cada veterinário e lembrete no WhatsApp",
+    "p": [
+      "Com o Mostralo, cada veterinário tem a própria agenda, consulta, vacina e retorno ocupam o tempo que precisam e o tutor recebe a confirmação e o lembrete no WhatsApp. Quem precisa remarcar faz isso pelo link, dentro do prazo que você definiu. A gente deixa tudo pronto para você. [Começar no Mostralo](/signup)."
+    ],
+    "bullets": [
+      "Agenda por veterinário, com horários, folgas, férias e bloqueio para cirurgia",
+      "Serviço ligado a quem faz e opção de qualquer veterinário livre",
+      "Confirmação e lembrete no WhatsApp, com o texto que você quiser",
+      "Link de agendamento para o tutor marcar, remarcar e cancelar sozinho"
+    ]
+  },
+  "faq": [
+    [
+      "Quanto tempo reservar para uma consulta veterinária na agenda?",
+      "Depende da clínica. Um exemplo é 45 minutos para a consulta clínica, 30 para retorno e vacina e 60 para especialista, já contando anotações e limpeza. Anote os seus tempos por duas semanas e ajuste."
+    ],
+    [
+      "Quantos atendimentos um veterinário faz por dia?",
+      "Com 8 horas de clínica e 1 hora livre para urgência, um exemplo é 6 consultas, 3 vacinas e 2 retornos, 11 atendimentos no dia. A conta muda com os seus tempos."
+    ],
+    [
+      "Como lembrar o tutor da próxima vacina?",
+      "Marque a próxima dose do filhote no painel antes de o tutor sair, com lembrete no WhatsApp na véspera. Para o reforço, use uma etiqueta com o mês e mande a mensagem com o link de agendamento."
+    ],
+    [
+      "A clínica veterinária pode divulgar o preço da consulta?",
+      "Pelo Manual de Publicidade do CFMV, pode divulgar valor de consulta, vacina e exame, sem sorteio, brinde, valor promocional ou grátis. Valor de cirurgia ou de procedimento que depende de avaliação não pode, pela Resolução CFMV 1.649/2025."
+    ],
+    [
+      "Como encaixar urgência na agenda da clínica veterinária?",
+      "Deixe meia hora por turno fora da agenda de cada veterinário e diga na página de agendamento que, em caso de urgência, o tutor deve ligar ou vir direto."
+    ]
+  ],
+  "sources": [
+    [
+      "Resolução CFMV 1.649/2025 (publicidade na medicina veterinária)",
+      "https://www.normasbrasil.com.br/norma/resolucao-1649-2025_479765.html"
+    ],
+    [
+      "Manual de Publicidade na Medicina Veterinária e na Zootecnia (CFMV)",
+      "https://www.cfmv.gov.br/wp-content/uploads/2026/02/Manual-de-Publicidade-reduzido.pdf"
+    ],
+    [
+      "Diretrizes de vacinação de cães e gatos da WSAVA (2024, em português)",
+      "https://wsava.org/wp-content/uploads/2024/07/WSAVA-VC-Guidelines-2024-Portuguese.pdf"
+    ],
+    [
+      "Mercado pet retrai pela primeira vez em seis anos (Diário do Comércio, 20/03/2026)",
+      "https://diariodocomercio.com.br/negocios/mercado-pet-retrai-pela-primeira-vez-em-seis-anos/"
+    ]
+  ],
+  "related": [
+    "agenda-para-banho-e-tosa",
+    "agenda-para-dentista",
+    "agenda-online-para-nutricionista",
+    "agendamento-recorrente-cliente-fixo",
+    "etiquetas-de-clientes",
+    "natal-no-pet-shop"
+  ]
+}

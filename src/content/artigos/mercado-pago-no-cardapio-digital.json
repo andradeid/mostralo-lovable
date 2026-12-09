@@ -1,0 +1,341 @@
+{
+  "slug": "mercado-pago-no-cardapio-digital",
+  "title": "Mercado Pago no cardápio digital: Pix e cartão no pedido",
+  "h1": "Mercado Pago no cardápio digital: receba Pix e cartão antes de o pedido ir para a cozinha",
+  "description": "Mercado Pago no cardápio digital e na loja virtual: como o pedido pago entra sozinho, quanto custa a taxa, como ligar, pedido não pago e estorno.",
+  "excerpt": "Com o Mercado Pago ligado no cardápio digital, o cliente paga com Pix ou cartão na hora do pedido e o pedido só entra na cozinha depois de aprovado. Veja como funciona, quanto custa e como ligar.",
+  "date": "2026-12-09",
+  "readMinutes": 8,
+  "category": "Delivery e pedidos",
+  "keywords": [
+    "mercado pago no cardápio digital",
+    "pagamento online no delivery",
+    "pix e cartão no cardápio digital",
+    "receber pagamento online na loja virtual",
+    "taxa do mercado pago para delivery",
+    "credenciais do mercado pago"
+  ],
+  "image": "/images/guias/mercado-pago-no-cardapio-digital.jpg",
+  "imageAlt": "Dono de lanchonete no balcão conferindo no celular um pedido pago pelo Mercado Pago no cardápio digital, com sacolas de delivery prontas",
+  "audio": {
+    "src": "/audio/guias/mercado-pago-no-cardapio-digital.mp3",
+    "duration": 628.6,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 43.99,
+        "target": "s1"
+      },
+      {
+        "t": 148.38,
+        "target": "s2"
+      },
+      {
+        "t": 225.41,
+        "target": "s3"
+      },
+      {
+        "t": 354.11,
+        "target": "s4"
+      },
+      {
+        "t": 443.26,
+        "target": "s5"
+      },
+      {
+        "t": 522.09,
+        "target": "s6"
+      },
+      {
+        "t": 580.32,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Ligar o Mercado Pago no cardápio digital faz o cliente pagar com Pix ou cartão de crédito na hora do pedido, na conta Mercado Pago da sua loja. O pedido só entra na fila da cozinha depois que o pagamento é aprovado, já marcado como pago, sem você conferir comprovante nem levar maquininha na entrega.",
+    "Neste guia você vê quando vale a pena receber online, como o pedido pago anda no Mostralo, quanto o Mercado Pago cobra num pedido de exemplo, o passo a passo para ligar e o que fazer com pedido não pago, cancelamento e estorno."
+  ],
+  "sections": [
+    {
+      "h2": "Por que receber online no cardápio digital",
+      "blocks": [
+        {
+          "p": "O cliente já paga quase tudo pelo celular. Segundo o Banco Central, o Pix tinha 154 milhões de usuários pessoa física em outubro de 2026, e os pagamentos de pessoas para empresas eram 45% das transações. Em 4 de dezembro de 2026, o Pix bateu o recorde de 330,5 milhões de transações num dia só."
+        },
+        {
+          "p": "O problema é o Pix manual: o cliente manda o comprovante, alguém abre o app do banco, procura o valor e só então libera o pedido. No horário de pico isso vira fila, e comprovante não é dinheiro na conta (veja [como conferir comprovante de Pix no WhatsApp](https://siva.ia.br/guia/comprovante-de-pix-no-whatsapp)). Com pagamento online, quem confere é o próprio Mercado Pago."
+        },
+        {
+          "table": {
+            "head": [
+              "Forma no checkout",
+              "Quem confere",
+              "Pedido entra na cozinha",
+              "Custo"
+            ],
+            "rows": [
+              [
+                "Pagar na entrega ou na retirada",
+                "o entregador ou o caixa",
+                "na hora, ainda sem pagar",
+                "o da maquininha, se for cartão"
+              ],
+              [
+                "Pix na chave da loja",
+                "você, no extrato do banco",
+                "na hora, ainda sem conferir",
+                "nenhum"
+              ],
+              [
+                "Pix online (conta EFI)",
+                "o sistema, sozinho",
+                "na hora, com QR Code de 5 minutos",
+                "taxa por pagamento"
+              ],
+              [
+                "Mercado Pago da loja",
+                "o Mercado Pago, sozinho",
+                "só depois de aprovado",
+                "taxa do Mercado Pago"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Não precisa escolher uma só. Dá para deixar o Mercado Pago ao lado de dinheiro e cartão na entrega, e o cliente decide. Vale mais para quem tem pedido à noite, encomenda com data marcada, [loja virtual de roupas](/guia/loja-virtual-de-roupas) ou entrega longe, onde voltar com o pedido sem pagamento sai caro."
+        }
+      ]
+    },
+    {
+      "h2": "Como funciona o pedido pago pelo Mercado Pago no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "No checkout, em **Pagar online**, o cliente escolhe **Pix ou cartão de crédito** (pague agora pelo Mercado Pago).",
+            "Ele vai para a página de pagamento do Mercado Pago com o valor total do pedido, já com a entrega. O valor vem do pedido gravado no servidor, então ninguém consegue mudar o preço no caminho.",
+            "Enquanto não paga, o pedido fica como **Aguardando pagamento**: aparece no painel, mas não entra na coluna Entrada do quadro de pedidos, e a cozinha não começa nada.",
+            "Quando o Mercado Pago aprova, o pedido entra sozinho em **Entrada**, marcado como pago e com a forma usada (Pix ou cartão). O cliente volta para a loja e vê o aviso de pagamento aprovado.",
+            "Se o cliente fechou a página sem pagar, em **Meus pedidos** aparece o botão **Pagar agora**. O link de pagamento vale por 24 horas."
+          ]
+        },
+        {
+          "img": "/images/guias/mercado-pago-no-cardapio-digital-2.jpg",
+          "alt": "Fluxo do Mercado Pago no cardápio digital: cliente escolhe Pix ou cartão, paga no Mercado Pago, pedido aguardando pagamento e depois entrada já pago",
+          "caption": "Mercado Pago no cardápio digital: o pedido só vai para a cozinha depois de pago."
+        },
+        {
+          "p": "Boleto fica de fora de propósito: ele leva dias para compensar, e pedido de comida não espera. Na fatura do cartão, aparece o nome da sua loja. O dinheiro cai na conta Mercado Pago da loja, no prazo que você escolheu lá."
+        }
+      ]
+    },
+    {
+      "h2": "Quanto custa a taxa do Mercado Pago no pedido",
+      "blocks": [
+        {
+          "p": "O Mostralo não cobra comissão por pedido e não fica com parte do pagamento: a única taxa é a do Mercado Pago, descontada na sua conta. Em setembro de 2026, a tabela divulgada para venda por link de pagamento era Pix 0,99% e cartão de crédito 4,98% para receber na hora, 4,48% em 14 dias e 3,99% em 30 dias. Contas novas podem ter outros prazos, e a sua tabela pode ser diferente: confira no app do Mercado Pago antes de fazer a conta."
+        },
+        {
+          "p": "Exemplo: um pedido de R$ 80,00, com a entrega."
+        },
+        {
+          "table": {
+            "head": [
+              "Forma",
+              "Taxa",
+              "Desconto",
+              "Você recebe"
+            ],
+            "rows": [
+              [
+                "Pix",
+                "0,99%",
+                "R$ 0,79",
+                "R$ 79,21"
+              ],
+              [
+                "Cartão, recebe na hora",
+                "4,98%",
+                "R$ 3,98",
+                "R$ 76,02"
+              ],
+              [
+                "Cartão, recebe em 14 dias",
+                "4,48%",
+                "R$ 3,58",
+                "R$ 76,42"
+              ],
+              [
+                "Cartão, recebe em 30 dias",
+                "3,99%",
+                "R$ 3,19",
+                "R$ 76,81"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "No mês, com 300 pedidos pagos online, metade no Pix e metade no cartão em 30 dias, a conta fica em 150 vezes R$ 0,79 mais 150 vezes R$ 3,19, ou seja, R$ 118,50 mais R$ 478,50: R$ 597,00 de taxa. Ponha esse valor no cálculo da [margem de lucro](/guia/como-calcular-margem-de-lucro) e compare com o que você pagaria em comissão de aplicativo no [delivery próprio sem comissão](/guia/delivery-proprio-sem-comissao)."
+        },
+        {
+          "tip": "A Lei 13.455/2017 permite preço diferente conforme a forma de pagamento, desde que o desconto fique visível para o cliente. No Mostralo o preço do produto é o mesmo em qualquer forma, então a taxa entra no preço de todos. Este guia é informativo e não substitui o seu contador."
+        }
+      ]
+    },
+    {
+      "h2": "Passo a passo para ligar o Mercado Pago no cardápio digital",
+      "blocks": [
+        {
+          "ol": [
+            "Tenha uma conta Mercado Pago no nome do negócio (com CNPJ, se tiver).",
+            "No portal de desenvolvedores do Mercado Pago, entre em **Suas integrações** e crie uma aplicação de pagamentos online com Checkout Pro.",
+            "Em **Credenciais de produção**, ative as credenciais: informe o setor e, no campo do site, o link da sua loja no Mostralo.",
+            "Copie a **Public Key** e o **Access Token** de produção.",
+            "No Mostralo, abra **Configurações da loja**, aba **Pagamento**, cartão **Mercado Pago**. Escolha o ambiente **Produção**, cole as duas chaves e clique em **Validar e Salvar Credenciais**.",
+            "Use **Testar Pagamento (R$ 0,01)**: o sistema gera um Pix de um centavo para você pagar e ver o dinheiro chegar na conta.",
+            "Faça um pedido de verdade no seu cardápio, com um produto barato, escolha Pix ou cartão e confira se ele entra em Entrada já pago."
+          ]
+        },
+        {
+          "p": "As chaves ficam guardadas no servidor e não aparecem para o cliente. Se trocar de conta Mercado Pago, use **Atualizar credenciais**; para desligar, **Remover**. A mesma configuração vale para o cardápio digital e para a loja virtual. Se quiser ajuda, a gente deixa tudo pronto para você."
+        }
+      ]
+    },
+    {
+      "h2": "Pedido não pago, cancelamento e estorno",
+      "blocks": [
+        {
+          "p": "Pedido que fica em Aguardando pagamento não é cancelado sozinho. Ele não atrapalha a cozinha, mas fica no painel, e numa loja com grade de cor e tamanho a peça fica separada para aquele pedido. Combine uma rotina simples:"
+        },
+        {
+          "ul": [
+            "Olhe os pedidos aguardando duas vezes por turno (no painel, o bloco Agora mostra quantos estão aguardando).",
+            "Passados 30 minutos em delivery, ou um dia em encomenda, mande a mensagem de lembrete abaixo.",
+            "Sem resposta, cancele o pedido no Mostralo. O estoque da grade volta na hora."
+          ]
+        },
+        {
+          "p": "Estorno é outra coisa: o pedido já foi pago e você precisa devolver. Quem devolve o dinheiro é o Mercado Pago, pela sua conta, até 180 dias depois da aprovação, e é preciso ter saldo lá. No cartão, o valor volta na fatura; no Pix, volta para a conta do cliente. Depois de devolver no Mercado Pago, cancele o pedido no Mostralo para o relatório de vendas ficar certo."
+        },
+        {
+          "templates": [
+            {
+              "title": "Lembrete de pagamento pendente",
+              "text": "Oi, [nome]! Seu pedido número [número] na [loja] ainda está aguardando o pagamento. Para pagar, é só abrir Meus pedidos no nosso link e tocar em Pagar agora. Se preferir outra forma, me avise que eu ajusto. Assim que o pagamento for aprovado, o pedido vai para a cozinha."
+            },
+            {
+              "title": "Aviso de estorno feito",
+              "text": "Oi, [nome]! Fizemos a devolução de R$ [valor] do pedido número [número] pelo Mercado Pago hoje. No Pix, o valor volta para a sua conta; no cartão, aparece na fatura, no prazo do seu banco. Desculpe o transtorno e conte com a gente no próximo pedido."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Mercado Pago, Pix na chave ou pagar na entrega: o que deixar ligado",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Seu caso",
+              "O que deixar ligado"
+            ],
+            "rows": [
+              [
+                "Delivery de bairro com cliente fiel",
+                "Mercado Pago e pagar na entrega"
+              ],
+              [
+                "Encomenda com data marcada (bolo, ceia, kit festa)",
+                "Mercado Pago, para o pedido entrar já pago"
+              ],
+              [
+                "Loja virtual que entrega longe",
+                "Mercado Pago e Pix na chave"
+              ],
+              [
+                "Retirada no balcão",
+                "Mercado Pago e pagar na retirada"
+              ],
+              [
+                "Pedido de valor baixo, quase todo no Pix",
+                "Pix na chave, se você confere rápido o extrato"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Para encomendas, combine com o [guia de encomenda de bolo online](/guia/encomenda-de-bolo-online): a encomenda paga pelo Mercado Pago chega já paga, e você só produz o que foi pago. Mais ideias de pedidos e entregas em [Delivery e pedidos](/conteudos/categoria/delivery-e-pedidos)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: cardápio digital com pagamento online e pedido que chega pago",
+    "p": [
+      "No Mostralo, você liga o Mercado Pago da sua loja e o cliente paga com Pix ou cartão no próprio cardápio digital ou na loja virtual. O pedido só entra na fila depois de aprovado, sem comissão por pedido e com o dinheiro direto na sua conta."
+    ],
+    "bullets": [
+      "Pix e cartão de crédito pelo Mercado Pago da loja, sem comissão do Mostralo",
+      "Pedido entra sozinho em Entrada, marcado como pago e com a forma usada",
+      "Botão Pagar agora em Meus pedidos para quem saiu sem pagar",
+      "Dinheiro, cartão na entrega e Pix na chave continuam disponíveis ao lado"
+    ]
+  },
+  "faq": [
+    [
+      "O Mostralo cobra alguma taxa no pagamento pelo Mercado Pago?",
+      "Não. O Mostralo não cobra comissão por pedido nem fica com parte do pagamento. A única taxa é a do Mercado Pago, descontada na sua conta."
+    ],
+    [
+      "O cliente pode parcelar no cartão?",
+      "Sim, o pagamento abre a página do Mercado Pago com cartão de crédito. As condições de parcelamento e quem paga os juros seguem a configuração da sua conta no Mercado Pago."
+    ],
+    [
+      "Dá para receber por boleto?",
+      "Não. Boleto fica de fora porque demora dias para compensar, e o pedido precisa da confirmação na hora. O cliente paga com Pix ou cartão de crédito."
+    ],
+    [
+      "E se o cliente fechar a página sem pagar?",
+      "O pedido fica como Aguardando pagamento e não entra na cozinha. O cliente pode pagar depois pelo botão Pagar agora em Meus pedidos, e o link vale por 24 horas. Se não pagar, você cancela o pedido no painel."
+    ],
+    [
+      "Preciso de CNPJ para usar o Mercado Pago?",
+      "O Mercado Pago aceita conta com CPF ou CNPJ. Para vender todo dia, o melhor é a conta no nome do negócio, para o dinheiro não se misturar com o pessoal."
+    ]
+  ],
+  "sources": [
+    [
+      "Agência Gov — Pix completa 6 anos e supera 1 bilhão de chaves cadastradas (16/11/2026)",
+      "https://agenciagov.ebc.com.br/noticias/202611/pix-celebra-6-anos-como-motor-de-inclusao-e-eficiencia-financeira-em-todo-o-brasil"
+    ],
+    [
+      "IstoÉ — Pix bate recorde com 330,5 milhões de transações em um único dia (07/12/2026)",
+      "https://istoe.com.br/pix-recorde-330-milhoes-transacoes-dezembro-2026"
+    ],
+    [
+      "Guia Franquias de Sucesso — Link de pagamento que cai na hora: quanto custa (16/09/2026)",
+      "https://guiafranquiasdesucesso.com/noticias/link-pagamento-recebimento-na-hora/"
+    ],
+    [
+      "Mercado Pago Developers — Cancelamentos e reembolsos",
+      "https://www.mercadopago.com.br/developers/pt/docs/sales-processing/cancellations-and-refunds"
+    ],
+    [
+      "Câmara dos Deputados — Lei 13.455, de 26 de junho de 2017",
+      "https://www2.camara.leg.br/legin/fed/lei/2017/lei-13455-26-junho-2017-785093-publicacaooriginal-153193-pl.html"
+    ]
+  ],
+  "related": [
+    "delivery-proprio-sem-comissao",
+    "como-calcular-margem-de-lucro",
+    "loja-virtual-de-roupas",
+    "encomenda-de-bolo-online",
+    "cardapio-digital-para-restaurante",
+    "pedido-para-retirada-no-balcao"
+  ]
+}

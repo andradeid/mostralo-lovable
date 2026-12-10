@@ -1,0 +1,358 @@
+{
+  "slug": "prazo-de-producao-encomenda-personalizada",
+  "title": "Prazo de produção de encomenda personalizada sem atraso",
+  "h1": "Prazo de produção de encomenda personalizada: como calcular, prometer e cumprir",
+  "description": "Como definir o prazo de produção de encomenda personalizada em dias úteis, quando ele começa a contar, o que fazer com feriados e como avisar o cliente.",
+  "excerpt": "Caneca, camiseta, topo de bolo ou brinde de empresa: como calcular o prazo de produção em dias úteis, quando ele começa a contar, o que fazer com feriados e como avisar o cliente antes de atrasar.",
+  "date": "2026-12-10",
+  "readMinutes": 8,
+  "category": "Delivery e pedidos",
+  "keywords": [
+    "prazo de produção encomenda personalizada",
+    "prazo de produção personalizados",
+    "como calcular prazo de produção",
+    "dias úteis para encomenda",
+    "atraso na entrega de personalizados",
+    "loja de personalizados online"
+  ],
+  "image": "/images/guias/prazo-de-producao-encomenda-personalizada.jpg",
+  "imageAlt": "Dona de ateliê de personalizados conferindo no celular o prazo de produção de uma encomenda, com canecas, camisetas e caixas de presente na bancada",
+  "audio": {
+    "src": "/audio/guias/prazo-de-producao-encomenda-personalizada.mp3",
+    "duration": 739.6,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 64.99,
+        "target": "s1"
+      },
+      {
+        "t": 149.23,
+        "target": "s2"
+      },
+      {
+        "t": 265.55,
+        "target": "s3"
+      },
+      {
+        "t": 368.26,
+        "target": "s4"
+      },
+      {
+        "t": 500.64,
+        "target": "s5"
+      },
+      {
+        "t": 604.31,
+        "target": "s6"
+      },
+      {
+        "t": 673.38,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "O prazo de produção de encomenda personalizada deve ser contado em **dias úteis**, a partir de um momento claro (o pagamento confirmado), e calculado pela sua capacidade real: tempo para aprovar a arte, pedidos que já estão na fila, o dia de produzir e um dia de folga. Escrito assim no pedido, o cliente sabe a data e você não promete o que não consegue entregar.",
+    "Personalizado é um mercado grande: só o setor formal de brindes movimentou cerca de R$ 3,1 bilhões em 2024, segundo a consultoria LTP citada pelo Estado de Minas. E quase toda reclamação desse ramo tem a mesma origem: prazo combinado de boca, que muda conforme a fila cresce. Abaixo, a conta do prazo, o que fazer com feriados, o fim de ano e os modelos de mensagem."
+  ],
+  "sections": [
+    {
+      "h2": "Por que contar o prazo em dias úteis, e não em dias corridos",
+      "blocks": [
+        {
+          "p": "Quem trabalha sob encomenda não produz no sábado e no domingo, ou produz menos. Se você promete 7 dias corridos numa sexta, perde dois dias de produção logo de cara. Contar em dias úteis deixa a promessa igual em qualquer dia da semana em que o pedido chega."
+        },
+        {
+          "p": "A regra prática: o prazo conta a partir do dia seguinte ao aceite, de segunda a sexta. Um pedido aceito na segunda com prazo de 5 dias úteis fica pronto até a segunda seguinte. Aceito na quarta, até a quarta seguinte."
+        },
+        {
+          "table": {
+            "head": [
+              "Pedido aceito em",
+              "Prazo",
+              "Pronto até"
+            ],
+            "rows": [
+              [
+                "segunda, 14/12/2026",
+                "3 dias úteis",
+                "quinta, 17/12"
+              ],
+              [
+                "segunda, 14/12/2026",
+                "5 dias úteis",
+                "segunda, 21/12"
+              ],
+              [
+                "quarta, 16/12/2026",
+                "5 dias úteis",
+                "quarta, 23/12"
+              ],
+              [
+                "segunda, 22/03/2027",
+                "7 dias úteis",
+                "quarta, 31/03"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": "O Código de Defesa do Consumidor (art. 39, XII) trata como prática abusiva deixar de fixar prazo ou deixar o começo dele só a critério do fornecedor. Por isso o prazo precisa estar escrito e dizer a partir de quando conta. Este guia é informativo e não substitui um advogado."
+        }
+      ]
+    },
+    {
+      "h2": "Como calcular o prazo de produção da sua encomenda personalizada",
+      "blocks": [
+        {
+          "p": "O prazo não é quanto tempo leva para fazer uma peça. É quanto tempo leva para a peça desse cliente sair, com tudo o que está na frente dela. A conta tem quatro partes:"
+        },
+        {
+          "ol": [
+            "**Arte:** quantos dias úteis o cliente costuma levar para mandar a foto, o nome ou a frase e aprovar o modelo. Para a maioria, 1 dia.",
+            "**Fila:** peças já aceitas e ainda não feitas, divididas pelo que você produz num dia. 120 canecas na fila e 40 por dia dão 3 dias.",
+            "**Produção:** o dia de fazer, secar, embalar. Para pedido pequeno, 1 dia.",
+            "**Folga:** 1 dia para refazer a peça que saiu manchada, a camiseta com o nome torto ou a entrega do material que atrasou."
+          ]
+        },
+        {
+          "p": "Exemplo: um ateliê de canecas que faz 40 peças por dia usa sempre 1 dia de arte, 1 de produção e 1 de folga, e soma a fila do momento:"
+        },
+        {
+          "table": {
+            "head": [
+              "Momento",
+              "Peças na fila",
+              "Dias de fila (40 por dia)",
+              "Prazo em dias úteis"
+            ],
+            "rows": [
+              [
+                "Semana comum",
+                "40",
+                "1",
+                "4"
+              ],
+              [
+                "Quinzena antes do Dia das Mães",
+                "160",
+                "4",
+                "7"
+              ],
+              [
+                "Brindes de fim de ano das empresas",
+                "240",
+                "6",
+                "9"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "O prazo muda com a época. Revise o número toda segunda-feira olhando a fila, e aumente antes das datas que enchem a produção, não depois que o atraso já aconteceu. Se o pedido grande de empresa entrar, a conta da fila sobe para todo mundo que vem depois. Para ver se o preço cobre o tempo extra, use a conta de [margem de lucro](/guia/como-calcular-margem-de-lucro)."
+        },
+        {
+          "img": "/images/guias/prazo-de-producao-encomenda-personalizada-2.jpg",
+          "alt": "Diagrama do prazo de produção de encomenda personalizada: arte, fila, produção e folga somando 7 dias úteis, com o fim de semana fora da conta",
+          "caption": "Prazo de produção de encomenda personalizada: arte + fila + produção + folga, contando só dias úteis."
+        }
+      ]
+    },
+    {
+      "h2": "Quando o prazo começa a contar e o que escrever no pedido",
+      "blocks": [
+        {
+          "p": "O começo do prazo precisa ser um fato que os dois enxergam. O mais simples é o **pagamento confirmado**: pagou, entrou na fila. Encomenda personalizada não deve entrar em produção sem pagamento, porque a peça com o nome do cliente não serve para outra pessoa."
+        },
+        {
+          "p": "A arte é o segundo ponto. Se o cliente demora três dias para mandar a foto, o prazo não pode ser cobrado de você. Escreva isso na descrição do produto, em uma linha:"
+        },
+        {
+          "ul": [
+            "\"Pronto em até 5 dias úteis após a confirmação do pagamento.\"",
+            "\"O prazo já inclui 1 dia útil para aprovar a arte. Se a aprovação passar disso, a data muda na mesma quantidade de dias.\"",
+            "\"Não produzimos aos sábados, domingos e feriados.\"",
+            "\"Depois da arte aprovada, não é possível trocar nome, frase ou foto.\""
+          ]
+        },
+        {
+          "p": "Peça a aprovação da arte por escrito, numa resposta do cliente com o modelo final. Isso evita refazer peça por erro de digitação que o próprio cliente mandou. Quem recebe muito pedido de arte pelo WhatsApp pode ver como organizar orçamento e aprovação no guia de [WhatsApp para gráfica rápida](https://siva.ia.br/guia/whatsapp-para-grafica-rapida)."
+        },
+        {
+          "tip": "O artigo 49 do Código de Defesa do Consumidor dá 7 dias para desistir de compras fora da loja física e não traz exceção expressa para produto personalizado; há quem defenda que ele não se aplica a peça feita sob medida, mas a lei não diz isso. Combine por escrito o que acontece se o cliente desistir antes de a produção começar e, na dúvida, fale com um advogado."
+        }
+      ]
+    },
+    {
+      "h2": "Como configurar o prazo em dias úteis no Mostralo",
+      "blocks": [
+        {
+          "p": "No Mostralo, o prazo de produção fica num campo próprio da loja e aparece para o cliente desde o carrinho até o acompanhamento do pedido. O caminho:"
+        },
+        {
+          "ol": [
+            "Em **Configurações da loja**, abra a etapa **Entrega** e preencha **Prazo de produção (encomendas)** com o número de dias úteis, de 1 a 60.",
+            "No checkout, a entrega e a retirada passam a mostrar \"Pronto em até 5 dias úteis após a confirmação do pagamento\", com o número que você escolheu.",
+            "Quando você aceita o pedido, o sistema não pergunta minutos: abre **Confirmar encomenda** com a data limite já calculada, contando só de segunda a sexta.",
+            "Se a fila estiver maior ou a arte atrasou, use **Mudar a data** antes de confirmar. Data no passado não é aceita.",
+            "O cliente vê a data na página de acompanhamento do pedido, como \"Pronto para retirada até qui. 17/12\" ou \"Previsão de entrega até\", sem contagem regressiva em minutos."
+          ]
+        },
+        {
+          "p": "No quadro de pedidos, cada encomenda mostra \"Prazo: até\" com a data. O selo fica amarelo quando falta menos de um dia e vermelho com \"Prazo vencido\" quando a data passou. Pelo lápis ao lado do prazo, no detalhe do pedido, você muda a data combinada, e o cliente passa a ver a nova data no mesmo link."
+        },
+        {
+          "p": "Duas coisas para saber. O prazo é **um número para a loja inteira**: se a caneca sai em 3 dias e o kit de brindes em 10, use o prazo do produto mais comum e mude a data no aceite dos pedidos maiores. E o pedido em que o cliente escolhe dia e horário pelos pedidos agendados segue a data dele, não o prazo em dias úteis; é o caso do bolo e do kit festa, explicado em [encomenda de bolo online](/guia/encomenda-de-bolo-online) e [encomenda de kit festa](/guia/encomenda-de-kit-festa)."
+        },
+        {
+          "p": "Para o pedido só entrar na fila depois de pago, ligue o pagamento online no checkout, como explicado em [Mercado Pago no cardápio digital](/guia/mercado-pago-no-cardapio-digital). Assim o aceite e o começo do prazo acontecem no mesmo dia."
+        }
+      ]
+    },
+    {
+      "h2": "Feriados, fim de ano e Carnaval: ajuste a data na mão",
+      "blocks": [
+        {
+          "p": "O cálculo automático tira sábado e domingo, mas **não tira feriados**. Nas semanas com feriado em dia útil, confira a data no aceite e empurre um dia por feriado. Os casos que vêm por aí, com prazo de 5 dias úteis:"
+        },
+        {
+          "table": {
+            "head": [
+              "Pedido aceito em",
+              "Data calculada",
+              "Feriado no meio",
+              "Data para combinar"
+            ],
+            "rows": [
+              [
+                "sexta, 18/12/2026",
+                "sexta, 25/12",
+                "Natal, sexta 25/12",
+                "segunda, 28/12"
+              ],
+              [
+                "quarta, 23/12/2026",
+                "quarta, 30/12",
+                "Natal, sexta 25/12",
+                "quinta, 31/12"
+              ],
+              [
+                "quinta, 04/02/2027",
+                "quinta, 11/02",
+                "Carnaval, segunda 08/02 e terça 09/02 (ponto facultativo)",
+                "segunda, 15/02, se você parar no Carnaval"
+              ],
+              [
+                "segunda, 22/03/2027",
+                "segunda, 29/03",
+                "Paixão de Cristo, sexta 26/03",
+                "terça, 30/03"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Em 2027, o 1º de janeiro cai numa sexta e Tiradentes numa quarta, 21 de abril. Se você vai fechar para férias, marque os dias como fechados nos dias especiais do horário de funcionamento e aumente o prazo das encomendas aceitas antes da pausa."
+        },
+        {
+          "p": "Em dezembro, muita empresa pede brinde de última hora. Defina uma data de corte (\"pedidos para entregar antes do Natal até sexta, 11/12\") e deixe escrita na descrição dos produtos. Pedido depois do corte entra com a data real, não com a que o cliente queria."
+        }
+      ]
+    },
+    {
+      "h2": "Atrasou ou o cliente pediu ajuste: como avisar e reabrir o pedido",
+      "blocks": [
+        {
+          "p": "Atraso avisado antes do prazo é um combinado novo. Atraso descoberto pelo cliente é reclamação. Quando o selo ficar amarelo e a peça ainda não estiver pronta, mande a mensagem nesse mesmo dia e mude a data pelo lápis, para o acompanhamento mostrar a nova data."
+        },
+        {
+          "p": "Se o pedido já foi marcado como concluído e o cliente voltou para um ajuste (o nome saiu errado por erro seu, a caixa chegou amassada), abra o pedido e use **Reabrir pedido**: escolha a etapa para onde ele volta, e a data de conclusão é apagada. Pedido cancelado não volta, porque o estoque já foi devolvido; e pedido concluído não vai direto para cancelado."
+        },
+        {
+          "p": "Três mensagens prontas para copiar, trocando os campos entre colchetes:"
+        },
+        {
+          "templates": [
+            {
+              "title": "Confirmação do prazo ao aceitar",
+              "text": "Oi, [nome]! Seu pagamento do pedido número [número] foi confirmado e a encomenda entrou na produção. Ela fica pronta até [dia da semana], [data]. Você acompanha pelo mesmo link do pedido. O prazo inclui 1 dia útil para aprovar a arte: me mande hoje o nome, a frase e a foto que vão na peça."
+            },
+            {
+              "title": "Pedido de aprovação da arte",
+              "text": "Oi, [nome]! Segue o modelo final do seu pedido número [número]. Confira nome, data e frase com calma. Se estiver tudo certo, responda APROVADO e eu começo a produção. Depois da aprovação não dá para trocar o texto ou a foto."
+            },
+            {
+              "title": "Aviso de mudança de data",
+              "text": "Oi, [nome]! Passando antes do prazo para avisar: o seu pedido número [número] vai ficar pronto em [nova data], e não em [data antiga], porque [motivo curto]. A nova data já aparece no link do pedido. Se essa data não servir para você, me avise que a gente combina a melhor saída."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: encomenda personalizada com prazo em dias úteis do carrinho à entrega",
+    "p": [
+      "Com o Mostralo, sua loja de personalizados tem uma loja online com o seu endereço, onde o cliente vê o prazo de produção antes de pagar, paga no Pix ou no cartão e acompanha a data limite pelo link do pedido. No painel, cada encomenda mostra quanto falta para vencer, e você muda a data ou reabre um pedido sem perder o histórico. Sem comissão por pedido (o pagamento online tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias."
+    ],
+    "bullets": [
+      "Prazo de produção em dias úteis no checkout, para entrega e retirada",
+      "Data limite calculada no aceite, com opção de mudar a data",
+      "Selo de prazo no quadro de pedidos: amarelo no último dia, vermelho quando vence",
+      "Página de acompanhamento com a data para o cliente e opção de reabrir pedido concluído"
+    ]
+  },
+  "faq": [
+    [
+      "Qual é um bom prazo de produção para encomenda personalizada?",
+      "Não existe um número único. Some 1 dia útil para a arte, os dias de fila (peças na frente divididas pelo que você faz por dia), 1 dia de produção e 1 de folga. Num ateliê que faz 40 peças por dia com 40 na fila, isso dá 4 dias úteis; com 240 na fila, 9."
+    ],
+    [
+      "O prazo deve contar da compra ou do pagamento?",
+      "Do pagamento confirmado é o mais seguro, porque é um fato que os dois enxergam. Escreva isso no produto (\"pronto em até 5 dias úteis após a confirmação do pagamento\") e aceite o pedido no mesmo dia em que o pagamento entrar."
+    ],
+    [
+      "O Mostralo desconta feriados do prazo?",
+      "Não. O cálculo tira sábado e domingo, mas feriado conta como dia útil. Nas semanas com feriado, use Mudar a data no aceite e empurre um dia por feriado, como no Natal de 2026, que cai numa sexta."
+    ],
+    [
+      "Dá para ter um prazo diferente para cada produto?",
+      "Não. O prazo de produção é um número para a loja inteira. Use o prazo do produto mais vendido e, nos pedidos maiores ou mais demorados, mude a data no aceite. O cliente vê a data nova no acompanhamento do pedido."
+    ],
+    [
+      "O que fazer se a encomenda vai atrasar?",
+      "Avise antes de vencer, no dia em que o selo do prazo ficar amarelo. Mude a data pelo lápis no detalhe do pedido, para o link do cliente mostrar a data nova, e mande uma mensagem curta com o motivo e a nova data."
+    ]
+  ],
+  "sources": [
+    [
+      "Aurum — CDC comentado, arts. 39 a 41 (práticas abusivas e orçamento)",
+      "https://www.aurum.com.br/blog/cdc-comentado/art-39-a-41-cdc/"
+    ],
+    [
+      "InvestNews — Feriados 2027: confira o calendário (19/10/2026)",
+      "https://investnews.com.br/off-work/calendario-feriados-2027/"
+    ],
+    [
+      "Estado de Minas — Tecnologia digital transforma a personalização de produtos (03/08/2026)",
+      "https://www.em.com.br/mundo-corporativo/2026/08/amp/7472675-tecnologia-digital-transforma-a-personalizacao-de-produtos.html"
+    ],
+    [
+      "Nuvemshop — Como oferecer e gerenciar produtos personalizados",
+      "https://atendimento.nuvemshop.com.br/pt_BR/organizar-produtos/como-oferecer-gerenciar-produtos-personalizados"
+    ]
+  ],
+  "related": [
+    "encomenda-de-bolo-online",
+    "encomenda-de-kit-festa",
+    "mercado-pago-no-cardapio-digital",
+    "como-calcular-margem-de-lucro",
+    "pedido-para-retirada-no-balcao",
+    "encomenda-para-confraternizacao-de-empresa"
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "slug": "loja-virtual-para-papelaria",
+  "title": "Loja virtual para papelaria: lista, kits e retirada",
+  "h1": "Loja virtual para papelaria: como vender a lista de material escolar com kits, retirada com horário e entrega",
+  "description": "Loja virtual para papelaria na volta às aulas: lista de material escolar com preço à vista, kits por série, retirada com horário marcado e entrega no bairro.",
+  "excerpt": "Como montar a loja virtual da papelaria para a volta às aulas de 2027: três jeitos de vender a lista de material, kit por série com conta de margem, retirada sem fila e calendário até março.",
+  "date": "2026-12-11",
+  "readMinutes": 8,
+  "category": "Por segmento",
+  "keywords": [
+    "loja virtual para papelaria",
+    "lista de material escolar online",
+    "kit de material escolar",
+    "papelaria volta às aulas",
+    "site para papelaria",
+    "retirada de material escolar"
+  ],
+  "image": "/images/guias/loja-virtual-para-papelaria.jpg",
+  "imageAlt": "Dona de papelaria separando um kit de material escolar no balcão, com cadernos, lápis de cor e o celular na mão, para um pedido da loja virtual",
+  "audio": {
+    "src": "/audio/guias/loja-virtual-para-papelaria.mp3",
+    "duration": 654.0,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 41.63,
+        "target": "s1"
+      },
+      {
+        "t": 129.62,
+        "target": "s2"
+      },
+      {
+        "t": 191.77,
+        "target": "s3"
+      },
+      {
+        "t": 289.0,
+        "target": "s4"
+      },
+      {
+        "t": 397.2,
+        "target": "s5"
+      },
+      {
+        "t": 476.95,
+        "target": "s6"
+      },
+      {
+        "t": 532.54,
+        "target": "s7"
+      },
+      {
+        "t": 594.01,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Uma **loja virtual para papelaria** serve para o pai ver o preço de cada item da lista de material escolar, montar o carrinho ou escolher o kit da série e marcar a hora de buscar, sem fila no balcão e sem dezenas de orçamentos pelo WhatsApp.",
+    "Neste guia você vê o que muda na volta às aulas de 2027, os três jeitos de vender a lista pela internet, como montar e cobrar o kit, como organizar a retirada com horário e um calendário de dezembro a março."
+  ],
+  "sections": [
+    {
+      "h2": "Volta às aulas 2027: o que muda para a papelaria",
+      "blocks": [
+        {
+          "p": "O pai de 2027 chega comparando preço. Em janeiro de 2026, o Procon-SP pesquisou 134 itens em papelarias da capital e achou diferença de até 276% no preço da mesma caneta esferográfica (de R$ 1,30 a R$ 4,90). O Ibevar projetou queda de quase 6% nas vendas de material escolar em 2026, com os preços subindo 29,3% em três anos, bem acima da inflação. E oito em cada dez famílias disseram que iam reaproveitar o material do ano anterior."
+        },
+        {
+          "ul": [
+            "**O pai compra só o que falta.** Ele quer ver o preço de cada item, não só o total do orçamento.",
+            "**A pesquisa começa no celular.** Em janeiro muita gente cota pela internet antes de ir à loja.",
+            "**As aulas começam depois do Carnaval em várias redes.** No Distrito Federal e na rede estadual de Mato Grosso do Sul, as aulas de 2027 começam em 15 de fevereiro. O Carnaval vai de 6 a 9 de fevereiro, então o pico de compra fica espalhado entre janeiro e a semana de 15 de fevereiro."
+          ]
+        },
+        {
+          "p": "Quem mostra o preço na internet e deixa o pai pedir em dois minutos sai na frente de quem só responde orçamento um por um."
+        }
+      ]
+    },
+    {
+      "h2": "O que a loja virtual da papelaria precisa ter",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Recurso",
+              "Por que importa na volta às aulas"
+            ],
+            "rows": [
+              [
+                "Busca de produtos",
+                "O pai digita \"cola\" ou \"caderno 10 matérias\" e acha na hora"
+              ],
+              [
+                "Categorias por tipo e por série",
+                "Cadernos, escrita, arte, mochilas e Kits por série"
+              ],
+              [
+                "Preço à vista em cada item",
+                "É o que ele compara com o mercado e com a concorrência"
+              ],
+              [
+                "Estoque que baixa no pedido",
+                "O item que acabou some da loja e ninguém compra o que não tem"
+              ],
+              [
+                "Retirada com horário marcado",
+                "Divide o movimento do dia e acaba com a fila no balcão"
+              ],
+              [
+                "Entrega por bairro com taxa",
+                "Atende quem trabalha o dia inteiro"
+              ],
+              [
+                "Pix e cartão",
+                "O pai paga ao pedir e só busca o pacote pronto"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Tudo isso está no Mostralo, com o mesmo cadastro de produtos no caixa da loja física. Se você já vende no balcão com [leitor de código de barras](/guia/leitor-de-codigo-de-barras), os mesmos produtos aparecem na loja virtual."
+        }
+      ]
+    },
+    {
+      "h2": "Lista de material escolar: três jeitos de o pai comprar pela loja virtual",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Jeito",
+              "Como funciona",
+              "Melhor para"
+            ],
+            "rows": [
+              [
+                "Kit pronto da série",
+                "O pai escolhe o kit do 3º ano e põe no carrinho",
+                "Lista padrão, compra rápida"
+              ],
+              [
+                "Carrinho item a item",
+                "O pai busca cada item da lista e compra só o que falta",
+                "Quem reaproveita material"
+              ],
+              [
+                "Lista pelo WhatsApp",
+                "O pai manda a foto e a papelaria monta o pedido no painel",
+                "Lista longa ou cheia de marca específica"
+              ]
+            ]
+          }
+        },
+        {
+          "img": "/images/guias/loja-virtual-para-papelaria-2.jpg",
+          "alt": "Diagrama da loja virtual para papelaria: kit da série, carrinho item a item ou foto da lista viram pedido no painel, com retirada com horário, entrega no bairro e a conta do kit",
+          "caption": "Loja virtual para papelaria: os três jeitos de vender a lista de material escolar viram um pedido só, com retirada marcada ou entrega."
+        },
+        {
+          "p": "No terceiro jeito, quem monta é a loja: no Mostralo, em Pedidos, o botão **Criar Pedido** abre o pedido com o cliente, os produtos, Retirada ou Delivery, a forma de pagamento e as observações. O estoque baixa igual a um pedido feito pelo site. Se a fila de fotos de lista lotar o seu WhatsApp, veja como organizar esse atendimento em [WhatsApp para papelaria](https://siva.ia.br/guia/whatsapp-para-papelaria-material-escolar)."
+        },
+        {
+          "p": "No checkout, o campo de observações do pedido aceita até 500 caracteres. Peça para o pai escrever ali o nome do aluno e a série, para etiquetar o pacote. O cliente não envia foto pelo checkout: a foto da lista vem pelo WhatsApp."
+        },
+        {
+          "templates": [
+            {
+              "title": "Divulgar a loja para os pais",
+              "text": "Oi, [nome]! A lista de material de [ano] já está na nossa loja virtual, com o preço de cada item e os kits por série. Você escolhe só o que falta, paga no Pix e marca a hora de buscar: [link da loja]"
+            },
+            {
+              "title": "Resposta para quem mandou a foto da lista",
+              "text": "Recebemos a lista do [série]. Montamos o pedido com [quantidade] itens, total de R$ [valor]. Tiramos [itens] porque você disse que já tem. Pode buscar a partir de [dia] às [horário]. Confirma que podemos separar?"
+            },
+            {
+              "title": "Pedido pronto para retirada",
+              "text": "[nome], o material do [aluno] está separado e etiquetado. Retirada no horário que você marcou, [dia] às [horário]. É só dizer o seu nome no balcão."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Kit de material escolar: como montar e quanto cobrar",
+      "blocks": [
+        {
+          "p": "Exemplo: uma papelaria monta o kit básico do 3º ano com os itens individuais mais pedidos nas listas do bairro."
+        },
+        {
+          "table": {
+            "head": [
+              "Item",
+              "Quantidade",
+              "Preço avulso (R$)"
+            ],
+            "rows": [
+              [
+                "Caderno 10 matérias",
+                "1",
+                "24,90"
+              ],
+              [
+                "Lápis grafite",
+                "2",
+                "3,00"
+              ],
+              [
+                "Borracha",
+                "1",
+                "2,50"
+              ],
+              [
+                "Apontador com depósito",
+                "1",
+                "6,90"
+              ],
+              [
+                "Lápis de cor 12 cores",
+                "1",
+                "14,90"
+              ],
+              [
+                "Caneta azul",
+                "2",
+                "4,00"
+              ],
+              [
+                "Régua 30 cm",
+                "1",
+                "3,50"
+              ],
+              [
+                "Cola 90 g",
+                "1",
+                "5,90"
+              ],
+              [
+                "Tesoura sem ponta",
+                "1",
+                "7,90"
+              ],
+              [
+                "Estojo",
+                "1",
+                "19,90"
+              ],
+              [
+                "Total avulso",
+                "12 peças",
+                "93,40"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Com o kit a R$ 89,90, o pai economiza R$ 3,50 e a loja vende 12 peças de uma vez. Se os itens custaram R$ 56,00, o lucro do kit é R$ 33,90, uma margem de 37,7% sobre o preço de venda. No Mostralo, ao preencher o preço de custo do produto, o próprio cadastro mostra a margem e o lucro. O jeito de fazer essa conta está em [como calcular a margem de lucro](/guia/como-calcular-margem-de-lucro)."
+        },
+        {
+          "ul": [
+            "Cadastre o kit como um produto, com foto do kit montado e a lista completa na descrição.",
+            "Ligue o controle de estoque do kit com a quantidade de kits já montados. O kit não baixa o estoque de cada item sozinho: quando montar 20 kits, tire os itens do estoque no cadastro deles.",
+            "Use a sugestão de produtos no carrinho para oferecer mochila, lancheira e etiqueta com nome junto com o kit.",
+            "Crie uma versão econômica e uma de marca do mesmo kit. O pai escolhe pelo bolso."
+          ]
+        },
+        {
+          "tip": "A Lei 12.886/2013 proíbe a escola particular de exigir material de uso coletivo, como resma de papel e material de limpeza; esse custo entra na mensalidade. Monte os kits com itens de uso individual. Este guia é informativo e não substitui orientação jurídica."
+        }
+      ]
+    },
+    {
+      "h2": "Retirada com horário marcado e entrega no bairro",
+      "blocks": [
+        {
+          "p": "A fila de janeiro acontece porque todo mundo aparece no mesmo sábado. Com pedido agendado, o próprio site distribui o movimento. No Mostralo, em Configurações da loja, na parte de Entrega, ligue Pedidos Agendados no modo Normal + Agendado e ajuste o bloco de encomendas:"
+        },
+        {
+          "ul": [
+            "**Intervalo entre horários de retirada:** 15 minutos.",
+            "**Limite por horário:** 3 pedidos. Das 9h às 18h são 36 horários, até 108 retiradas.",
+            "**Limite de encomendas por dia:** 100, para sobrar fôlego para quem compra no balcão.",
+            "**Dias especiais:** horário de Carnaval ou fechado. O site para de oferecer os horários desses dias."
+          ]
+        },
+        {
+          "p": "Quando um horário enche, o site para de oferecer esse horário e o pai escolhe outro. Mais detalhes no guia de [pedido para retirada no balcão](/guia/pedido-para-retirada-no-balcao)."
+        },
+        {
+          "p": "Para a entrega, desenhe as zonas no mapa com a taxa de cada uma. Material escolar é leve e cabe na moto, então um pedido mínimo ajuda a entrega valer a pena. Para receber antes de separar, use Pix na chave da loja, Pix online ou o [Mercado Pago da loja](/guia/mercado-pago-no-cardapio-digital): o pedido pago pelo Mercado Pago só entra no quadro depois de aprovado."
+        }
+      ]
+    },
+    {
+      "h2": "Calendário da papelaria de dezembro a março",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Quando",
+              "O que fazer"
+            ],
+            "rows": [
+              [
+                "Até 23 de dezembro",
+                "Cadastrar produtos, fotos, preços e os kits por série"
+              ],
+              [
+                "4 a 22 de janeiro",
+                "Divulgar o link, receber listas e vender kits"
+              ],
+              [
+                "25 de janeiro a 5 de fevereiro",
+                "Pico de retirada: limite por horário ligado e equipe separando de manhã"
+              ],
+              [
+                "6 a 10 de fevereiro",
+                "Carnaval: horário especial nos dias especiais"
+              ],
+              [
+                "11 a 26 de fevereiro",
+                "Aulas começando: item que o professor pediu depois e reposição"
+              ],
+              [
+                "Março",
+                "O que sobrou vira promoção e o relatório mostra o que mais vendeu"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Anote em março os kits e itens que mais saíram. É essa conta que define a compra do próximo ano. Ideias para aproveitar o começo do ano estão em [como vender mais em janeiro](/guia/como-vender-mais-em-janeiro)."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar a loja virtual para papelaria no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Crie as categorias: Cadernos, Escrita, Arte, Mochilas e estojos, Kits por série.",
+            "Cadastre os produtos com foto, preço, código de barras e estoque. Use variações quando o mesmo produto tem versões com preço diferente, como caderno de 1, 10 ou 20 matérias.",
+            "Cadastre os kits com a lista na descrição e o preço de custo para ver a margem.",
+            "Ligue Pedidos Agendados e o limite por horário de retirada.",
+            "Desenhe as zonas de entrega com a taxa de cada bairro.",
+            "Escolha as formas de pagamento: Pix, cartão ou pagamento na retirada.",
+            "Coloque o link na bio do Instagram, no status do WhatsApp e no perfil do Google."
+          ]
+        },
+        {
+          "p": "Veja tudo o que o sistema faz em [funcionalidades](/funcionalidades) e outros guias de comércio em [Por segmento](/conteudos/categoria/por-segmento)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: a loja virtual da papelaria com o mesmo estoque do caixa",
+    "p": [
+      "Com o Mostralo, sua papelaria ganha uma loja virtual com endereço próprio, busca, categorias por série, kits, retirada com horário marcado, entrega por bairro e Pix. O caixa da loja física usa o mesmo cadastro e o mesmo estoque, então o item vendido no balcão não aparece disponível no site. A gente deixa tudo pronto para você, com garantia de 7 dias."
+    ],
+    "bullets": [
+      "Loja virtual com domínio próprio, busca e categorias por tipo e por série",
+      "Kits com foto, lista na descrição e margem calculada pelo preço de custo",
+      "Retirada com horário e limite por horário, entrega por zona com taxa",
+      "Pix, cartão e caixa da loja física com leitor de código de barras"
+    ]
+  },
+  "faq": [
+    [
+      "Vale a pena ter loja virtual para papelaria só na volta às aulas?",
+      "Vale o ano todo, mas a volta às aulas paga o trabalho de cadastrar. Depois do pico, os mesmos produtos seguem vendendo no site e no caixa da loja."
+    ],
+    [
+      "Como o pai manda a lista de material escolar pela loja virtual?",
+      "Ele escolhe o kit da série ou busca item por item e compra só o que falta. Se preferir mandar a foto da lista pelo WhatsApp, a papelaria monta o pedido no painel com o botão Criar Pedido."
+    ],
+    [
+      "O kit de material escolar baixa o estoque de cada item?",
+      "Não. O kit é um produto com estoque próprio. Quando montar os kits, tire os itens do estoque no cadastro de cada um."
+    ],
+    [
+      "Como evitar fila na retirada do material?",
+      "Ligue os pedidos agendados com intervalo de 15 minutos e limite por horário. Quando um horário enche, o site para de oferecer esse horário e o pai escolhe outro."
+    ],
+    [
+      "A escola pode exigir resma de papel na lista?",
+      "A escola particular não pode exigir material de uso coletivo (Lei 12.886/2013); esse custo entra na mensalidade. Monte os kits com itens de uso individual."
+    ]
+  ],
+  "sources": [
+    [
+      "O Povo: Procon-SP aponta variação de até 276% no material escolar (02/01/2026)",
+      "https://www.opovo.com.br/noticias/brasil/2026/01/02/amp/preco-de-material-escolar-pode-variar-ate-276-nas-papelarias-de-sp.html"
+    ],
+    [
+      "InfoMoney: vendas de material escolar devem recuar quase 6% em 2026, segundo o Ibevar (15/01/2026)",
+      "https://www.infomoney.com.br/minhas-financas/vendas-material-escolar-2026-projecao-queda/"
+    ],
+    [
+      "Lei 12.886/2013: material escolar de uso coletivo (Planalto)",
+      "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/L12886.htm"
+    ],
+    [
+      "Jornal de Brasília: calendário escolar do DF em 2027 (08/12/2026)",
+      "https://jornaldebrasilia.com.br/brasilia/educacao-do-df-divulga-calendario-escolar-de-2027-aulas-comecam-em-15-de-fevereiro/"
+    ]
+  ],
+  "related": [
+    "pedido-para-retirada-no-balcao",
+    "como-calcular-margem-de-lucro",
+    "leitor-de-codigo-de-barras",
+    "como-vender-mais-em-janeiro",
+    "mercado-pago-no-cardapio-digital",
+    "controle-de-estoque-para-delivery"
+  ]
+}

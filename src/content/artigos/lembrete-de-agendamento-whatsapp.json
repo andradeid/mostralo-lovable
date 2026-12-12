@@ -1,0 +1,346 @@
+{
+  "slug": "lembrete-de-agendamento-whatsapp",
+  "title": "Lembrete de agendamento no WhatsApp: quando mandar e o texto",
+  "h1": "Lembrete de agendamento no WhatsApp: quando mandar, o que escrever e como reduzir faltas",
+  "description": "Lembrete de agendamento no WhatsApp: a hora certa de mandar, a tabela de quando a mensagem sai, modelos prontos de texto e quanto a falta custa no mês.",
+  "excerpt": "A hora certa do lembrete de agendamento no WhatsApp, a tabela de quando a mensagem chega ao cliente, o que escrever para ele avisar antes de faltar e a conta do horário vazio.",
+  "date": "2026-12-12",
+  "readMinutes": 9,
+  "category": "Agendamento",
+  "keywords": [
+    "lembrete de agendamento whatsapp",
+    "mensagem de lembrete de agendamento",
+    "como reduzir faltas de clientes",
+    "lembrete automático de horário",
+    "confirmação de agendamento whatsapp",
+    "cliente que falta no horário marcado"
+  ],
+  "image": "/images/guias/lembrete-de-agendamento-whatsapp.jpg",
+  "imageAlt": "Dona de salão de beleza no balcão da recepção, de manhã, conferindo no celular o lembrete de agendamento enviado aos clientes pelo WhatsApp",
+  "audio": {
+    "src": "/audio/guias/lembrete-de-agendamento-whatsapp.mp3",
+    "duration": 625.9,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 53.31,
+        "target": "s1"
+      },
+      {
+        "t": 148.31,
+        "target": "s2"
+      },
+      {
+        "t": 218.54,
+        "target": "s3"
+      },
+      {
+        "t": 304.65,
+        "target": "s4"
+      },
+      {
+        "t": 374.28,
+        "target": "s5"
+      },
+      {
+        "t": 446.75,
+        "target": "s6"
+      },
+      {
+        "t": 533.1,
+        "target": "s7"
+      },
+      {
+        "t": 571.21,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "O **lembrete de agendamento no WhatsApp** funciona melhor quando sai na véspera, no mesmo horário do atendimento, traz data, hora e nome do profissional e pede claramente que o cliente avise se não puder vir, porque a vaga vai para outra pessoa. Junto com uma confirmação na hora em que ele marca, com o link para remarcar, isso reduz as faltas sem você precisar mandar mensagem um por um.",
+    "Neste guia você vê o que os estudos mostram sobre lembrete e falta, quanto o horário vazio custa no mês, a tabela de quando a mensagem chega ao cliente em cada antecedência, o que escrever (com modelos prontos), o papel de cada mensagem e o passo a passo para ligar tudo no Mostralo."
+  ],
+  "sections": [
+    {
+      "h2": "Lembrete de agendamento reduz faltas? O que os números mostram",
+      "blocks": [
+        {
+          "p": "Falta sem aviso é comum em qualquer agenda. Em Porto Alegre, a Secretaria Municipal de Saúde contou **45.607 consultas especializadas perdidas em 2025** porque o paciente não apareceu: cerca de 13% do que foi marcado, entre 12% e 15% por mês. A prefeitura manda lembrete pelo WhatsApp e pede resposta em até 24 horas."
+        },
+        {
+          "table": {
+            "head": [
+              "Onde",
+              "Sem lembrete ou com o lembrete antigo",
+              "Com lembrete ou com o texto novo"
+            ],
+            "rows": [
+              [
+                "Serviço de saúde com equipe multiprofissional, cerca de 7.500 pacientes por ano",
+                "20,0% de faltas (2012, sem SMS)",
+                "15,9% em 2013 e 15,4% em 2014, com SMS"
+              ],
+              [
+                "14 hospitais em Israel, 218.066 consultas",
+                "21,1% de faltas com o lembrete genérico",
+                "14,2% com o texto que dizia que a falta sem aviso atrasa o atendimento de outras pessoas"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "O segundo estudo, publicado na revista PLoS ONE em 2020, testou oito textos diferentes. A mensagem padrão, só com local, data e hora, não teve diferença que contasse. As que explicavam o efeito da falta (o horário perdido, a pessoa que fica sem vaga) derrubaram as faltas e ainda aumentaram os cancelamentos com antecedência, de 17,2% para 26,3%. Ou seja: o lembrete ajuda, e o que está escrito nele muda o resultado."
+        }
+      ]
+    },
+    {
+      "h2": "Quanto a falta custa no mês: a conta do horário vazio",
+      "blocks": [
+        {
+          "p": "Exemplo: uma barbearia com 3 barbeiros, 12 atendimentos por dia cada um, 25 dias por mês, tem 900 atendimentos marcados. Com 1 falta a cada 10 horários, são 90 cadeiras vazias. Com um corte médio de R$ 45, isso é R$ 4.050 por mês de horário que não volta."
+        },
+        {
+          "ul": [
+            "Faltas de 10% para 7% (uma queda de 30%, na faixa dos estudos acima): de 90 para 63 horários vazios.",
+            "63 faltas vezes R$ 45 dá R$ 2.835. A diferença é de 27 horários, ou R$ 1.215 por mês.",
+            "E quem avisa antes libera a vaga para outro cliente, o que não acontece com quem simplesmente não aparece."
+          ]
+        },
+        {
+          "img": "/images/guias/lembrete-de-agendamento-whatsapp-2.jpg",
+          "alt": "Lembrete de agendamento no WhatsApp: confirmação na hora com link, lembrete na véspera, prazo para remarcar e o que fazer com quem não veio",
+          "caption": "Lembrete de agendamento no WhatsApp: as mensagens do agendamento até o dia do atendimento."
+        },
+        {
+          "p": "Para ver o seu número, marque no painel quem não veio durante um mês e divida pelo total de horários. Esse é o ponto de partida para saber se o lembrete está funcionando."
+        }
+      ]
+    },
+    {
+      "h2": "Quando mandar o lembrete de agendamento: 2 horas, 12 horas ou na véspera?",
+      "blocks": [
+        {
+          "p": "O lembrete sai um número fixo de horas antes de cada atendimento, a qualquer hora do dia. Por isso, a antecedência que parece boa para um horário pode mandar mensagem de madrugada para outro. Veja quando o cliente recebe:"
+        },
+        {
+          "table": {
+            "head": [
+              "Horário do atendimento",
+              "2 horas antes",
+              "12 horas antes",
+              "24 horas antes"
+            ],
+            "rows": [
+              [
+                "8h",
+                "6h do mesmo dia",
+                "20h da véspera",
+                "8h da véspera"
+              ],
+              [
+                "14h",
+                "12h do mesmo dia",
+                "2h da madrugada",
+                "14h da véspera"
+              ],
+              [
+                "19h",
+                "17h do mesmo dia",
+                "7h do mesmo dia",
+                "19h da véspera"
+              ]
+            ]
+          }
+        },
+        {
+          "ul": [
+            "**24 horas antes** é a escolha mais segura para a maioria: a mensagem chega na véspera, em horário comercial, e sobra tempo para você encaixar outro cliente se alguém desmarcar.",
+            "**2 horas antes** serve para quem só abre depois das 9h e tem serviço curto, como corte e unha. O cliente já está no dia, mas a vaga liberada fica difícil de preencher.",
+            "Evite antecedências como 12 horas, que caem de madrugada para os horários da tarde."
+          ]
+        },
+        {
+          "tip": "Quem marca com menos antecedência do que o lembrete não recebe o lembrete. Com 24 horas, o cliente que agenda de manhã para a tarde do mesmo dia recebe só a confirmação. Por isso a confirmação precisa ser completa, com data, hora e link para remarcar."
+        }
+      ]
+    },
+    {
+      "h2": "O que escrever no lembrete para o cliente avisar antes de faltar",
+      "blocks": [
+        {
+          "ol": [
+            "Comece pelo nome do cliente e diga de cara o dia, o horário, o serviço e o profissional.",
+            "Peça o aviso de forma direta e explique o motivo: a vaga vai para outro cliente que está esperando.",
+            "Diga como avisar: respondendo a mensagem ou pelo link do agendamento.",
+            "Seja curto. O cliente lê no meio do dia, pela notificação."
+          ]
+        },
+        {
+          "p": "No Mostralo, as palavras entre chaves são trocadas sozinhas no envio: {cliente}, {profissional}, {servico}, {data}, {horario} e {valor}. Copie o modelo e cole no campo do lembrete."
+        },
+        {
+          "templates": [
+            {
+              "title": "Lembrete na véspera (24 horas antes)",
+              "text": "Oi, {cliente}! Passando para lembrar do seu horário: {servico} com {profissional}, no dia {data}, às {horario}. Se não puder vir, responda esta mensagem o quanto antes, assim o horário vai para outro cliente que está esperando uma vaga. Até lá!"
+            },
+            {
+              "title": "Lembrete no mesmo dia (2 horas antes)",
+              "text": "Oi, {cliente}! Hoje às {horario} você tem {servico} com {profissional}. Já estamos te esperando. Se surgir algum imprevisto, responda aqui agora para a gente liberar a vaga para outra pessoa."
+            },
+            {
+              "title": "Confirmação na hora do agendamento",
+              "text": "Oi, {cliente}! Seu horário está marcado: {servico} com {profissional}, no dia {data}, às {horario}. Precisa remarcar ou cancelar? Use este link até 24 horas antes: {link}. Como chegar: {localizacao}"
+            }
+          ]
+        },
+        {
+          "p": "As respostas chegam no WhatsApp da loja. Se elas aparecem à noite, quando ninguém está no balcão, uma [mensagem de ausência com chatbot](https://siva.ia.br/guia/mensagem-de-ausencia-com-chatbot-whatsapp) avisa o cliente de que você responde no dia seguinte."
+        }
+      ]
+    },
+    {
+      "h2": "Confirmação, lembrete e aviso de cancelamento: o papel de cada mensagem",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Mensagem",
+              "Quando sai",
+              "Leva o link de remarcar",
+              "Para que serve"
+            ],
+            "rows": [
+              [
+                "Confirmação",
+                "uma vez, logo depois que o cliente agenda",
+                "sim, com {link}",
+                "resumo do horário e o caminho para remarcar ou cancelar"
+              ],
+              [
+                "Lembrete",
+                "as horas antes que você escolheu",
+                "não no texto simples; sim com as mensagens com botões",
+                "fazer o cliente lembrar e avisar se não puder vir"
+              ],
+              [
+                "Aviso de cancelamento",
+                "quando o cliente cancela pelo link ou você cancela avisando",
+                "sim, para agendar de novo",
+                "trazer o cliente de volta para outro dia"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "No lembrete de texto simples, os campos {link} e {localizacao} ficam em branco. Por isso, ponha o link de remarcar e o endereço na confirmação e peça a resposta no lembrete. Se preferir que o lembrete leve o caminho, ligue as **mensagens com botões**: o lembrete ganha os botões Ver meu agendamento e Como chegar, com a assinatura Agendado pelo Mostralo no rodapé."
+        },
+        {
+          "p": "O cliente remarca e cancela pela página do agendamento até o limite que você definir, por exemplo 24 horas antes. Quem tem horário fixo toda semana pode ficar numa série, como explicado no guia de [agendamento recorrente](/guia/agendamento-recorrente-cliente-fixo)."
+        }
+      ]
+    },
+    {
+      "h2": "Como ligar o lembrete de agendamento no WhatsApp pelo Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Conecte o WhatsApp da loja ao Mostralo. Em Configurações de Agendamento, aba Comunicação, aparece WhatsApp conectado quando está tudo certo.",
+            "Ligue Confirmação de agendamento e cole o texto da confirmação, com {link}.",
+            "Ligue Lembrete de agendamento, escolha quantas horas antes enviar (para a mensagem sair certa, fique entre 1 e 24 horas) e cole o texto do lembrete.",
+            "Ligue o Aviso de cancelamento, que já leva o link para agendar de novo.",
+            "Na aba Automação, defina o limite para o cliente cancelar e remarcar sozinho.",
+            "Se quiser os botões, coloque o seu número em Telefones de teste, faça um agendamento com ele e use Testar lembrete. Gostou? Apague a lista e ligue Mensagens com botões para todos.",
+            "No dia, marque Não veio em quem faltou. Assim você acompanha o número do mês."
+          ]
+        },
+        {
+          "tip": "O lembrete não sai para agendamento cancelado, concluído, marcado como não compareceu ou com sinal ainda pendente. Se você cobra sinal, o cliente só recebe o lembrete depois que o sinal for confirmado."
+        },
+        {
+          "p": "Veja como isso se encaixa em cada tipo de agenda nos guias de [barbearia](/guia/agenda-online-para-barbearia), [salão de beleza](/guia/agenda-para-salao-de-beleza) e [nail designer](/guia/agenda-para-nail-designer), ou todos em [Agendamento](/conteudos/categoria/agendamento)."
+        }
+      ]
+    },
+    {
+      "h2": "O cliente faltou mesmo assim: o que fazer",
+      "blocks": [
+        {
+          "ul": [
+            "Mande uma mensagem no mesmo dia, sem bronca, com o link da sua página de agendamento para escolher outro horário.",
+            "Na segunda falta, coloque uma etiqueta no cliente, como explicado em [etiquetas de clientes](/guia/etiquetas-de-clientes), para a equipe saber antes de encaixar.",
+            "Para quem falta sempre, ou para serviço longo, peça sinal na reserva. O guia de [agenda para estúdio de tatuagem](/guia/agenda-para-estudio-de-tatuagem) mostra como o sinal funciona."
+          ]
+        },
+        {
+          "templates": [
+            {
+              "title": "Mensagem para quem não veio",
+              "text": "Oi, [nome]! Sentimos sua falta hoje às [horario]. Aconteceu alguma coisa? Se quiser marcar outro dia, escolha o horário por aqui: [link da sua página de agendamento]. Da próxima vez, se não puder vir, é só avisar respondendo o lembrete."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: lembrete de agendamento no WhatsApp sem mandar mensagem um por um",
+    "p": [
+      "Com o Mostralo, o cliente marca pela sua página, recebe a confirmação na hora com o link para remarcar e o lembrete no WhatsApp da sua loja nas horas antes que você escolher, com o texto que você escrever. Cada profissional tem a própria agenda e você vê no painel quem veio e quem faltou. A gente deixa tudo pronto para você. [Começar no Mostralo](/signup)."
+    ],
+    "bullets": [
+      "Confirmação, lembrete e aviso de cancelamento automáticos no WhatsApp da loja",
+      "Antecedência do lembrete e texto das mensagens do seu jeito",
+      "Link para o cliente remarcar ou cancelar sozinho, dentro do prazo que você definir",
+      "Agenda por profissional, sinal na reserva e marcação de quem não veio"
+    ]
+  },
+  "faq": [
+    [
+      "Quantas horas antes mandar o lembrete de agendamento?",
+      "Para a maioria dos negócios, 24 horas antes: a mensagem chega na véspera, no mesmo horário do atendimento, e dá tempo de preencher a vaga se o cliente desmarcar. Duas horas antes funciona para serviço curto em quem abre depois das 9h."
+    ],
+    [
+      "O lembrete pode ir com o link para o cliente remarcar?",
+      "No Mostralo, o link de remarcar vai na confirmação, que sai assim que o cliente agenda. No lembrete de texto simples o link fica em branco; com as mensagens com botões ligadas, o lembrete leva o botão Ver meu agendamento."
+    ],
+    [
+      "O cliente recebe lembrete se agendar no mesmo dia?",
+      "Só se ele agendar antes do horário em que o lembrete sairia. Com lembrete de 24 horas, quem marca hoje para hoje recebe apenas a confirmação."
+    ],
+    [
+      "O que escrever no lembrete para reduzir faltas?",
+      "Data, horário, serviço e profissional, e um pedido claro para avisar se não puder vir, explicando que a vaga vai para outro cliente. Num estudo com 218 mil consultas, o texto que explicava o efeito da falta reduziu as faltas de 21,1% para 14,2%."
+    ],
+    [
+      "De qual número sai o lembrete?",
+      "Do WhatsApp da própria loja, conectado ao Mostralo. As respostas dos clientes chegam nesse mesmo número."
+    ]
+  ],
+  "sources": [
+    [
+      "Prefeitura de Porto Alegre: mais de 45 mil consultas especializadas perdidas por faltas em 2025 (12/03/2026)",
+      "https://prefeitura.poa.br/sms/noticias/mais-de-45-mil-consultas-especializadas-foram-perdidas-por-faltas-de-pacientes-em-2025"
+    ],
+    [
+      "Berliner Senderey e outros, It's how you say it: Systematic A/B testing of digital messaging cut hospital no-show rates, PLoS ONE (2020)",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7310733"
+    ],
+    [
+      "Farias e outros, SMS reminder to reduce absenteeism at healthcare appointments, Diabetology & Metabolic Syndrome (2015)",
+      "https://dmsjournal.biomedcentral.com/articles/10.1186/1758-5996-7-S1-A258"
+    ]
+  ],
+  "related": [
+    "agendamento-recorrente-cliente-fixo",
+    "agenda-online-para-barbearia",
+    "agenda-para-salao-de-beleza",
+    "agenda-para-nail-designer",
+    "etiquetas-de-clientes",
+    "agenda-para-estudio-de-tatuagem"
+  ]
+}

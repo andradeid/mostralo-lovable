@@ -1,0 +1,363 @@
+{
+  "slug": "app-de-agenda-para-profissional",
+  "title": "App de agenda para profissional: cada um vê a sua",
+  "h1": "App de agenda para profissional: cada barbeiro, manicure ou cabeleireira com a própria agenda no celular e aviso de horário novo",
+  "description": "App de agenda para profissional: cada um vê só os próprios horários no celular, com aviso de agendamento novo e cancelado, sem depender de recado.",
+  "excerpt": "Como dar a cada profissional da equipe um app de agenda no celular com só os horários dele, aviso de agendamento novo e cancelado mesmo com o app fechado, e os combinados que evitam confusão.",
+  "date": "2026-12-13",
+  "readMinutes": 8,
+  "category": "Agendamento",
+  "keywords": [
+    "app de agenda para profissional",
+    "aplicativo de agenda para barbeiro",
+    "agenda do profissional no celular",
+    "aviso de agendamento novo",
+    "agenda individual por profissional",
+    "app para salão de beleza equipe"
+  ],
+  "image": "/images/guias/app-de-agenda-para-profissional.jpg",
+  "imageAlt": "Barbeiro de avental ao lado da cadeira, entre um cliente e outro, olhando no celular o aviso de agendamento novo no app de agenda para profissional",
+  "audio": {
+    "src": "/audio/guias/app-de-agenda-para-profissional.mp3",
+    "duration": 683.6,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 44.71,
+        "target": "s1"
+      },
+      {
+        "t": 122.9,
+        "target": "s2"
+      },
+      {
+        "t": 200.97,
+        "target": "s3"
+      },
+      {
+        "t": 280.64,
+        "target": "s4"
+      },
+      {
+        "t": 379.72,
+        "target": "s5"
+      },
+      {
+        "t": 469.16,
+        "target": "s6"
+      },
+      {
+        "t": 560.39,
+        "target": "s7"
+      },
+      {
+        "t": 629.66,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Um **app de agenda para profissional** coloca no celular de cada barbeiro, manicure, cabeleireira ou terapeuta só os horários dele, com aviso na hora quando entra um agendamento novo ou quando alguém cancela. Assim ninguém depende de recado da recepção para saber quem é o próximo cliente.",
+    "Neste guia você vê o que esse app precisa ter, como fica a tela do profissional no Mostralo, como funciona o aviso com o app fechado, o passo a passo para colocar a equipe e os combinados que evitam cancelamento sem aviso ao cliente."
+  ],
+  "sections": [
+    {
+      "h2": "Por que o profissional precisa da agenda no celular",
+      "blocks": [
+        {
+          "p": "Em salão, barbearia, estúdio ou clínica com mais de um profissional, a agenda costuma morar no computador da recepção ou no celular do dono. O profissional só fica sabendo do horário novo quando alguém lembra de avisar. Funciona até o dia em que o recado não chega."
+        },
+        {
+          "ul": [
+            "O cliente marca pela página às dez da noite e o profissional só descobre quando o cliente já está na porta.",
+            "Um cliente cancela e ninguém avisa: o profissional chega cedo para um horário que não existe mais.",
+            "O profissional pergunta toda hora quem é o próximo, e a recepção vira central de recados.",
+            "O encaixe que podia entrar no horário livre se perde, porque ninguém viu que ele ficou livre."
+          ]
+        },
+        {
+          "p": "Exemplo: um salão com 4 profissionais, 10 atendimentos por dia cada um, 26 dias no mês, tem 1.040 horários. Se 1 recado em cada 40 chegar atrasado ou não chegar, são 26 horários com problema no mês. Com um serviço médio de R$ 50, são R$ 1.300 em atendimento atrasado, encaixe perdido ou cliente esperando."
+        },
+        {
+          "img": "/images/guias/app-de-agenda-para-profissional-2.jpg",
+          "alt": "App de agenda para profissional: o cliente marca, o Mostralo manda o horário para a agenda do profissional escolhido e o celular dele avisa, mesmo com o app fechado",
+          "caption": "App de agenda para profissional: do horário marcado ao aviso no celular de quem vai atender."
+        }
+      ]
+    },
+    {
+      "h2": "O que um app de agenda para profissional precisa ter",
+      "blocks": [
+        {
+          "p": "Antes de escolher, confira se o app resolve o dia a dia de quem atende, e não só o do dono."
+        },
+        {
+          "table": {
+            "head": [
+              "O que precisa",
+              "Por que importa",
+              "No Mostralo"
+            ],
+            "rows": [
+              [
+                "Só a agenda dele",
+                "Foco e privacidade: não vê os clientes dos colegas nem o caixa",
+                "Sim, o login de profissional abre direto em Minha agenda"
+              ],
+              [
+                "Aviso de agendamento novo",
+                "Saber na hora, sem depender de recado",
+                "Sim, com toque na tela aberta e notificação com o app fechado"
+              ],
+              [
+                "Aviso de cancelamento",
+                "O horário livre pode virar encaixe",
+                "Sim, o aviso diz que o horário ficou livre"
+              ],
+              [
+                "Telefone e observação do cliente",
+                "Ligar se o cliente atrasar e ler o que ele pediu",
+                "Sim, com toque no número para ligar"
+              ],
+              [
+                "Confirmar e concluir",
+                "A agenda do dia fica certa",
+                "Sim, Confirmar, Sinal recebido, Concluir e Cancelar"
+              ],
+              [
+                "Visão de dia, semana e mês",
+                "Planejar o dia seguinte e as folgas",
+                "Sim"
+              ],
+              [
+                "Funcionar no celular que a equipe tem",
+                "Ninguém vai comprar celular novo para trabalhar",
+                "Android pela Google Play; no iPhone, pelo navegador e sem aviso com ele fechado"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "O Android está em quase 9 de cada 10 celulares no Brasil: 88,48% em novembro de 2026, segundo o StatCounter. Por isso o app do Mostralo começou por ele."
+        }
+      ]
+    },
+    {
+      "h2": "Como fica a agenda no celular do profissional",
+      "blocks": [
+        {
+          "p": "O profissional instala o app **Mostralo: Pedidos e Agenda** na Google Play, entra com o e-mail e a senha dele e cai direto em Minha agenda, com o nome dele e o da loja no topo. É o mesmo app que a loja usa para pedidos, mas o login de profissional mostra só a agenda."
+        },
+        {
+          "ul": [
+            "Abas Dia, Semana e Mês, botão Hoje e Ir para, para pular para qualquer data.",
+            "Cada horário mostra início e fim, serviço, nome do cliente, telefone (um toque e o celular liga) e a observação que o cliente escreveu.",
+            "Situação de cada horário: Pendente, Confirmado, Concluído, Cancelado ou Não compareceu.",
+            "Horário pendente tem os botões Confirmar e Cancelar. Se a reserva espera sinal, o botão vira Sinal recebido.",
+            "Horário confirmado tem os botões Concluir e Cancelar.",
+            "Com a tela aberta, a agenda se atualiza sozinha a cada 30 segundos."
+          ]
+        },
+        {
+          "p": "O que ele não vê: a agenda dos colegas, os pedidos da loja, o caixa e os relatórios. O celular registrado por um profissional nunca recebe pedidos, mesmo que a loja também venda pelo [cardápio digital ou loja virtual](/funcionalidades)."
+        }
+      ]
+    },
+    {
+      "h2": "Aviso de agendamento novo, mesmo com o app fechado",
+      "blocks": [
+        {
+          "p": "O aviso funciona para agendamento de qualquer origem: o cliente marcando pela página, a recepção marcando no painel ou uma série semanal de [cliente fixo](/guia/agendamento-recorrente-cliente-fixo)."
+        },
+        {
+          "table": {
+            "head": [
+              "Situação do celular",
+              "Como o profissional fica sabendo"
+            ],
+            "rows": [
+              [
+                "App aberto na tela",
+                "Toque, vibração e aviso Novo agendamento com o nome do cliente, o dia e o horário"
+              ],
+              [
+                "App em segundo plano ou fechado",
+                "O celular confere a cada 30 segundos e mostra uma notificação no canal Agendamentos"
+              ],
+              [
+                "Cliente cancelou",
+                "Aviso Cancelado com o nome do cliente e o recado de que o horário ficou livre"
+              ],
+              [
+                "Celular sem internet por mais de 30 minutos",
+                "Não chega notificação dos horários desse intervalo, mas eles aparecem na agenda ao abrir o app"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Enquanto o aviso com o app fechado está ligado, fica uma notificação fixa na barra do celular com o nome da loja e a frase avisando agendamentos. Se ela sumiu, o aviso parou."
+        },
+        {
+          "tip": "Nos celulares com Android 14 ou mais novo, o aviso com o app fechado só liga se o profissional permitir **Dispositivos próximos** e **Notificações** quando o app pedir. O app pede a primeira porque é o mesmo que imprime pedidos na impressora térmica. Se negou sem querer, dá para liberar nas configurações do Android, em Apps, Mostralo, Permissões."
+        }
+      ]
+    },
+    {
+      "h2": "Passo a passo: colocar a equipe no app",
+      "blocks": [
+        {
+          "ol": [
+            "No painel, vá em **Agendamento > Profissionais > Novo Profissional** e preencha nome, e-mail (é o login dele), especialidade, comissão e WhatsApp.",
+            "Em Acesso ao painel do profissional, escolha Enviar convite (recomendado), para ele criar a própria senha, ou Definir a senha agora.",
+            "Profissional já cadastrado e sem acesso: no menu do cartão dele, toque em Enviar convite de acesso, informe o e-mail, toque em Gerar link e depois em Enviar no WhatsApp ou Copiar mensagem. O link vale por 7 dias.",
+            "O profissional abre o link e cria a senha.",
+            "Ele instala o Mostralo: Pedidos e Agenda na Google Play e entra com o e-mail e a senha.",
+            "Na primeira abertura, ele permite Notificações e Dispositivos próximos.",
+            "Nas configurações do Android, deixe a bateria do app sem restrição, para o sistema não desligar o aviso.",
+            "Faça um teste: com o app dele fechado, marque um horário para ele pela sua página de agendamento usando o seu telefone como cliente. O aviso deve chegar em até meio minuto. Depois cancele o teste no painel."
+          ]
+        },
+        {
+          "p": "Folga, férias e horário de cada um continuam no painel do dono: horário de trabalho no cadastro do profissional e ausências no menu Bloqueios. Veja como montar a agenda da equipe em [agenda online para barbearia](/guia/agenda-online-para-barbearia) e [agenda para salão de beleza](/guia/agenda-para-salao-de-beleza)."
+        }
+      ]
+    },
+    {
+      "h2": "Quem cancela e outros combinados da equipe",
+      "blocks": [
+        {
+          "p": "O app deixa o profissional cancelar um horário. Só que o cancelamento feito pelo celular do profissional **não manda o aviso automático ao cliente**. O aviso de cancelamento pelo WhatsApp sai quando a loja cancela pelo painel ou quando o próprio cliente cancela pelo link do agendamento."
+        },
+        {
+          "ul": [
+            "Combine que o profissional não cancela pelo app: ele pede para a recepção cancelar no painel, que já avisa o cliente.",
+            "Se a equipe for pequena e cada um cuida dos próprios clientes, o profissional cancela e avisa o cliente na conversa, com o modelo abaixo.",
+            "Mudar o horário: o cliente faz pelo link do agendamento, dentro do prazo da loja; pela recepção, cancela e marca de novo.",
+            "Marque Concluir ao fim de cada atendimento, para a agenda do dia mostrar o que foi feito. A conta da comissão está em [comissão de barbeiro](/guia/comissao-de-barbeiro)."
+          ]
+        },
+        {
+          "templates": [
+            {
+              "title": "Aviso para a equipe sobre o app",
+              "text": "Pessoal, a partir de segunda a agenda de cada um fica no celular. Vou mandar um link para cada um criar a senha. Instalem o app Mostralo Pedidos e Agenda na Google Play, entrem com o e-mail e permitam as notificações. Agendamento novo e cancelamento vão aparecer direto para vocês. Cancelamento continua comigo na recepção, para o cliente receber o aviso."
+            },
+            {
+              "title": "Profissional precisando remarcar um cliente",
+              "text": "Oi, [nome do cliente], aqui é [seu nome], do [nome do salão]. Tive um imprevisto e não vou conseguir te atender [dia] às [horário]. Posso te encaixar [opção 1] ou [opção 2]? Me diz qual fica melhor que eu já ajusto aqui."
+            }
+          ]
+        },
+        {
+          "tip": "Salão parceiro: pela Lei 13.352 de 2016, o contrato de parceria precisa trazer, entre outros pontos, o percentual retido pelo salão, as condições de pagamento por tipo de serviço e as responsabilidades de cada parte pelo bom atendimento dos clientes. Vale escrever ali quem pode cancelar e remarcar horário. Este guia é informativo e não substitui o seu contador ou advogado."
+        }
+      ]
+    },
+    {
+      "h2": "Privacidade: cada profissional vê só os próprios clientes",
+      "blocks": [
+        {
+          "p": "A Lei Geral de Proteção de Dados pede que o uso de dados pessoais fique no mínimo necessário para a finalidade (artigo 6º, inciso III) e que a empresa tome medidas para evitar acesso não autorizado (artigo 46). Agenda separada por profissional ajuda nas duas coisas: cada um vê nome, telefone e observação só de quem vai atender."
+        },
+        {
+          "table": {
+            "head": [
+              "Quem",
+              "O que vê no app"
+            ],
+            "rows": [
+              [
+                "Dono",
+                "Aba Agenda com a loja inteira e, se a loja vende, Pedidos, Produtos e Impressora"
+              ],
+              [
+                "Recepção (atendente)",
+                "Agenda da loja inteira; Pedidos só se o acesso dele incluir pedidos"
+              ],
+              [
+                "Profissional",
+                "Só a própria agenda, sem pedidos, sem caixa e sem os clientes dos colegas"
+              ]
+            ]
+          }
+        },
+        {
+          "ul": [
+            "Cada pessoa com o próprio login. Nada de senha da loja compartilhada no celular de todo mundo.",
+            "Quando alguém sai da equipe, marque o profissional como inativo e troque a senha do acesso dele em Editar Profissional.",
+            "Lembrete ao cliente sai do WhatsApp da loja, não do celular do profissional: veja [lembrete de agendamento no WhatsApp](/guia/lembrete-de-agendamento-whatsapp)."
+          ]
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: agenda da loja no painel e a de cada profissional no celular dele",
+    "p": [
+      "Com o Mostralo, o cliente marca pela sua página, o horário cai na agenda do profissional escolhido e ele recebe o aviso no celular, mesmo com o app fechado. Você e a recepção veem a loja inteira; cada profissional vê só a dele. A gente deixa tudo pronto para você. [Começar no Mostralo](/signup)."
+    ],
+    "bullets": [
+      "App Mostralo: Pedidos e Agenda na Google Play, com login próprio para cada profissional",
+      "Aviso de agendamento novo e de cancelamento, com o app aberto ou fechado",
+      "Convite por link para cada profissional criar a própria senha",
+      "Agenda por profissional, lembrete e confirmação no WhatsApp da loja, sinal na reserva e comissão"
+    ]
+  },
+  "faq": [
+    [
+      "Cada profissional precisa de um login próprio?",
+      "Sim. O dono cadastra o profissional com o e-mail dele e manda o convite por link, que vale por 7 dias. Com o login de profissional, o app abre só a agenda dele."
+    ],
+    [
+      "O profissional recebe aviso com o app fechado?",
+      "Sim, no Android. O celular confere a cada 30 segundos e mostra a notificação de agendamento novo ou cancelado. Ele precisa permitir Notificações e, no Android 14 ou mais novo, Dispositivos próximos."
+    ],
+    [
+      "Funciona no iPhone?",
+      "O app está na Google Play, para Android. No iPhone o profissional acessa o painel dele pelo navegador, mas sem aviso com o navegador fechado."
+    ],
+    [
+      "O profissional consegue ver os pedidos ou o caixa da loja?",
+      "Não. O celular registrado por um profissional recebe só a agenda dele, nunca os pedidos, e ele não vê caixa, relatórios nem os clientes dos colegas."
+    ],
+    [
+      "Se o profissional cancelar pelo app, o cliente fica sabendo?",
+      "Não automaticamente. O aviso de cancelamento pelo WhatsApp sai quando a loja cancela pelo painel ou o cliente cancela pelo link. Combine que o cancelamento fica com a recepção ou que o profissional avisa o cliente na conversa."
+    ],
+    [
+      "Dá para usar o mesmo app para pedidos e agenda?",
+      "Sim. O dono e a recepção veem as abas conforme o que a loja usa: Agenda para quem agenda e Pedidos, Produtos e Impressora para quem vende."
+    ]
+  ],
+  "sources": [
+    [
+      "StatCounter: participação dos sistemas operacionais de celular no Brasil (novembro de 2026)",
+      "https://gs.statcounter.com/os-market-share/mobile/brazil"
+    ],
+    [
+      "Lei 13.352/2016 (Lei do Salão Parceiro), Câmara dos Deputados",
+      "https://www2.camara.leg.br/legin/fed/lei/2016/lei-13352-27-outubro-2016-783851-publicacaooriginal-151331-pl.html"
+    ],
+    [
+      "Lei 13.709/2018 (LGPD), texto atualizado, Câmara dos Deputados",
+      "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html"
+    ],
+    [
+      "Agência Sebrae: setor de beleza cresce 18% em 2025 e deve atentar para a Lei do Salão Parceiro (27/02/2026)",
+      "https://agenciasebrae.com.br/economia-e-politica/com-crescimento-de-18-em-2025-setor-de-beleza-deve-atentar-para-aplicacao-da-lei-do-salao-parceiro/"
+    ]
+  ],
+  "related": [
+    "agenda-online-para-barbearia",
+    "agenda-para-salao-de-beleza",
+    "comissao-de-barbeiro",
+    "lembrete-de-agendamento-whatsapp",
+    "agendamento-recorrente-cliente-fixo",
+    "agenda-para-nail-designer"
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "slug": "loja-virtual-de-personalizados",
+  "title": "Loja virtual de personalizados: do pedido à arte aprovada",
+  "h1": "Loja virtual de personalizados: como vender canecas, camisetas e topos de bolo sem refazer pedido",
+  "description": "Loja virtual de personalizados: como cadastrar opções, quanto cobrar numa caneca, como aprovar a arte, o que não pode estampar e como tratar troca e defeito.",
+  "excerpt": "Como montar uma loja virtual de personalizados que recebe o pedido pago, pega o nome e a foto certos, aprova a arte antes de produzir e entrega no prazo, com a conta de uma caneca.",
+  "date": "2026-12-14",
+  "readMinutes": 9,
+  "category": "Por segmento",
+  "keywords": [
+    "loja virtual de personalizados",
+    "vender personalizados online",
+    "loja de canecas personalizadas",
+    "como vender camisetas personalizadas",
+    "aprovação de arte personalizado",
+    "quanto cobrar caneca personalizada"
+  ],
+  "image": "/images/guias/loja-virtual-de-personalizados.jpg",
+  "imageAlt": "Dona de loja de personalizados no ateliê com prensa térmica, canecas brancas, camisetas e topos de bolo, olhando no celular um pedido da loja virtual de personalizados",
+  "audio": {
+    "src": "/audio/guias/loja-virtual-de-personalizados.mp3",
+    "duration": 675.0,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0,
+        "target": "intro"
+      },
+      {
+        "t": 51.35,
+        "target": "s1"
+      },
+      {
+        "t": 119.02,
+        "target": "s2"
+      },
+      {
+        "t": 201.81,
+        "target": "s3"
+      },
+      {
+        "t": 283.24,
+        "target": "s4"
+      },
+      {
+        "t": 363.03,
+        "target": "s5"
+      },
+      {
+        "t": 448.3,
+        "target": "s6"
+      },
+      {
+        "t": 531.57,
+        "target": "s7"
+      },
+      {
+        "t": 611.84,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Uma loja virtual de personalizados funciona quando o cliente escolhe o produto e as opções sozinho, paga antes, manda o nome ou a foto num só lugar e aprova a arte antes de você produzir. O que dá prejuízo nesse ramo não é falta de pedido: é caneca refeita por nome errado, arte esperando resposta e prazo estourado.",
+    "Este guia mostra o que a loja precisa ter, como cadastrar um produto com opções, a conta de uma caneca que fecha, um jeito simples de aprovar a arte, o que você não pode estampar e como tratar troca e defeito. No fim, o passo a passo para montar tudo no Mostralo."
+  ],
+  "sections": [
+    {
+      "h2": "O que uma loja virtual de personalizados precisa ter",
+      "blocks": [
+        {
+          "p": "Quem compra personalizado quer ver um exemplo pronto, saber quanto custa cada opção e quando fica pronto. Se ele precisa perguntar tudo isso no WhatsApp, metade desiste no meio da conversa. A loja resolve o básico e deixa para a conversa só a arte."
+        },
+        {
+          "table": {
+            "head": [
+              "O que o cliente precisa",
+              "Como a loja resolve"
+            ],
+            "rows": [
+              [
+                "Ver como fica",
+                "Várias fotos por produto, com exemplos de arte já feitos"
+              ],
+              [
+                "Escolher tamanho, cor e acabamento",
+                "Opções prontas, cada uma com o seu preço"
+              ],
+              [
+                "Dizer o nome, a frase ou o tema",
+                "Campo de observações do pedido, explicado na descrição do produto"
+              ],
+              [
+                "Saber quando fica pronto",
+                "Prazo de produção em dias úteis mostrado antes de pagar"
+              ],
+              [
+                "Pagar sem enrolação",
+                "Pix ou cartão no próprio pedido"
+              ],
+              [
+                "Buscar ou receber",
+                "Retirada no ateliê ou entrega na sua região"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Camiseta tem uma particularidade: você precisa da peça lisa de cada tamanho em estoque. Vale controlar isso por tamanho, como uma loja de roupas faz com a [grade de estoque por cor e tamanho](/guia/grade-de-estoque-cor-e-tamanho)."
+        }
+      ]
+    },
+    {
+      "h2": "Como cadastrar um produto personalizado: fotos, opções e o texto do cliente",
+      "blocks": [
+        {
+          "p": "Pense em cada produto como uma base com escolhas por cima. A caneca é a base; o tamanho, a cor da alça e o nome são escolhas. Cadastrar assim evita o cliente pedir \"uma caneca\" e você descobrir depois que ele queria a de alça rosa com caixinha."
+        },
+        {
+          "ul": [
+            "**Fotos:** a primeira mostra o produto pronto; as outras, artes de exemplo e a embalagem.",
+            "**Tamanhos com preço próprio:** caneca de 325 ml e de 450 ml, camiseta infantil e adulta.",
+            "**Escolhas obrigatórias:** cor da alça, tipo de letra, com ou sem caixa de presente, cada uma com o valor que soma no preço.",
+            "**Descrição:** o que o cliente deve mandar (nome, frase, foto), o tamanho máximo do texto e o prazo.",
+            "**Texto do cliente:** peça para escrever o nome e a frase no campo de observações do pedido, na hora de finalizar."
+          ]
+        },
+        {
+          "tip": "No Mostralo, o texto da personalização vai no campo \"Observações do pedido\", na finalização, com até 500 caracteres. O cliente não envia foto pela loja: a foto vem pelo WhatsApp, depois do pedido. Escreva isso na descrição do produto para ninguém se perder."
+        }
+      ]
+    },
+    {
+      "h2": "Quanto cobrar: a conta de uma caneca personalizada",
+      "blocks": [
+        {
+          "p": "Muita gente põe preço olhando a concorrência e esquece o próprio tempo e a perda. Exemplo: uma loja que vende caneca de cerâmica de 325 ml com nome."
+        },
+        {
+          "table": {
+            "head": [
+              "Item",
+              "Valor (R$)"
+            ],
+            "rows": [
+              [
+                "Caneca branca de cerâmica",
+                "9,00"
+              ],
+              [
+                "Papel e tinta de sublimação",
+                "1,50"
+              ],
+              [
+                "Caixa e papel de seda",
+                "3,50"
+              ],
+              [
+                "Energia da prensa",
+                "0,30"
+              ],
+              [
+                "Perda: 1 em cada 20 sai com defeito",
+                "0,70"
+              ],
+              [
+                "Total de material",
+                "15,00"
+              ],
+              [
+                "Seu tempo: 20 minutos a R$ 30 por hora",
+                "10,00"
+              ],
+              [
+                "Custo total",
+                "25,00"
+              ],
+              [
+                "Taxa do pagamento online (exemplo de 4% sobre R$ 45)",
+                "1,80"
+              ],
+              [
+                "Preço de venda",
+                "45,00"
+              ],
+              [
+                "Sobra por caneca",
+                "18,20"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "A sobra de R$ 18,20 é cerca de 40% do preço. Se a mesma caneca sai por R$ 35, sobram R$ 8,60 depois da taxa: o dobro de trabalho para o mesmo lucro. Confira a taxa da sua forma de pagamento e refaça a conta com os seus números. O jeito de chegar no preço está em [como calcular margem de lucro](/guia/como-calcular-margem-de-lucro)."
+        }
+      ]
+    },
+    {
+      "h2": "Arte e aprovação: o passo que evita refazer pedido",
+      "blocks": [
+        {
+          "p": "Nome errado aprovado pelo cliente é problema dele; nome errado que ninguém aprovou é prejuízo seu. Por isso a arte só vai para a prensa depois de um \"aprovado\" por escrito."
+        },
+        {
+          "ol": [
+            "O pedido chega pago, com as escolhas e o texto nas observações.",
+            "Você chama o cliente no WhatsApp pelo telefone do pedido e pede a foto, se houver.",
+            "Manda a prova da arte em imagem, com o texto que será impresso escrito por extenso.",
+            "Só produz depois do \"aprovado\". Se ele pedir ajuste, combine quantas alterações estão incluídas.",
+            "Avisa quando ficar pronto, com o horário de retirada ou a previsão de entrega."
+          ]
+        },
+        {
+          "img": "/images/guias/loja-virtual-de-personalizados-2.jpg",
+          "alt": "Diagrama da loja virtual de personalizados: cliente escolhe as opções e paga, a loja pede a foto, envia a prova da arte, produz depois da aprovação e entrega dentro do prazo em dias úteis",
+          "caption": "Loja virtual de personalizados: o prazo precisa caber a conversa da arte, não só a produção."
+        },
+        {
+          "p": "Conte o tempo da aprovação dentro do prazo que a loja mostra. Se a produção leva 3 dias úteis e o cliente costuma demorar 2 para aprovar, anuncie 5. A conta completa está em [prazo de produção de encomenda personalizada](/guia/prazo-de-producao-encomenda-personalizada)."
+        },
+        {
+          "templates": [
+            {
+              "title": "Pedir a foto e confirmar o texto",
+              "text": "Oi, [nome]! Recebemos o seu pedido de [produto]. Para começar a arte, me mande a foto aqui por esta conversa e confirme o texto que vai impresso: [texto do pedido]. Está escrito certinho?"
+            },
+            {
+              "title": "Enviar a prova da arte",
+              "text": "[nome], a arte do seu [produto] está pronta. Confira com calma o nome, a data e as cores. Se estiver tudo certo, responda APROVADO e eu já coloco em produção. O prazo conta a partir da aprovação."
+            },
+            {
+              "title": "Avisar que ficou pronto",
+              "text": "Oi, [nome]! Seu [produto] ficou pronto. Pode retirar [dia e horário] em [endereço], ou sai para entrega [dia]. Obrigada pela compra!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Personagem, marca e foto de terceiros: o que não pode estampar",
+      "blocks": [
+        {
+          "p": "Topo de bolo do personagem do momento e caneca com escudo de time vendem muito, mas desenho e personagem são obras protegidas. A Lei de Direitos Autorais diz que depende de autorização prévia e expressa do autor reproduzir a obra, no todo ou em parte. Marca registrada também tem dono."
+        },
+        {
+          "p": "Não é ameaça teórica. Em 2023, a 2ª Câmara Reservada de Direito Empresarial do Tribunal de Justiça de São Paulo condenou um comerciante que vendia pela internet produtos com personagens infantis sem licença: dano moral de R$ 10 mil, mais o dano material a calcular."
+        },
+        {
+          "ul": [
+            "**Pode:** arte criada por você, foto e nome do próprio cliente, temas genéricos (fundo do mar, safári, futebol sem escudo).",
+            "**Pode, com nota:** papel, aplique ou topo licenciado comprado de quem tem a licença.",
+            "**Não pode:** personagem, logotipo de marca ou escudo baixado da internet, mesmo que o cliente peça."
+          ]
+        },
+        {
+          "tip": "Este guia é informativo e não substitui orientação jurídica. Na dúvida sobre um tema, ofereça uma versão com arte própria ou peça orientação a um advogado de propriedade intelectual."
+        }
+      ]
+    },
+    {
+      "h2": "Troca, defeito e arrependimento em produto personalizado",
+      "blocks": [
+        {
+          "p": "O Código de Defesa do Consumidor dá 7 dias para desistir de compra feita fora da loja e não traz exceção escrita para produto personalizado. Há decisão afastando esse direito: em 2019, a 1ª Turma Recursal dos Juizados Especiais do Distrito Federal entendeu que material fotográfico é produto personalíssimo. Mas é tema discutido, então deixe as regras claras antes da compra."
+        },
+        {
+          "table": {
+            "head": [
+              "Situação",
+              "O que fazer"
+            ],
+            "rows": [
+              [
+                "Erro da loja: nome diferente do aprovado, cor trocada",
+                "Refazer sem custo e no menor prazo"
+              ],
+              [
+                "Defeito: caneca trincada, estampa falhando",
+                "Refazer ou devolver o dinheiro"
+              ],
+              [
+                "Erro que o cliente aprovou na prova",
+                "Nova peça cobrada, com desconto se quiser"
+              ],
+              [
+                "Desistência antes de produzir",
+                "Devolver o valor; a arte ainda não custou material"
+              ],
+              [
+                "Desistência depois de produzir",
+                "Combinar caso a caso, seguindo o que estava escrito na loja"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Escreva essa política na descrição dos produtos e guarde a conversa da aprovação. Ela é a sua prova de que o texto impresso foi o combinado."
+        },
+        {
+          "tip": "Este guia é informativo e não substitui orientação jurídica. Na dúvida sobre um caso, consulte um advogado ou o Procon da sua cidade."
+        }
+      ]
+    },
+    {
+      "h2": "Passo a passo para abrir sua loja de personalizados no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Crie as categorias por ocasião: aniversário, casamento, chá de bebê, empresas.",
+            "Cadastre cada produto com várias fotos, o preço de custo e a descrição com o que o cliente deve mandar.",
+            "Use as variações para os tamanhos e os grupos de adicionais para cor, letra e embalagem, marcando os obrigatórios.",
+            "Para camisetas, ligue a grade de tamanhos com o estoque das peças lisas.",
+            "Em Configurações da loja, na parte de Entrega, preencha o prazo de produção em dias úteis, já contando a aprovação da arte.",
+            "Ligue o pagamento: Pix da loja, Pix com QR Code automático ou o [Mercado Pago no cardápio digital](/guia/mercado-pago-no-cardapio-digital), que também vale para a loja virtual.",
+            "Defina a retirada no ateliê e as zonas de entrega da sua cidade.",
+            "Faça um pedido de teste, do carrinho até a observação aparecer no painel."
+          ]
+        },
+        {
+          "p": "Uma limitação para saber antes: o Mostralo entrega por zona na sua região e por retirada, sem cálculo de frete dos Correios. Para pedidos de empresa em quantidade, veja também [encomenda para confraternização de empresa](/guia/encomenda-para-confraternizacao-de-empresa). Os recursos estão em [funcionalidades](/funcionalidades)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: sua loja de personalizados com pedido pago, opções certas e prazo à vista",
+    "p": [
+      "Com o Mostralo, sua loja de personalizados ganha uma loja virtual com o seu endereço, onde o cliente vê as fotos, escolhe tamanho, cor e acabamento, escreve o texto da personalização e paga no Pix ou no cartão. O pedido chega no painel com tudo anotado e com a data limite de produção, e você acompanha cada encomenda até a entrega. Sem comissão por pedido (o pagamento online tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias."
+    ],
+    "bullets": [
+      "Produtos com várias fotos, tamanhos e escolhas obrigatórias com preço",
+      "Prazo de produção em dias úteis mostrado antes de pagar",
+      "Pix e cartão no próprio pedido, com retirada ou entrega por zona",
+      "Preço de custo e margem de cada produto no painel"
+    ]
+  },
+  "faq": [
+    [
+      "Preciso de site próprio para vender personalizados?",
+      "Não precisa de site feito do zero. Uma loja virtual com o seu endereço, fotos, opções e pagamento já resolve a maior parte das perguntas e deixa o WhatsApp só para a arte."
+    ],
+    [
+      "Como o cliente manda o nome e a foto na loja virtual?",
+      "O nome e a frase vão no campo de observações do pedido, na hora de finalizar. A foto vem pelo WhatsApp, quando você chama o cliente para montar a arte."
+    ],
+    [
+      "Posso vender caneca ou topo de bolo com personagem?",
+      "Só com licença. Personagem, desenho e marca têm dono, e reproduzir sem autorização pode gerar indenização. Use arte própria, temas genéricos ou material licenciado comprado com nota."
+    ],
+    [
+      "Produto personalizado tem direito de arrependimento?",
+      "A lei não traz exceção escrita para personalizado, e há decisões nos dois sentidos. Deixe a política de troca clara na loja e devolva o valor se a desistência vier antes de produzir."
+    ],
+    [
+      "Quanto tempo de prazo devo colocar?",
+      "O tempo de produção mais o tempo que o cliente costuma levar para aprovar a arte. Se produz em 3 dias úteis e a aprovação leva 2, anuncie 5."
+    ]
+  ],
+  "sources": [
+    [
+      "Câmara dos Deputados: Lei 9.610/1998, Lei de Direitos Autorais (art. 29)",
+      "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html"
+    ],
+    [
+      "Migalhas: comerciante indenizará por vender produtos com personagens sem licença (TJ/SP, 16/01/2023)",
+      "https://www.migalhas.com.br/quentes/380058/comerciante-indenizara-por-vender-produtos-com-personagens-sem-licenca"
+    ],
+    [
+      "TJDFT: informativo 401, mercadoria personalíssima e direito de arrependimento (2019)",
+      "https://www.tjdft.jus.br/consultas/jurisprudencia/informativos/2019/informativo-de-jurisprudencia-n-401/contrato-de-servicos-e-produtos-fotograficos-2013-mercadoria-personalissima-2013-inaplicabilidade-do-direito-de-arrependimento"
+    ]
+  ],
+  "related": [
+    "prazo-de-producao-encomenda-personalizada",
+    "como-calcular-margem-de-lucro",
+    "loja-virtual-de-roupas",
+    "encomenda-de-kit-festa",
+    "mercado-pago-no-cardapio-digital",
+    "encomenda-para-confraternizacao-de-empresa"
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "slug": "sistema-para-hortifruti",
+  "title": "Sistema para hortifruti: quilo no caixa e cesta no link",
+  "h1": "Sistema para hortifruti: venda por quilo no caixa, cesta da semana pelo link e compra na medida do pedido",
+  "description": "Sistema para hortifruti: o que vender por quilo, pacote ou unidade, como montar a cesta da semana, a conta que fecha e a entrega por bairro sem sobra.",
+  "excerpt": "Como o hortifruti vende por quilo no caixa, fecha a cesta da semana pelo link antes de ir à Ceasa e compra só o que já foi pedido. Com a conta da cesta, a regra de troca e o passo a passo.",
+  "date": "2026-12-15",
+  "readMinutes": 9,
+  "category": "Por segmento",
+  "keywords": [
+    "sistema para hortifruti",
+    "sistema para sacolão",
+    "programa para hortifruti",
+    "cesta da semana hortifruti",
+    "hortifruti delivery",
+    "vender frutas e verduras online"
+  ],
+  "image": "/images/guias/sistema-para-hortifruti.jpg",
+  "imageAlt": "Dono de hortifruti confere um pedido no celular enquanto monta caixas com alface, tomate, banana e cenoura ao lado da balança: rotina organizada por um sistema para hortifruti",
+  "audio": {
+    "src": "/audio/guias/sistema-para-hortifruti.mp3",
+    "duration": 657.1,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0,
+        "target": "intro"
+      },
+      {
+        "t": 59.83,
+        "target": "s1"
+      },
+      {
+        "t": 137.22,
+        "target": "s2"
+      },
+      {
+        "t": 220.61,
+        "target": "s3"
+      },
+      {
+        "t": 295.12,
+        "target": "s4"
+      },
+      {
+        "t": 367.75,
+        "target": "s5"
+      },
+      {
+        "t": 440.3,
+        "target": "s6"
+      },
+      {
+        "t": 518.69,
+        "target": "s7"
+      },
+      {
+        "t": 600.08,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Um bom **sistema para hortifruti** faz duas coisas ao mesmo tempo: vende por quilo no caixa, com o valor calculado pelo peso, e recebe pedidos pelo link, com pacote de peso certo e cesta da semana. A segunda parte é a que mais ajuda o lucro, porque você vende antes de comprar e vai à Ceasa com a lista fechada.",
+    "Neste guia você vê o que vender por quilo, por pacote e por unidade, a rotina da cesta da semana, a conta completa de uma cesta, a regra para trocar item quando o preço dispara, o que guardar sobre a origem da mercadoria e o passo a passo no Mostralo. Os preços são exemplos para você trocar pelos seus."
+  ],
+  "sections": [
+    {
+      "h2": "O que um sistema para hortifruti precisa resolver",
+      "blocks": [
+        {
+          "p": "Hortifruti perde dinheiro em silêncio: na fruta que amassa, na folha que murcha e no peso digitado errado. Na Pesquisa de Eficiência Operacional da Abras de 2026, com dados de 2025, a perda média da seção de frutas, legumes, verduras e ovos foi de 5,04% nos supermercados convencionais do país e de 7,62% nos de Minas Gerais."
+        },
+        {
+          "table": {
+            "head": [
+              "Situação",
+              "O problema",
+              "O que o sistema faz"
+            ],
+            "rows": [
+              [
+                "Caixa",
+                "Peso e preço calculados de cabeça",
+                "Produto por quilo: digita o peso e o valor sai pronto"
+              ],
+              [
+                "Pedido pelo celular",
+                "Lista solta na conversa, sem preço",
+                "Loja online com pacote, unidade e cesta com preço"
+              ],
+              [
+                "Compra na Ceasa",
+                "Compra no palpite e sobra na banca",
+                "Cestas vendidas antes mostram quanto comprar"
+              ],
+              [
+                "Preço que muda toda semana",
+                "Cliente vê o preço velho",
+                "Preço trocado no cadastro vale no caixa e no link"
+              ],
+              [
+                "Entrega",
+                "Taxa inventada na hora",
+                "Zonas com taxa definida e horário marcado"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "A conta do preço do quilo com a quebra e as regras da balança estão no guia de [produto por quilo no PDV](/guia/produto-por-quilo-no-pdv). Aqui o foco é juntar o caixa com a venda pelo link."
+        }
+      ]
+    },
+    {
+      "h2": "Quilo, pacote ou unidade: como vender cada item no link",
+      "blocks": [
+        {
+          "p": "No balcão, o cliente vê a balança. No link, ele precisa saber antes quanto vai pagar. Por isso, cada tipo de produto pede um jeito de vender:"
+        },
+        {
+          "table": {
+            "head": [
+              "Produto",
+              "No caixa",
+              "No link"
+            ],
+            "rows": [
+              [
+                "Tomate, batata, cebola, laranja",
+                "Por quilo, com o peso digitado",
+                "Pacote fechado de 500 g, 1 kg ou 2 kg"
+              ],
+              [
+                "Mamão, melão, abacate",
+                "Por quilo",
+                "Por unidade, com o peso aproximado na descrição"
+              ],
+              [
+                "Melancia",
+                "Por quilo",
+                "Inteira, metade ou um quarto, cada uma com o seu preço"
+              ],
+              [
+                "Alface, couve, cheiro-verde",
+                "Por unidade ou maço",
+                "Por unidade ou maço"
+              ],
+              [
+                "Ovos, mel, tempero embalado",
+                "Por unidade",
+                "Por unidade"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Pacote fechado tem que ter o peso que você anunciou. O Código de Defesa do Consumidor, no artigo 19, responsabiliza o vendedor quando o conteúdo é menor do que o indicado, respeitadas as variações naturais do produto, e o cliente pode pedir o abatimento ou o complemento do peso. Na separação, pese na balança e deixe passar alguns gramas, nunca faltar."
+        },
+        {
+          "tip": "No Mostralo, o produto marcado como vendido por quilo pede o peso no caixa, mas no link cada unidade vale 1 kg, porque o cliente não digita gramas. Escreva 1 kg no nome do produto e crie itens separados para os pacotes de 500 g e 2 kg, lembrando de mudar o preço deles quando o quilo mudar."
+        }
+      ]
+    },
+    {
+      "h2": "Cesta da semana: venda primeiro, compre depois",
+      "blocks": [
+        {
+          "p": "A cesta da semana é um produto só, com preço fechado e itens que mudam conforme a safra. O cliente resolve a feira em um toque e você sabe quantas caixas comprar. Exemplo de rotina para entregar na sexta:"
+        },
+        {
+          "ol": [
+            "**Segunda:** veja o que está bom e barato, escolha os itens, atualize a foto e a descrição da cesta e mande o link para os clientes.",
+            "**Terça e quarta:** receba os pedidos, já pagos ou com pagamento na entrega. Quarta à noite, encerre as vendas da cesta.",
+            "**Quinta cedo:** vá à Ceasa com a quantidade exata: 30 cestas com 1 kg de tomate são 30 kg de tomate, mais o da banca.",
+            "**Quinta à tarde:** monte as caixas por bairro. O pesado vai embaixo; folha e fruta madura, em cima.",
+            "**Sexta:** entregue por região e libere a retirada no balcão com horário."
+          ]
+        },
+        {
+          "img": "/images/guias/sistema-para-hortifruti-2.jpg",
+          "alt": "Diagrama do sistema para hortifruti com a rotina da cesta da semana: segunda escolhe os itens, terça e quarta vende pelo link, quinta compra e monta, sexta entrega, com a conta da cesta de R$ 44,90",
+          "caption": "Sistema para hortifruti: a rotina da cesta da semana e a conta de uma cesta (valores de exemplo)"
+        },
+        {
+          "p": "Comece com dois tamanhos no máximo, um para casal e um para família, e um limite de cestas que a sua equipe consegue montar. Vinte cestas bem montadas fazem mais propaganda do que cinquenta atrasadas. Para conversar com os clientes sobre o que chegou no dia, o blog do SIVA tem um guia de [WhatsApp para sacolão e hortifruti](https://siva.ia.br/guia/whatsapp-para-sacolao-hortifruti)."
+        }
+      ]
+    },
+    {
+      "h2": "A conta da cesta da semana, item por item",
+      "blocks": [
+        {
+          "p": "Exemplo de cesta para família, com nove itens. O custo já considera a quebra de cada produto:"
+        },
+        {
+          "table": {
+            "head": [
+              "Item",
+              "Custo",
+              "Preço no balcão",
+              "Compra para 30 cestas"
+            ],
+            "rows": [
+              [
+                "Batata, 1 kg",
+                "R$ 3,50",
+                "R$ 5,99",
+                "30 kg"
+              ],
+              [
+                "Cebola, 500 g",
+                "R$ 2,00",
+                "R$ 3,50",
+                "15 kg"
+              ],
+              [
+                "Tomate, 1 kg",
+                "R$ 4,70",
+                "R$ 7,99",
+                "30 kg"
+              ],
+              [
+                "Cenoura, 500 g",
+                "R$ 1,50",
+                "R$ 2,50",
+                "15 kg"
+              ],
+              [
+                "Banana, 1 kg",
+                "R$ 3,50",
+                "R$ 5,99",
+                "30 kg"
+              ],
+              [
+                "Laranja, 2 kg",
+                "R$ 5,00",
+                "R$ 7,98",
+                "60 kg"
+              ],
+              [
+                "Mamão, 1 unidade",
+                "R$ 5,50",
+                "R$ 8,90",
+                "30 unidades"
+              ],
+              [
+                "Alface, 1 unidade",
+                "R$ 2,00",
+                "R$ 3,50",
+                "30 unidades"
+              ],
+              [
+                "Cheiro-verde, 1 maço",
+                "R$ 1,50",
+                "R$ 2,50",
+                "30 maços"
+              ],
+              [
+                "Total",
+                "R$ 29,20",
+                "R$ 48,85",
+                "nenhum"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Vendida por R$ 44,90, a cesta sai R$ 3,95 mais barata do que os itens soltos, cerca de 8% de vantagem para o cliente. Para você, tirando o custo de R$ 29,20 e R$ 1,50 de embalagem, sobram R$ 14,20 por cesta, ou 31,6% do preço."
+        },
+        {
+          "p": "Com 30 cestas na semana, são R$ 1.347,00 de venda e R$ 426,00 de sobra antes de entrega, taxa de pagamento, impostos e despesas da loja. E essa mercadoria já tem dono: não fica na banca esperando comprador. Para colocar as despesas na conta, use o guia de [margem de lucro](/guia/como-calcular-margem-de-lucro)."
+        }
+      ]
+    },
+    {
+      "h2": "Preço que muda toda semana: a regra de troca da cesta",
+      "blocks": [
+        {
+          "p": "O preço do hortifruti muda muito de um mês para o outro. No boletim da Conab divulgado em 26 de novembro de 2026, em outubro o tomate subiu 23,87% no atacado e a cebola, 14,1%, enquanto a cenoura caiu 19,21% e a banana, 9,92%. Em janeiro de 2026, mês de chuva, a alface subiu mais de 36% e a melancia caiu quase 30%."
+        },
+        {
+          "p": "Na cesta do exemplo, um tomate 23,87% mais caro leva o custo do quilo de R$ 4,70 para R$ 5,82. É R$ 1,12 a menos por cesta e R$ 33,60 em 30 cestas. Você tem três saídas:"
+        },
+        {
+          "ul": [
+            "**Trocar o item:** sai meio quilo de tomate e entra meio quilo de cenoura, que está barata.",
+            "**Trocar a fruta da semana:** o item mais caro dá lugar ao que está em safra.",
+            "**Mudar o preço da cesta:** só para os próximos pedidos. Quem já pagou recebe pelo preço que comprou."
+          ]
+        },
+        {
+          "p": "Escreva a regra na descrição da cesta, para a troca nunca ser surpresa, e pergunte sobre alergia e o que a pessoa não come:"
+        },
+        {
+          "templates": [
+            {
+              "title": "Regra de troca na descrição",
+              "text": "Cesta com 9 itens da semana, para entrega ou retirada na sexta. Se algum item não chegar bom, trocamos por outro do mesmo valor ou maior e avisamos antes. Não come algum item ou tem alergia? Escreva nas observações do pedido."
+            },
+            {
+              "title": "Aviso de troca",
+              "text": "Oi, [nome]! O mamão desta semana não chegou bom e não vou mandar fruta ruim para você. Posso trocar por melão na sua cesta, sem mudar o preço? Se preferir, devolvo o valor do item."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "De onde veio a fruta: o que guardar para a fiscalização",
+      "blocks": [
+        {
+          "p": "Fruta, legume e verdura frescos precisam ter origem conhecida. A Instrução Normativa Conjunta 2, de 2018, da Anvisa e do Ministério da Agricultura, vale da roça até o varejo. Para quem vende no balcão, o resumo é este:"
+        },
+        {
+          "ul": [
+            "**Guarde a nota de cada compra,** com fornecedor, produto, quantidade, lote e data. A norma pede os registros por 18 meses depois da validade ou da expedição do produto.",
+            "**Saiba dizer quem produziu.** Na venda a granel, você precisa informar à fiscalização o nome do produtor ou da unidade que juntou os lotes e o país de origem.",
+            "**Não jogue a etiqueta da caixa fora** antes de anotar os dados. Uma foto da etiqueta junto com a foto da nota já organiza a semana."
+          ]
+        },
+        {
+          "tip": "Este guia é informativo e não substitui a orientação da vigilância sanitária da sua cidade. Fruta cortada, salada pronta e polpa têm regras próprias de manipulação: pergunte antes de vender."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar o hortifruti no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "**Caixa por quilo:** em Produtos, ligue Vendido por quilo nos itens pesados. No PDV, o operador digita o peso que a balança mostrou e o valor sai calculado.",
+            "**Categorias do link:** frutas, legumes, folhas, pacotes e cestas. Cadastre os pacotes e as unidades com foto real e preço.",
+            "**Cesta da semana:** crie um produto para cada tamanho, ligue o controle de estoque e coloque o limite, por exemplo 30. Cada pedido baixa uma cesta, e no zero ela fica indisponível sozinha.",
+            "**Extras da cesta:** use um grupo de adicionais com ovos, mel ou uma fruta a mais, cada um com o seu preço.",
+            "**Dia da entrega:** em Configurações da loja, na parte de Entrega, ligue os Pedidos Agendados. Com 36 horas de antecedência mínima, quem pede até quarta às 20h ainda marca sexta às 8h, e na quinta de manhã a sexta já não aparece. Limite também as encomendas por horário.",
+            "**Entrega:** desenhe as zonas no mapa com a taxa de cada uma, pela conta do guia de [taxa de entrega](/guia/como-calcular-taxa-de-entrega), e defina o pedido mínimo.",
+            "**Cliente de toda semana:** marque com uma etiqueta, como no guia de [etiquetas de clientes](/guia/etiquetas-de-clientes), para saber a quem mandar o link na segunda."
+          ]
+        },
+        {
+          "p": "Três limites para saber antes. O Mostralo não se conecta à balança: o peso é digitado. Produto por quilo não tem controle de estoque. E não existe assinatura automática: a cesta é um pedido novo a cada semana, por isso o aviso de segunda faz diferença. A antecedência vale para todos os pedidos agendados da loja, não só para a cesta."
+        },
+        {
+          "p": "Se você também vende mercearia com código de barras, veja o [sistema para mercadinho](/guia/sistema-para-mercadinho) e a página para [supermercados e mercadinhos](/nicho-supermercados). Os recursos estão em [funcionalidades](/funcionalidades)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: o sistema para hortifruti que vende no caixa e no link",
+    "p": [
+      "Com o Mostralo, seu hortifruti vende por quilo no caixa e recebe pelo link os pacotes, as folhas e a cesta da semana, com limite de cestas, dia marcado e entrega por região. Os pedidos do seu link não pagam comissão por pedido (receber online pelo Mostralo tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "PDV com produto vendido por quilo e valor calculado pelo peso digitado",
+      "Cesta da semana com preço fechado, extras e limite de quantidade",
+      "Pedidos agendados com antecedência mínima, para entrega ou retirada",
+      "Zonas de entrega com taxa, pedido mínimo e etiquetas para o cliente fixo"
+    ]
+  },
+  "faq": [
+    [
+      "Qual o melhor sistema para hortifruti pequeno?",
+      "O que vende por quilo no caixa com o valor calculado pelo peso, recebe pedidos pelo link com pacote e cesta de preço fechado, aceita dia de entrega marcado e tem taxa por região. Também ajuda usar o mesmo cadastro de produtos no caixa e no link."
+    ],
+    [
+      "Como vender frutas e verduras online se o peso varia?",
+      "Use pacotes fechados de 500 g, 1 kg ou 2 kg para tomate, batata e laranja, venda mamão e melão por unidade com o peso aproximado e folhas por maço. O pacote precisa ter, no mínimo, o peso anunciado."
+    ],
+    [
+      "Quanto cobrar por uma cesta da semana?",
+      "Some o custo de cada item já com a quebra, junte a embalagem e compare com o preço dos itens soltos. No exemplo do guia, uma cesta com custo de R$ 29,20 vendida a R$ 44,90 sai cerca de 8% mais barata para o cliente e deixa R$ 14,20 antes das despesas."
+    ],
+    [
+      "Posso trocar um item da cesta sem avisar o cliente?",
+      "O certo é avisar. Deixe a regra de troca na descrição da cesta, troque por item de valor igual ou maior e fale com o cliente antes da entrega, principalmente por causa de alergia. Se ele não quiser a troca, devolva o valor do item."
+    ],
+    [
+      "O Mostralo lê a balança e tem assinatura de cesta?",
+      "Não. O operador digita o peso mostrado na balança e o Mostralo calcula o valor. A cesta é um pedido novo a cada semana, sem renovação automática."
+    ]
+  ],
+  "sources": [
+    [
+      "Abras: perdas em frutas, legumes e verduras na Pesquisa de Eficiência Operacional 2026 (30/06/2026)",
+      "https://www.abras.com.br/comites/eficiencia-operacional/noticias/35086/minas-gerais-recupera-eficiencia-operacional"
+    ],
+    [
+      "Diário do Comércio: Conab, preços de hortaliças e frutas no atacado em outubro (26/11/2026)",
+      "https://diariodocomercio.com.br/agronegocio/conab-queda-de-precos-em-outubro/"
+    ],
+    [
+      "Rádio Gov: preços de frutas e hortaliças nas Ceasas em janeiro, dados da Conab (25/02/2026)",
+      "https://radiogov.ebc.com.br/programas/e-noticia/precos-de-frutas-e-hortalicas-caem-nas-ceasas-em-janeiro"
+    ],
+    [
+      "Agência Brasil: rastreabilidade de vegetais frescos, da produção ao varejo (INC 2/2018)",
+      "https://agenciabrasil.ebc.com.br/economia/noticia/2018-08/sistema-de-rastreabilidade-de-vegetais-fresco-ja-esta-em-vigor"
+    ]
+  ],
+  "related": [
+    "produto-por-quilo-no-pdv",
+    "sistema-para-mercadinho",
+    "sistema-para-acougue",
+    "como-calcular-taxa-de-entrega",
+    "cesta-de-natal-por-encomenda",
+    "etiquetas-de-clientes"
+  ]
+}

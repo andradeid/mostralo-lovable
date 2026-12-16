@@ -1,0 +1,382 @@
+{
+  "slug": "sistema-para-pet-shop",
+  "title": "Sistema para pet shop: loja de ração e banho juntos",
+  "h1": "Sistema para pet shop: ração, acessórios e banho e tosa no mesmo link, com estoque e agenda em ordem",
+  "description": "Sistema para pet shop: venda ração e acessórios e marque banho e tosa no mesmo link, com a conta do saco a granel, o estoque mínimo e a rotina da visita.",
+  "excerpt": "Como juntar a loja de ração e acessórios com a agenda de banho e tosa: a conta do cliente que só dá banho, saco fechado ou a granel, quando pedir ao fornecedor e o passo a passo no sistema.",
+  "date": "2026-12-16",
+  "readMinutes": 9,
+  "category": "Por segmento",
+  "keywords": [
+    "sistema para pet shop",
+    "programa para pet shop",
+    "controle de estoque pet shop",
+    "ração a granel pet shop",
+    "loja virtual para pet shop",
+    "agenda de banho e tosa online"
+  ],
+  "image": "/images/guias/sistema-para-pet-shop.jpg",
+  "imageAlt": "Dona de pet shop confere um pedido no celular no balcão, com um shih-tzu de banho tomado e um saco de ração ao lado: loja e banho e tosa organizados por um sistema para pet shop",
+  "audio": {
+    "src": "/audio/guias/sistema-para-pet-shop.mp3",
+    "duration": 749.3,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0,
+        "target": "intro"
+      },
+      {
+        "t": 49.31,
+        "target": "s1"
+      },
+      {
+        "t": 130.46,
+        "target": "s2"
+      },
+      {
+        "t": 202.73,
+        "target": "s3"
+      },
+      {
+        "t": 294.68,
+        "target": "s4"
+      },
+      {
+        "t": 379.59,
+        "target": "s5"
+      },
+      {
+        "t": 443.02,
+        "target": "s6"
+      },
+      {
+        "t": 544.7,
+        "target": "s7"
+      },
+      {
+        "t": 681.52,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Um bom **sistema para pet shop** junta as duas metades do negócio: a loja, com ração, petisco e acessório, e a agenda de banho e tosa. O tutor marca o banho e pede a ração pelo mesmo link, você separa tudo antes e o caixa baixa o estoque sozinho.",
+    "Neste guia você vê quanto vale o cliente que hoje só dá banho, a conta do saco fechado e da ração a granel, o dia certo de pedir ao fornecedor, a rotina de uma visita, o que a regra pede para ração e medicamento e o passo a passo no Mostralo. Os preços são exemplos para você trocar pelos seus."
+  ],
+  "sections": [
+    {
+      "h2": "O que um sistema para pet shop precisa resolver",
+      "blocks": [
+        {
+          "p": "O pet shop de bairro é o principal canal do setor. A Abempet projeta R$ 81 bilhões de faturamento em 2026, com 48% nos pequenos e médios pet shops, cerca de R$ 39 bilhões. E o cliente volta sempre: numa pesquisa do Sebrae com tutores do estado de São Paulo, em maio de 2024, 32% dos que compram em pequenos negócios compram a cada quinze dias e 35%, uma vez por mês."
+        },
+        {
+          "p": "O problema é que loja e banho costumam viver separados: um caderno para a agenda, outro para a ração e o resto na conversa do celular. Veja o que o sistema precisa juntar:"
+        },
+        {
+          "table": {
+            "head": [
+              "Situação",
+              "Sem sistema",
+              "Com sistema"
+            ],
+            "rows": [
+              [
+                "Banho e tosa",
+                "Tutor pergunta horário e espera resposta",
+                "Ele marca sozinho, só nos horários livres"
+              ],
+              [
+                "Ração que acabou",
+                "Ele compra no mercado do caminho",
+                "Pede pelo link e retira no dia do banho"
+              ],
+              [
+                "Prateleira",
+                "Você descobre que faltou na hora da venda",
+                "Alerta quando chega na quantidade mínima"
+              ],
+              [
+                "Caixa",
+                "Preço de cabeça e fila",
+                "Leitor de código de barras e valor certo"
+              ],
+              [
+                "Entrega",
+                "Taxa combinada na conversa",
+                "Zonas com taxa definida no pedido"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "O tempo de cada banho por porte e pelo está no guia de [agenda para banho e tosa](/guia/agenda-para-banho-e-tosa). Aqui o foco é a loja e o que acontece quando ela encontra a agenda."
+        }
+      ]
+    },
+    {
+      "h2": "Quanto vale o tutor que só dá banho e compra ração em outro lugar",
+      "blocks": [
+        {
+          "p": "Esse cliente já confia em você e já vai até a loja. Falta oferecer. Exemplo de um tutor com cão de porte pequeno, dois banhos por mês e um saco de ração de 3 kg, que dura cerca de 30 dias com 100 g por dia:"
+        },
+        {
+          "table": {
+            "head": [
+              "Item do mês",
+              "Venda",
+              "Custo do produto",
+              "Sobra do produto"
+            ],
+            "rows": [
+              [
+                "2 banhos de R$ 60,00",
+                "R$ 120,00",
+                "não é produto",
+                "não é produto"
+              ],
+              [
+                "Ração, saco de 3 kg",
+                "R$ 69,90",
+                "R$ 52,00",
+                "R$ 17,90"
+              ],
+              [
+                "Petisco",
+                "R$ 14,90",
+                "R$ 8,50",
+                "R$ 6,40"
+              ],
+              [
+                "Total",
+                "R$ 204,80",
+                "R$ 60,50",
+                "R$ 24,30"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "O mesmo tutor passa de R$ 120,00 para R$ 204,80 por mês, R$ 84,80 a mais, sem você gastar para achar cliente novo. Se 40 clientes do banho fizerem isso, são R$ 3.392,00 de venda e R$ 972,00 de sobra por mês, antes de impostos, taxa de pagamento e despesas da loja."
+        },
+        {
+          "p": "Para colocar essas despesas na conta, use o guia de [margem de lucro](/guia/como-calcular-margem-de-lucro). Ração costuma ter margem menor do que acessório e petisco, por isso vale oferecer os três juntos."
+        }
+      ]
+    },
+    {
+      "h2": "Ração a granel ou saco fechado: a conta que decide",
+      "blocks": [
+        {
+          "p": "A granel o quilo sai mais caro para o cliente e a sua margem é maior, mas só se o saco aberto vender inteiro. Exemplo com um saco de 15 kg que custa R$ 165,00, perda de 2% na pesagem e R$ 0,20 de saquinho por quilo:"
+        },
+        {
+          "table": {
+            "head": [
+              "Como vendeu",
+              "Entrou no caixa",
+              "Sobra"
+            ],
+            "rows": [
+              [
+                "Saco fechado a R$ 214,90",
+                "R$ 214,90",
+                "R$ 49,90 (23,2%)"
+              ],
+              [
+                "Granel a R$ 17,90 o quilo, vendeu 14,7 kg",
+                "R$ 263,13",
+                "R$ 95,19 (36,2%)"
+              ],
+              [
+                "Granel a R$ 17,90 o quilo, vendeu 10 kg e perdeu o resto",
+                "R$ 179,00",
+                "R$ 12,00 (6,7%)"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Nesse exemplo, o saco aberto só se paga depois de pouco mais de 9 kg vendidos. Três cuidados para não cair na última linha:"
+        },
+        {
+          "ul": [
+            "**Abra poucos sabores.** Deixe a granel só as rações que saem um saco inteiro em uma ou duas semanas.",
+            "**Um saco aberto por vez.** Termine o primeiro antes de abrir o próximo da mesma ração.",
+            "**Pote fechado e longe do sol.** Ração que pegou ar e umidade perde cheiro, e o cão recusa."
+          ]
+        },
+        {
+          "tip": "Ao abrir um saco para vender a granel, tire uma unidade do estoque do saco fechado na mesma hora. Senão o sistema mostra um saco que não existe mais."
+        }
+      ]
+    },
+    {
+      "h2": "Controle de estoque no pet shop: o dia certo de pedir a ração",
+      "blocks": [
+        {
+          "p": "Faltar a ração que o cão já come é pior do que faltar um brinquedo: o tutor não troca de marca para esperar você, ele troca de loja. A conta do estoque mínimo é simples: venda por dia vezes os dias que o fornecedor demora, mais uma folga."
+        },
+        {
+          "p": "Exemplo: você vende 26 sacos de uma ração por mês e abre 26 dias, então sai 1 saco por dia. O fornecedor entrega em 4 dias. São 4 sacos para o prazo mais 2 de folga, ou seja, quando restarem 6, é hora de pedir."
+        },
+        {
+          "ul": [
+            "**Cada tamanho é um produto.** A mesma ração em 3 kg e em 15 kg tem preço, código de barras e estoque próprios.",
+            "**Primeiro que vence, primeiro que sai.** Saco novo vai para trás na prateleira. Confira as datas uma vez por semana.",
+            "**Comece pelas campeãs.** Controle primeiro as 20 rações que mais saem e depois cadastre o resto.",
+            "**Lance toda compra.** A entrada com a nota atualiza a quantidade e mostra quando o custo subiu."
+          ]
+        },
+        {
+          "p": "O lançamento da compra e o custo médio estão no guia de [entrada de mercadoria](/guia/entrada-de-mercadoria-e-custo-medio), e a contagem semanal em 15 minutos, no de [controle de estoque](/guia/controle-de-estoque-para-delivery)."
+        }
+      ]
+    },
+    {
+      "h2": "Banho e ração na mesma visita: a rotina que vende sem empurrar",
+      "blocks": [
+        {
+          "p": "O melhor momento de vender ração é quando o tutor já vai até a loja. A rotina tem cinco passos:"
+        },
+        {
+          "ol": [
+            "**Marcou o banho** pelo link do pet shop, só nos horários livres.",
+            "**Pediu a ração** na loja do mesmo link, para retirar no dia do banho.",
+            "**Você separou** na véspera, numa prateleira com o nome do tutor e do pet.",
+            "**O pet chegou**, tomou banho e o pedido já estava pronto.",
+            "**Saiu com a ração na mão** e com o próximo banho marcado."
+          ]
+        },
+        {
+          "img": "/images/guias/sistema-para-pet-shop-2.jpg",
+          "alt": "Diagrama do sistema para pet shop com os cinco passos da visita, do banho marcado pelo link à ração retirada, e a conta do mês do tutor, de R$ 120,00 para R$ 204,80",
+          "caption": "Sistema para pet shop: banho e ração na mesma visita e a conta do mês de um tutor (valores de exemplo)"
+        },
+        {
+          "p": "Para quem esquece de pedir, mande uma mensagem curta antes do banho ou antes de a ração acabar. O blog do SIVA tem uma tabela de [quanto dura o saco de ração e quando lembrar o tutor](https://siva.ia.br/guia/whatsapp-para-pet-shop). Dois textos para copiar:"
+        },
+        {
+          "templates": [
+            {
+              "title": "Véspera do banho",
+              "text": "Oi, [nome do tutor]! Amanhã às [hora] tem banho do [nome do pet]. Quer que eu já deixe a ração separada para você levar? É só pedir por aqui: [link da loja]."
+            },
+            {
+              "title": "Ração perto de acabar",
+              "text": "Oi, [nome do tutor]! Pelas minhas contas, a ração do [nome do pet] acaba nesta semana. Separo o saco de [tamanho] para você retirar ou prefere receber em casa? Se não quiser mais estes avisos, é só me dizer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Ração, granel e medicamento: o que a regra pede",
+      "blocks": [
+        {
+          "p": "As regras mudam conforme o produto. O resumo para a loja que só revende:"
+        },
+        {
+          "ul": [
+            "**Ração fechada:** segundo as perguntas e respostas do Ministério da Agricultura sobre o Decreto 12.031, de 2024, loja que só vende ração não precisa de registro no ministério. Mesmo assim, pet shop pode ser fiscalizado.",
+            "**Ração a granel:** o decreto chama de venda a retalho. É abrir a embalagem, pesar e entregar porções pequenas, sem rótulo, ao consumidor final. Guarde o saco original com lote, validade e composição à vista do cliente.",
+            "**Produto vencido:** é considerado alterado e não pode ficar à venda, nem com desconto.",
+            "**Medicamento veterinário:** o Decreto 5.053, de 2004, exige embalagem original lacrada, sem fracionar, e receita quando a prescrição é obrigatória. A venda cabe a empresa registrada no ministério ou no órgão de defesa agropecuária do estado."
+          ]
+        },
+        {
+          "p": "Sobre o responsável técnico há um detalhe. O mesmo decreto fala em médico-veterinário para quem vende produto veterinário, mas o STJ decidiu, nos temas repetitivos 616 e 617, que a loja que vende medicamento, ração e acessório não é obrigada a se registrar no conselho de veterinária nem a contratar esse profissional. Antes de pôr medicamento na prateleira, pergunte à defesa agropecuária do seu estado o que ela exige."
+        },
+        {
+          "tip": "Este guia é informativo e não substitui a orientação da fiscalização ou de um advogado. Se o pet shop também tem consultório, as regras são outras: veja o guia de [agenda para clínica veterinária](/guia/agenda-para-clinica-veterinaria)."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar o pet shop no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "**Loja:** crie as categorias ração para cães, ração para gatos, petiscos, higiene e acessórios. Cada tamanho de saco é um produto com foto, preço e código de barras.",
+            "**Estoque:** ligue Controlar estoque, informe a quantidade e preencha o Alerta de Estoque Baixo com o seu mínimo. No exemplo, 6. A venda no caixa e o pedido do link baixam a mesma quantidade.",
+            "**Granel:** no cadastro, marque Vendido por quilo. No PDV, o operador digita o peso que a balança mostrou, como no guia de [produto por quilo](/guia/produto-por-quilo-no-pdv).",
+            "**Banho e tosa:** em Agendamento, crie um serviço para cada porte e pelo, com a duração, e a agenda de cada banhista e tosador. Ligue a confirmação e o lembrete no WhatsApp.",
+            "**Retirada e entrega:** em Configurações da loja, permita a retirada no local, ligue os Pedidos Agendados para o tutor escolher o horário e desenhe as zonas com a [taxa de entrega](/guia/como-calcular-taxa-de-entrega).",
+            "**Caixa:** no PDV, o leitor lê o código do saco e o produto entra na venda.",
+            "**Aviso da ração:** crie três etiquetas, como Ração começo, Ração meio e Ração fim do mês, e marque cada tutor pela data em que o saco acaba. Filtre a lista e fale com cada um. Veja o guia de [etiquetas de clientes](/guia/etiquetas-de-clientes)."
+          ]
+        },
+        {
+          "p": "Com produtos à venda, a página de agendamento mostra o botão Loja, e o tutor passa do banho para a ração com um toque. São dois registros: o banho fica na agenda e a ração, nos pedidos."
+        },
+        {
+          "p": "Cinco limites para saber antes. Não há ficha do pet: o nome e o porte vão nas observações. A venda no PDV não fica ligada ao nome do cliente, só o pedido pelo link ou o criado por você no painel. O estoque não controla validade, e produto por quilo não tem estoque. O peso é digitado, sem ligação com a balança. E no link o quilo é vendido inteiro, então escreva 1 kg no nome do produto."
+        },
+        {
+          "p": "Para vender pacote mensal de banhos, a lógica é a do [plano mensal](/guia/plano-mensal-de-lavagem), com limite de usos. Veja a página para [pet shop](/nicho-pet-shop) e todas as [funcionalidades](/funcionalidades)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: o sistema para pet shop que junta a loja e o banho",
+    "p": [
+      "Com o Mostralo, o tutor marca o banho e compra ração, petisco e acessório no link do seu pet shop, para retirar no dia do banho ou receber em casa. Você vê a agenda de cada tosador, vende no caixa com leitor e recebe alerta quando o estoque baixa. Os pedidos do seu link não pagam comissão por pedido (receber online pelo Mostralo tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Página de agendamento com botão para a loja de ração e acessórios",
+      "Agenda por banhista e tosador, com confirmação e lembrete no WhatsApp",
+      "Caixa com leitor de código de barras, venda por quilo e alerta de estoque baixo",
+      "Retirada com horário marcado e entrega por zona, com a taxa definida"
+    ]
+  },
+  "faq": [
+    [
+      "Qual o melhor sistema para pet shop pequeno?",
+      "O que junta a loja e a agenda de banho e tosa: o tutor marca o horário e compra ração pelo mesmo link, o caixa lê o código de barras, o estoque baixa sozinho e você recebe um alerta antes de faltar produto."
+    ],
+    [
+      "Vale a pena vender ração a granel?",
+      "Vale quando o saco aberto vende inteiro em pouco tempo. No exemplo do guia, o saco de 15 kg deixa R$ 49,90 fechado e R$ 95,19 a granel, mas só R$ 12,00 se você perder 5 kg. Deixe a granel só as rações que mais saem."
+    ],
+    [
+      "Pet shop precisa de registro no Ministério da Agricultura para vender ração?",
+      "Segundo as perguntas e respostas do ministério sobre o Decreto 12.031/2024, loja que só vende ração não precisa desse registro, mas pode ser fiscalizada. Para medicamento veterinário, a regra é outra: consulte a defesa agropecuária do seu estado."
+    ],
+    [
+      "Como calcular o estoque mínimo de ração?",
+      "Multiplique a venda por dia pelos dias que o fornecedor demora e some uma folga. Quem vende 1 saco por dia, espera 4 dias e quer 2 sacos de folga pede de novo quando restam 6."
+    ],
+    [
+      "O Mostralo tem ficha do pet e controle de validade?",
+      "Não. O nome, a raça e o porte do pet vão nas observações do agendamento, e a validade você confere na prateleira. O Mostralo controla a quantidade em estoque e avisa quando ela fica baixa."
+    ]
+  ],
+  "sources": [
+    [
+      "Giro News: setor pet projeta R$ 81 bilhões em 2026, dados da Abempet (23/09/2026)",
+      "https://gironews.com/negocios/setor-pet-projeta-faturamento-de-r-81-bilhoes-no-brasil-em-2026/"
+    ],
+    [
+      "Sebrae: consumo e necessidades dos donos dos pets, estado de São Paulo (maio de 2024)",
+      "https://datasebrae.com.br/wp-content/uploads/2024/08/Consumo-e-necessidades-dos-donos-dos-pets.pdf"
+    ],
+    [
+      "Câmara dos Deputados: Decreto 12.031/2024, alimentação animal e venda a retalho",
+      "https://www2.camara.leg.br/legin/fed/decret/2024/decreto-12031-28-maio-2024-795694-publicacaooriginal-171918-pe.html"
+    ],
+    [
+      "STJ: lojas de animais não precisam contratar veterinário nem se registrar em conselho (temas 616 e 617)",
+      "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2017/2017-05-15_08-11_Lojas-de-animais-nao-precisam-contratar-veterinarios-nem-se-registrar-em-conselho.aspx"
+    ]
+  ],
+  "related": [
+    "agenda-para-banho-e-tosa",
+    "natal-no-pet-shop",
+    "agenda-para-clinica-veterinaria",
+    "produto-por-quilo-no-pdv",
+    "controle-de-estoque-para-delivery",
+    "etiquetas-de-clientes"
+  ]
+}

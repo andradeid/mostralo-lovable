@@ -1,0 +1,426 @@
+{
+  "slug": "delivery-de-gas-e-agua",
+  "title": "Delivery de gás e água: pedido, taxa e casco em ordem",
+  "h1": "Delivery de gás e água: como receber o pedido certo, cobrar a entrega e não perder casco",
+  "description": "Delivery de gás e água sem prejuízo: pedido com ou sem casco, a conta de cada viagem, taxa por zona, o que a ANP proíbe e a conferência do fim do dia.",
+  "excerpt": "Como organizar a entrega de gás e água: cadastro com ou sem casco, quanto sobra em cada viagem, taxa por zona, regra da moto e da ANP e a conferência de cheios e vazios no fim do dia.",
+  "date": "2026-12-17",
+  "readMinutes": 9,
+  "category": "Delivery e pedidos",
+  "keywords": [
+    "delivery de gás e água",
+    "sistema para revenda de gás e água",
+    "taxa de entrega de gás",
+    "controle de vasilhames de gás e água",
+    "entrega de gás de moto",
+    "disk gás e água"
+  ],
+  "image": "/images/guias/delivery-de-gas-e-agua.jpg",
+  "imageAlt": "Dono de uma revenda confere no celular um pedido do delivery de gás e água, com galões azuis de um lado e botijões de 13 kg atrás de uma grade do outro",
+  "audio": {
+    "src": "/audio/guias/delivery-de-gas-e-agua.mp3",
+    "duration": 696.5,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0,
+        "target": "intro"
+      },
+      {
+        "t": 50.71,
+        "target": "s1"
+      },
+      {
+        "t": 119.22,
+        "target": "s2"
+      },
+      {
+        "t": 198.13,
+        "target": "s3"
+      },
+      {
+        "t": 259.89,
+        "target": "s4"
+      },
+      {
+        "t": 341.08,
+        "target": "s5"
+      },
+      {
+        "t": 442.98,
+        "target": "s6"
+      },
+      {
+        "t": 513.41,
+        "target": "s7"
+      },
+      {
+        "t": 643.95,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Para um **delivery de gás e água** dar lucro, resolva quatro coisas antes de a entrega sair: o pedido precisa dizer se o cliente tem o casco, a taxa precisa seguir a distância, cada viagem precisa levar mais de um item e os vazios precisam voltar contados.",
+    "Neste guia você vê como cadastrar a recarga e o casco, quanto sobra em cada tipo de viagem, como montar a taxa por zona, o que a regra pede para moto e para a revenda, a conferência do fim do dia e o passo a passo no Mostralo. Os preços das contas são exemplos para você trocar pelos seus."
+  ],
+  "sections": [
+    {
+      "h2": "O que muda no delivery de gás e água",
+      "blocks": [
+        {
+          "p": "Gás e água são quase iguais em toda loja, pesam muito e deixam pouco em cada venda. E a concorrência está perto: o Sindigás contava 59.639 revendas de gás autorizadas no país em 30 de junho de 2026 e 13 botijões entregues por segundo, de porta em porta."
+        },
+        {
+          "p": "Por isso o lucro não está em cobrar mais caro, e sim em errar menos. Os erros que mais custam:"
+        },
+        {
+          "table": {
+            "head": [
+              "O que dá errado",
+              "Quanto custa",
+              "Como evitar"
+            ],
+            "rows": [
+              [
+                "Cliente pediu a recarga e não tinha casco",
+                "Uma viagem perdida",
+                "Perguntar do casco no próprio pedido"
+              ],
+              [
+                "Moto foi longe por um galão",
+                "A entrega come a sobra",
+                "Taxa por zona e pedido mínimo"
+              ],
+              [
+                "Entregador saiu sem troco",
+                "Volta à loja ou venda fiada",
+                "Forma de pagamento e troco já no pedido"
+              ],
+              [
+                "Casco ficou na rua",
+                "A sobra de várias recargas",
+                "Conferir cheios e vazios todo dia"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Se a maior parte dos seus pedidos chega por conversa, o blog do SIVA tem um guia de [pedido de gás pelo WhatsApp](https://siva.ia.br/guia/pedido-de-gas-pelo-whatsapp), com o que responder sobre o Gás do Povo e textos de lembrete. Aqui o foco é o pedido pelo link e a conta da entrega."
+        }
+      ]
+    },
+    {
+      "h2": "Recarga, casco e galão: o cadastro que evita viagem perdida",
+      "blocks": [
+        {
+          "p": "O cliente escreve \"quero um gás\" e quase nunca diz se tem o botijão vazio. Deixe essa pergunta dentro do produto, como escolha obrigatória:"
+        },
+        {
+          "table": {
+            "head": [
+              "Produto",
+              "Escolha obrigatória",
+              "Preço de exemplo"
+            ],
+            "rows": [
+              [
+                "Recarga de gás 13 kg",
+                "Tenho o casco para trocar",
+                "R$ 116,00"
+              ],
+              [
+                "Recarga de gás 13 kg",
+                "Preciso do casco",
+                "R$ 116,00 + R$ 190,00 = R$ 306,00"
+              ],
+              [
+                "Recarga de água 20 litros",
+                "Tenho o galão para trocar",
+                "R$ 15,00"
+              ],
+              [
+                "Recarga de água 20 litros",
+                "Preciso do galão",
+                "R$ 15,00 + R$ 25,00 = R$ 40,00"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "O preço do gás do exemplo fica perto da média do país: R$ 116,34 o botijão de 13 kg, na pesquisa da ANP de 6 a 12 de dezembro de 2026. No seu bairro pode ser bem diferente: na mesma semana, as médias por cidade foram de R$ 93,32 a R$ 148,33."
+        },
+        {
+          "ul": [
+            "**Escreva o que o cliente recebe.** \"Recarga\" é só o conteúdo, na troca pelo vazio.",
+            "**Aceite casco de qualquer marca no gás.** A regra da ANP obriga a revenda a receber o vazio de qualquer distribuidora autorizada. Diga isso na descrição.",
+            "**Ponha o preço de balcão no produto** e deixe a entrega na taxa. Assim quem retira paga menos, sem você manter duas tabelas."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Quanto sobra em cada viagem do delivery de gás e água",
+      "blocks": [
+        {
+          "p": "A mesma viagem pode dar prejuízo ou pagar o dia. Exemplo com entrega que custa R$ 9,00 entre tempo do entregador e combustível, recarga de gás que deixa R$ 24,00 (vende a R$ 116,00 e custa R$ 92,00) e galão que deixa R$ 8,00 (vende a R$ 15,00 e custa R$ 7,00), sem cobrar taxa:"
+        },
+        {
+          "table": {
+            "head": [
+              "O que foi na viagem",
+              "Venda",
+              "Sobra do produto",
+              "Depois da entrega"
+            ],
+            "rows": [
+              [
+                "1 galão",
+                "R$ 15,00",
+                "R$ 8,00",
+                "prejuízo de R$ 1,00"
+              ],
+              [
+                "2 galões",
+                "R$ 30,00",
+                "R$ 16,00",
+                "R$ 7,00"
+              ],
+              [
+                "1 recarga de gás",
+                "R$ 116,00",
+                "R$ 24,00",
+                "R$ 15,00"
+              ],
+              [
+                "1 recarga e 2 galões",
+                "R$ 146,00",
+                "R$ 40,00",
+                "R$ 31,00"
+              ]
+            ]
+          }
+        },
+        {
+          "img": "/images/guias/delivery-de-gas-e-agua-2.jpg",
+          "alt": "Diagrama do delivery de gás e água com os cinco passos do pedido, do link à volta do casco vazio, e a sobra de cada viagem: um galão dá prejuízo de R$ 1,00 e uma recarga com dois galões deixa R$ 31,00",
+          "caption": "Delivery de gás e água: o caminho do pedido e quanto sobra em cada viagem (valores de exemplo, antes de impostos e despesas fixas)"
+        },
+        {
+          "p": "Juntar água e gás na mesma entrega dobra a sobra da viagem, de R$ 15,00 para R$ 31,00. Se 40 recargas do mês levarem dois galões juntos, são R$ 1.200,00 a mais de venda e R$ 640,00 de sobra, sem nenhuma viagem nova."
+        },
+        {
+          "p": "Refaça a tabela com os seus números. O custo da viagem sai da conta do guia de [taxa de entrega](/guia/como-calcular-taxa-de-entrega), e a sobra de cada produto, do guia de [margem de lucro](/guia/como-calcular-margem-de-lucro)."
+        },
+        {
+          "tip": "Ofereça a água junto, mas nunca como condição. A Resolução ANP 958, de 2023, proíbe condicionar a venda do botijão cheio à compra de outro produto ou serviço."
+        }
+      ]
+    },
+    {
+      "h2": "Taxa de entrega de gás e água por zona",
+      "blocks": [
+        {
+          "p": "Como a sobra é curta, uma taxa única erra para os dois lados: espanta quem mora perto e dá prejuízo com quem mora longe. Três faixas resolvem. Exemplo com uma recarga de gás por viagem:"
+        },
+        {
+          "table": {
+            "head": [
+              "Zona",
+              "Custo da viagem",
+              "Taxa",
+              "Sobra com 1 recarga"
+            ],
+            "rows": [
+              [
+                "Até 2 km",
+                "R$ 5,00",
+                "grátis",
+                "R$ 19,00"
+              ],
+              [
+                "De 2 a 4 km",
+                "R$ 9,00",
+                "R$ 5,00",
+                "R$ 20,00"
+              ],
+              [
+                "De 4 a 6 km",
+                "R$ 13,00",
+                "R$ 9,00",
+                "R$ 20,00"
+              ]
+            ]
+          }
+        },
+        {
+          "ul": [
+            "**Pedido mínimo baixo.** Com R$ 30,00, ninguém pede um galão só, dois galões passam e uma recarga de gás passa sozinha. Se o mínimo for maior que o preço da recarga, o cliente é obrigado a levar outra coisa, e aí você esbarra na regra da ANP.",
+            "**Retirada sempre ligada.** Quem quer economizar busca no balcão.",
+            "**Frete grátis a partir de um valor.** Um valor um pouco acima da recarga, como R$ 140,00, convida a pôr os dois galões. Veja a conta em [frete grátis a partir de um valor](/guia/frete-gratis-a-partir-de-um-valor).",
+            "**Água com hora marcada.** Galão raramente é urgente. Com horário escolhido, você junta as entregas do mesmo bairro numa saída só."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Moto, preço e casco vencido: o que a regra pede",
+      "blocks": [
+        {
+          "p": "Vender gás exige autorização da ANP. A água não passa pela ANP, mas segue a vigilância sanitária da sua cidade, e o garrafão tem prazo. O resumo do que mais pega na entrega:"
+        },
+        {
+          "ul": [
+            "**Moto:** a Resolução Contran 943, de 2022, proíbe levar botijão e galão direto na moto. Só pode com sidecar, com botijão de até 13 kg e galão de até 20 litros, ou em semirreboque, a carretinha. A carga não passa de 40 cm acima do assento, e não dá para usar sidecar e carretinha juntos.",
+            "**Preço e balança:** a revenda de gás mantém o painel de preços na entrada e uma balança para o cliente conferir o peso. Use no link o mesmo preço do painel.",
+            "**Marca:** quem é revendedor independente não pode usar marca, logotipo nem cores de distribuidora na propaganda. Isso vale para a foto e o banner da loja online.",
+            "**Depósito:** na área onde ficam os botijões não pode haver nenhum outro produto. Os galões de água ficam em outro lugar.",
+            "**Garrafão de água:** a vida útil é de três anos, com a data de validade impressa na parte de cima. A envasadora tem de rejeitar o vencido, então confira a data antes de aceitar o vazio na porta."
+          ]
+        },
+        {
+          "tip": "Este guia é informativo e não substitui a orientação da ANP, do Detran, dos bombeiros ou de um advogado. Para entrega em carro ou caminhonete, peça à sua distribuidora a lista do que é exigido."
+        }
+      ]
+    },
+    {
+      "h2": "Cheios e vazios: a conferência do fim do dia",
+      "blocks": [
+        {
+          "p": "O casco é seu dinheiro parado na rua. A conta é simples: cheios mais vazios tem de dar sempre o total de cascos, menos os que você vendeu. Exemplo com botijões de 13 kg:"
+        },
+        {
+          "table": {
+            "head": [
+              "Momento",
+              "Cheios",
+              "Vazios",
+              "Total"
+            ],
+            "rows": [
+              [
+                "Abertura do dia",
+                "40",
+                "10",
+                "50"
+              ],
+              [
+                "Depois de 22 recargas na troca",
+                "18",
+                "32",
+                "50"
+              ],
+              [
+                "Depois de 1 venda com casco",
+                "17",
+                "32",
+                "49"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Se a contagem da noite der 48, falta um. E custa caro: repor um casco de R$ 168,00 leva embora a sobra de 7 recargas de R$ 24,00. Três hábitos seguram isso:"
+        },
+        {
+          "ol": [
+            "**O entregador volta com os vazios** e só então o pedido é finalizado.",
+            "**Um casco emprestado vira anotação na hora,** com nome, telefone e data. Uma etiqueta Deve casco no cadastro do cliente ajuda a lembrar.",
+            "**A compra entra no estoque no mesmo dia,** com a nota: aumentam os cheios e saem os vazios entregues à distribuidora."
+          ]
+        },
+        {
+          "p": "O lançamento da compra está no guia de [entrada de mercadoria](/guia/entrada-de-mercadoria-e-custo-medio)."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar o delivery de gás e água no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "**Produtos:** cadastre Recarga de gás 13 kg e Recarga de água 20 litros com preço de balcão e preço de custo. O sistema mostra a margem.",
+            "**Casco:** em cada um, crie um grupo de adicionais obrigatório, com uma escolha: Tenho para trocar, sem custo, ou Preciso do casco, com o valor.",
+            "**Estoque:** ligue Controlar estoque só para os cheios e preencha o Alerta de Estoque Baixo. Com ou sem casco, cada recarga vendida baixa um cheio.",
+            "**Água junto:** no produto do gás, use a sugestão de compra para oferecer a recarga de água no carrinho.",
+            "**Entrega:** em Configurações da loja, desenhe as zonas com a taxa de cada uma, grátis na mais próxima, e permita a retirada. O pedido mínimo fica no passo Pagamento.",
+            "**Pagamento:** marque dinheiro, cartão na entrega e Pix. Quem paga em dinheiro informa se precisa de troco.",
+            "**Horário:** ligue os Pedidos Agendados para o cliente marcar quando quer receber a água.",
+            "**Telefone e balcão:** quem liga entra em Pedidos, no botão Criar Pedido. Na portaria, venda pelo PDV.",
+            "**Cliente fixo:** crie [etiquetas de clientes](/guia/etiquetas-de-clientes) como Água toda semana e Gás começo do mês, filtre a lista e chame cada um antes de acabar."
+          ]
+        },
+        {
+          "p": "Quatro limites para saber antes. Não há pedido que se repete sozinho: o cliente fixo pede de novo pelo link, ou você cria o pedido. O estoque conta os cheios, e os vazios você confere à mão. O PDV não mostra a escolha do casco: para o balcão, cadastre o casco também como produto. E o pedido mínimo vale para a loja toda, inclusive na retirada."
+        },
+        {
+          "p": "Na descrição da loja, escreva o CNPJ, o número da autorização da ANP e o telefone da assistência técnica: são dados que a regra já manda deixar no quadro da entrada. Se você também vende cerveja e refrigerante, veja o guia de [sistema para distribuidora de bebidas](/guia/sistema-para-distribuidora-de-bebidas), a página para [distribuidoras](/nicho-distribuidoras) e todas as [funcionalidades](/funcionalidades)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: o delivery de gás e água com pedido completo",
+    "p": [
+      "Com o Mostralo, o cliente pede gás e água pelo link da sua loja, diz se tem o casco, vê a taxa do endereço dele e escolhe como vai pagar. O pedido chega pronto para sair, e o estoque de cheios baixa junto. Os pedidos do seu link não pagam comissão por pedido (receber online pelo Mostralo tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Pergunta do casco obrigatória em cada recarga",
+      "Taxa de entrega por zona, pedido mínimo e retirada no balcão",
+      "Pagamento na entrega com troco informado, ou Pix",
+      "Estoque de cheios com alerta, balcão e link no mesmo lugar"
+    ]
+  },
+  "faq": [
+    [
+      "Quanto cobrar de taxa de entrega de gás e água?",
+      "Cobre por distância. No exemplo do guia, a entrega é grátis até 2 km, R$ 5,00 de 2 a 4 km e R$ 9,00 de 4 a 6 km, o que deixa perto de R$ 20,00 por recarga em qualquer zona. Refaça a conta com o custo da sua viagem."
+    ],
+    [
+      "Pode entregar botijão de gás de moto?",
+      "Direto na moto, não. A Resolução Contran 943/2022 permite botijão de até 13 kg e galão de água de até 20 litros com sidecar, ou em semirreboque, respeitando o limite do fabricante e a altura de 40 cm acima do assento."
+    ],
+    [
+      "Posso exigir que o cliente compre água para entregar o gás?",
+      "Não. A Resolução ANP 958/2023 proíbe condicionar a venda do botijão cheio à compra de outro produto ou serviço. Você pode oferecer os dois juntos, desde que o cliente possa levar só o gás."
+    ],
+    [
+      "A revenda precisa aceitar botijão vazio de outra marca?",
+      "Sim. A mesma resolução manda a revenda receber, na troca, o botijão vazio de qualquer distribuidora autorizada pela ANP."
+    ],
+    [
+      "O Mostralo repete sozinho o pedido do cliente fixo?",
+      "Não. O cliente pede de novo pelo link, ou você cria o pedido no painel. Para lembrar de quem compra toda semana ou todo mês, use etiquetas de clientes e chame cada um antes de acabar."
+    ]
+  ],
+  "sources": [
+    [
+      "Resolução ANP 958/2023: regras da revenda de gás (GLP)",
+      "https://www.lex.com.br/resolucao-anp-no-958-de-5-de-outubro-de-2023/"
+    ],
+    [
+      "Resolução Contran 943/2022: motofrete, botijão e galão de água",
+      "https://www.legisweb.com.br/legislacao/?id=429806"
+    ],
+    [
+      "Resolução ANM 193/2024: validade de três anos do garrafão retornável",
+      "https://www.legisweb.com.br/legislacao/?id=471386"
+    ],
+    [
+      "Combustíveis ANP: preço médio do botijão de 13 kg, 6 a 12/12/2026",
+      "https://www.combustiveis-anp.com.br/preco-do-gas-de-cozinha"
+    ],
+    [
+      "Sindigás: Novo GLP em Movimento, junho de 2026",
+      "https://www.sindigas.org.br/Download/PANORAMAS/NOVO%20GLP%20EM%20MOVIMENTO_JUN_2026.pdf"
+    ]
+  ],
+  "related": [
+    "como-calcular-taxa-de-entrega",
+    "frete-gratis-a-partir-de-um-valor",
+    "sistema-para-distribuidora-de-bebidas",
+    "etiquetas-de-clientes",
+    "entrada-de-mercadoria-e-custo-medio",
+    "controle-de-estoque-para-delivery"
+  ]
+}

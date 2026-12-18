@@ -1,0 +1,411 @@
+{
+  "slug": "taxa-de-entrega-noturna",
+  "title": "Taxa de entrega noturna: quanto cobrar depois das 22h",
+  "h1": "Taxa de entrega noturna: quanto cobrar a mais à noite e como mostrar sem perder o pedido",
+  "description": "Taxa de entrega noturna sem prejuízo: por que a entrega custa mais à noite, a conta da taxa, valores por zona, como avisar o cliente e o frete grátis.",
+  "excerpt": "Como calcular a taxa de entrega noturna: o custo do motoboy depois das 22h, a conta que mostra quanto cobrar, valores por zona, avisos prontos e as regras com frete grátis e pedido agendado.",
+  "date": "2026-12-18",
+  "readMinutes": 9,
+  "category": "Delivery e pedidos",
+  "keywords": [
+    "taxa de entrega noturna",
+    "taxa noturna delivery",
+    "quanto cobrar de taxa de entrega à noite",
+    "taxa de entrega por horário",
+    "adicional noturno motoboy",
+    "taxa de entrega depois das 22h"
+  ],
+  "image": "/images/guias/taxa-de-entrega-noturna.jpg",
+  "imageAlt": "Dono de uma pizzaria confere no celular a taxa de entrega noturna de um pedido, com caixas de pizza no balcão e o entregador esperando com a bolsa térmica, já de noite lá fora",
+  "audio": {
+    "src": "/audio/guias/taxa-de-entrega-noturna.mp3",
+    "duration": 593.8,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0,
+        "target": "intro"
+      },
+      {
+        "t": 41.91,
+        "target": "s1"
+      },
+      {
+        "t": 127.54,
+        "target": "s2"
+      },
+      {
+        "t": 200.57,
+        "target": "s3"
+      },
+      {
+        "t": 259.6,
+        "target": "s4"
+      },
+      {
+        "t": 321.83,
+        "target": "s5"
+      },
+      {
+        "t": 376.82,
+        "target": "s6"
+      },
+      {
+        "t": 456.33,
+        "target": "s7"
+      },
+      {
+        "t": 543.31,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "A **taxa de entrega noturna** existe para cobrir um custo que só aparece à noite: o entregador cobra mais pela saída e faz menos entregas por hora. Para saber quanto cobrar, divida o custo da noite pelo número de entregas da noite, e mostre o valor ao cliente antes de ele confirmar o pedido.",
+    "Neste guia você vê por que a entrega fica mais cara depois das 22h, a conta que mostra o valor certo, uma tabela de taxa noturna por zona, avisos prontos para o cliente, o que acontece com frete grátis e pedido agendado e o passo a passo no Mostralo. Os valores são exemplos para você trocar pelos seus."
+  ],
+  "sections": [
+    {
+      "h2": "Por que a entrega custa mais à noite",
+      "blocks": [
+        {
+          "p": "A gasolina é a mesma de dia e de noite. O que muda é o resto:"
+        },
+        {
+          "table": {
+            "head": [
+              "O que muda à noite",
+              "Efeito no custo de cada entrega"
+            ],
+            "rows": [
+              [
+                "O entregador cobra mais pela saída ou pela hora",
+                "O valor fixo da noite fica maior"
+              ],
+              [
+                "Saem menos pedidos por hora",
+                "O valor fixo é dividido por menos entregas"
+              ],
+              [
+                "Rua vazia, mais cuidado com endereço e segurança",
+                "Cada viagem demora um pouco mais"
+              ],
+              [
+                "Entregador com carteira assinada",
+                "Adicional noturno e hora mais curta depois das 22h"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Para quem tem entregador com carteira, a conta vem da lei. Pelo art. 73 da CLT, o trabalho urbano das 22h às 5h tem **adicional de pelo menos 20%**, e a hora noturna conta como 52 minutos e 30 segundos. Exemplo: com salário de R$ 1.800,00 e 220 horas por mês, a hora do dia sai por R$ 8,18. Uma hora de relógio depois das 22h sai por cerca de **R$ 11,22**, perto de 37% a mais, antes dos encargos. A convenção coletiva da sua cidade pode pedir mais."
+        },
+        {
+          "tip": "Desde 3 de abril de 2026, com o novo Anexo V da NR-16 (Portaria MTE 2.021/2025), o empregado que usa moto em via pública também tem o adicional de periculosidade de 30% da CLT, de dia e de noite. Este guia é informativo e não substitui a orientação de um contador."
+        }
+      ]
+    },
+    {
+      "h2": "Quanto cobrar de taxa de entrega noturna: a conta",
+      "blocks": [
+        {
+          "p": "Exemplo: uma pizzaria cobra R$ 7,00 de entrega até 3 km. De dia, o motoboy recebe R$ 60,00 pelo turno das 18h às 22h mais R$ 3,00 por entrega, e faz 20 entregas. Cada entrega custa R$ 60,00 ÷ 20 + R$ 3,00 = **R$ 6,00**. A taxa de R$ 7,00 cobre."
+        },
+        {
+          "p": "Depois das 22h, até as 23h30, ele cobra R$ 40,00 pela hora e meia mais R$ 4,00 por entrega, e saem só 5 pedidos. A noite custa R$ 40,00 + 5 × R$ 4,00 = R$ 60,00, ou **R$ 12,00 por entrega**. Veja o que acontece com cada taxa:"
+        },
+        {
+          "table": {
+            "head": [
+              "Taxa à noite",
+              "Arrecada em 5 entregas",
+              "Custo da noite",
+              "Resultado por noite",
+              "Em 26 noites"
+            ],
+            "rows": [
+              [
+                "R$ 7,00 (a mesma do dia)",
+                "R$ 35,00",
+                "R$ 60,00",
+                "faltam R$ 25,00",
+                "faltam R$ 650,00"
+              ],
+              [
+                "R$ 10,00",
+                "R$ 50,00",
+                "R$ 60,00",
+                "faltam R$ 10,00",
+                "faltam R$ 260,00"
+              ],
+              [
+                "R$ 12,00",
+                "R$ 60,00",
+                "R$ 60,00",
+                "empata",
+                "empata"
+              ]
+            ]
+          }
+        },
+        {
+          "img": "/images/guias/taxa-de-entrega-noturna-2.jpg",
+          "alt": "Diagrama da taxa de entrega noturna: de dia cada entrega custa R$ 6,00 e a taxa é R$ 7,00; depois das 22h cada entrega custa R$ 12,00, e cobrar R$ 7,00 deixa faltar R$ 25,00 por noite",
+          "caption": "Taxa de entrega noturna: o custo por entrega dobra porque o valor fixo da noite é dividido por menos pedidos (valores de exemplo)"
+        },
+        {
+          "p": "A regra prática: **custo da noite ÷ entregas da noite = taxa que empata**. Você pode cobrar um pouco menos e pagar a diferença com a margem do pedido, como no exemplo de R$ 10,00, mas faça isso sabendo o tamanho do buraco. Para montar o custo de cada saída, use o guia de [como calcular taxa de entrega](/guia/como-calcular-taxa-de-entrega)."
+        }
+      ]
+    },
+    {
+      "h2": "Vale a pena ficar aberto depois das 22h?",
+      "blocks": [
+        {
+          "p": "A taxa noturna cobre a entrega. A pergunta seguinte é se a noite inteira deixa dinheiro. No mesmo exemplo, o pedido médio é de R$ 60,00 e sobram 30% depois dos ingredientes e da embalagem, ou R$ 18,00 por pedido. Veja como fica com taxa noturna de R$ 10,00:"
+        },
+        {
+          "table": {
+            "head": [
+              "Pedidos depois das 22h",
+              "Sobra dos pedidos",
+              "Falta na entrega",
+              "Fica para a loja"
+            ],
+            "rows": [
+              [
+                "5 pedidos",
+                "R$ 90,00",
+                "R$ 10,00",
+                "R$ 80,00"
+              ],
+              [
+                "2 pedidos",
+                "R$ 36,00",
+                "R$ 28,00",
+                "R$ 8,00"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Com 2 pedidos, a conta da entrega é R$ 40,00 + 2 × R$ 4,00 = R$ 48,00, a taxa traz R$ 20,00 e quase nada fica. Nessa situação, três saídas funcionam melhor do que subir a taxa ainda mais:"
+        },
+        {
+          "ul": [
+            "**Combine com o entregador só por entrega** depois das 22h, sem valor fixo.",
+            "**Feche mais cedo nos dias fracos** e mantenha a noite só nos dias que vendem.",
+            "**Ofereça retirada no balcão** à noite, que não tem taxa. Veja como em [pedido para retirada no balcão](/guia/pedido-para-retirada-no-balcao)."
+          ]
+        },
+        {
+          "p": "A margem de cada produto muda essa conta. Se você ainda não sabe a sua, comece por [como calcular margem de lucro](/guia/como-calcular-margem-de-lucro)."
+        }
+      ]
+    },
+    {
+      "h2": "Taxa noturna por zona: perto, médio e longe",
+      "blocks": [
+        {
+          "p": "A viagem longa demora mais e, à noite, o entregador volta mais tarde para o próximo pedido. Por isso a diferença da noite costuma crescer com a distância. Exemplo com três zonas:"
+        },
+        {
+          "table": {
+            "head": [
+              "Zona",
+              "Taxa do dia",
+              "Taxa noturna (valor final)"
+            ],
+            "rows": [
+              [
+                "Até 3 km",
+                "R$ 7,00",
+                "R$ 10,00"
+              ],
+              [
+                "De 3 a 5 km",
+                "R$ 9,00",
+                "R$ 13,00"
+              ],
+              [
+                "De 5 a 7 km",
+                "R$ 12,00",
+                "R$ 17,00"
+              ]
+            ]
+          }
+        },
+        {
+          "tip": "Escreva sempre o valor final da noite, e não só o acréscimo. O cliente entende melhor R$ 10,00 do que \"mais R$ 3,00\", e no Mostralo a taxa por horário já é o valor final da entrega naquela faixa."
+        },
+        {
+          "p": "Se a zona mais longe quase não pede à noite, uma taxa noturna mais alta nela é melhor do que mandar o entregador longe e perder os pedidos perto."
+        }
+      ]
+    },
+    {
+      "h2": "Como mostrar a taxa noturna sem perder o cliente",
+      "blocks": [
+        {
+          "p": "O Código de Defesa do Consumidor dá ao cliente o direito de saber o preço com clareza antes de comprar (arts. 6º, III, e 31). Na prática, a taxa noturna precisa aparecer antes da confirmação, com o nome dela. Taxa que surge só na hora da entrega gera reclamação e pedido cancelado."
+        },
+        {
+          "ul": [
+            "**Dê um nome claro à faixa**, como Taxa noturna. O cliente vê o nome junto do valor.",
+            "**Avise antes das 22h** no status do WhatsApp e nas redes, com o horário em que a taxa muda.",
+            "**Ofereça a saída mais barata**: pedir antes das 22h ou retirar no balcão."
+          ]
+        },
+        {
+          "templates": [
+            {
+              "title": "Aviso no status do WhatsApp",
+              "text": "Hoje tem entrega até [horário]. A partir das 22h vale a taxa noturna: até 3 km fica [valor], de 3 a 5 km [valor] e de 5 a 7 km [valor]. Quer pagar menos? Peça até as 21h59 ou retire no balcão."
+            },
+            {
+              "title": "Resposta para quem pergunta da taxa",
+              "text": "Oi, [nome]. Depois das 22h o nosso entregador cobra mais por saída, e a taxa noturna cobre só esse custo. Se preferir, a retirada no balcão não tem taxa e fica pronta em [tempo]."
+            },
+            {
+              "title": "Recado no fim do cardápio ou na descrição do produto principal",
+              "text": "Entregas depois das 22h têm taxa noturna. O valor do seu endereço aparece antes de você confirmar o pedido."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Taxa noturna, frete grátis e pedido agendado: o que vale",
+      "blocks": [
+        {
+          "p": "Algumas situações confundem o dono e o cliente. Veja como cada uma funciona no Mostralo:"
+        },
+        {
+          "table": {
+            "head": [
+              "Situação",
+              "O que acontece"
+            ],
+            "rows": [
+              [
+                "Pedido feito às 21h58 que sai às 22h15",
+                "Taxa do dia: vale o horário em que o cliente faz o pedido"
+              ],
+              [
+                "Pedido agendado feito às 22h30 para o almoço do dia seguinte",
+                "Taxa noturna, pelo mesmo motivo"
+              ],
+              [
+                "Frete grátis acima de um valor, pedido às 22h30",
+                "Zera também a taxa noturna, a não ser que a promoção tenha horário"
+              ],
+              [
+                "Terça e sábado",
+                "A faixa vale todos os dias da semana, igual"
+              ],
+              [
+                "Faixa das 22h às 6h",
+                "Funciona depois da meia-noite, mas a loja recebe pedido só até o fechamento do dia"
+              ],
+              [
+                "Retirada no balcão",
+                "Não tem taxa, de dia ou de noite"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Se você não quer frete grátis à noite, abra a promoção e preencha **Hora Início** e **Hora Término** (por exemplo, até 21:59). Em **Dias Permitidos** dá para deixar o frete grátis só nos dias fracos. A conta do frete grátis está no guia de [frete grátis a partir de um valor](/guia/frete-gratis-a-partir-de-um-valor)."
+        },
+        {
+          "tip": "No Mostralo, o horário de cada dia vai da abertura ao fechamento no mesmo dia, até 23h59. Se duas faixas de horário se cruzarem na mesma zona, vale a primeira da lista: deixe as faixas sem sobreposição."
+        }
+      ]
+    },
+    {
+      "h2": "Como configurar a taxa de entrega noturna no Mostralo",
+      "blocks": [
+        {
+          "p": "A taxa noturna fica dentro de cada zona de entrega. Faça assim:"
+        },
+        {
+          "ol": [
+            "No menu, abra **Minha Loja**, clique em **Configurar** e vá ao passo **Entrega**.",
+            "Clique em **Configurar Áreas de Entrega**. Em **Zonas Criadas**, clique no lápis da primeira zona.",
+            "Marque **Habilitar taxa por horário** e clique em **Adicionar faixa de horário**. A faixa já vem das 22:00 às 06:00 com o rótulo Taxa noturna.",
+            "Ajuste **Início** e **Fim**, digite em **Taxa** o valor final da entrega nesse horário e, se quiser, troque o **Rótulo**.",
+            "Clique em **Salvar Alterações** e repita em cada zona. Zona sem faixa cobra a mesma taxa o dia todo.",
+            "No fim, clique em **Salvar Configuração**.",
+            "Confira pelo celular: abra o link da loja, ponha um produto no carrinho e marque um endereço. A taxa e o nome da faixa aparecem antes de confirmar, sem precisar terminar o pedido."
+          ]
+        },
+        {
+          "tip": "A zona de entrega grátis (taxa zero) não aceita edição. Para pôr taxa noturna nela, exclua a zona e crie de novo, já com a faixa de horário."
+        },
+        {
+          "p": "Pedidos de fora das zonas, quando você aceita, usam a **Taxa de Entrega Padrão** e não têm faixa de horário. Veja o delivery para [pizzarias](/nicho-pizzarias) e [hamburguerias](/nicho-hamburguerias), todos os recursos em [funcionalidades](/funcionalidades) e mais guias em [Delivery e pedidos](/conteudos/categoria/delivery-e-pedidos)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: taxa de entrega certa em cada horário",
+    "p": [
+      "Com o Mostralo, a taxa de entrega sai sozinha pelo endereço do cliente e muda no horário que você escolher, com o nome da faixa na tela antes de ele confirmar. Os pedidos do seu link não pagam comissão por pedido (receber online pelo Mostralo tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Taxa por zona, por raio ou por área desenhada no mapa",
+      "Taxa noturna com nome, mostrada antes de confirmar",
+      "Frete grátis acima de um valor, com dias e horário",
+      "Retirada no balcão sem taxa e pedido com alerta no painel"
+    ]
+  },
+  "faq": [
+    [
+      "Quanto cobrar de taxa de entrega noturna?",
+      "Divida o custo da noite pelo número de entregas da noite. No exemplo do guia, o entregador custa R$ 60,00 das 22h às 23h30 e saem 5 pedidos, então a taxa que empata é R$ 12,00, contra R$ 7,00 de dia."
+    ],
+    [
+      "Pode cobrar taxa de entrega mais cara à noite?",
+      "Pode, desde que o cliente veja o valor antes de confirmar o pedido. O Código de Defesa do Consumidor pede informação clara sobre o preço (arts. 6º, III, e 31)."
+    ],
+    [
+      "Motoboy tem adicional noturno?",
+      "O entregador com carteira assinada tem, pelo art. 73 da CLT: pelo menos 20% a mais entre 22h e 5h, com a hora contada como 52 minutos e 30 segundos. Para o autônomo, vale o que vocês combinarem."
+    ],
+    [
+      "A taxa noturna soma com a taxa normal?",
+      "No Mostralo, não. A taxa por horário é o valor final da entrega naquela faixa. Se a taxa do dia é R$ 7,00 e a noturna é R$ 10,00, o cliente paga R$ 10,00."
+    ],
+    [
+      "O frete grátis acima de um valor também vale à noite?",
+      "Vale, se a promoção não tiver horário. Para tirar a noite, preencha Hora Início e Hora Término na promoção, por exemplo até 21:59."
+    ]
+  ],
+  "sources": [
+    [
+      "Código de Defesa do Consumidor, Lei 8.078/1990 (arts. 6º e 31)",
+      "https://planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+    ],
+    [
+      "Contábeis: jornada noturna, adicional e hora reduzida (12/07/2026)",
+      "https://www.contabeis.com.br/noticias/77955/jornada-noturna-veja-como-funciona-o-adicional-e-a-hora-reduzida/"
+    ],
+    [
+      "Agência Gov: MTE atualiza a NR-16 para quem usa motocicleta (04/12/2025)",
+      "https://agenciagov.ebc.com.br/noticias/202512/mte-atualiza-nr-16-e-fortalece-protecao-para-trabalhadores-que-utilizam-motocicletas"
+    ],
+    [
+      "ACI-NH: portaria dos motociclistas em vigor a partir de 3 de abril de 2026",
+      "https://www.acinh.com.br/noticia/portaria-que-regulamenta-trabalho-de-motociclistas-entra-em-vigor-a-partir-de-03-abril-de-2026"
+    ]
+  ],
+  "related": [
+    "como-calcular-taxa-de-entrega",
+    "frete-gratis-a-partir-de-um-valor",
+    "pedido-para-retirada-no-balcao",
+    "como-calcular-margem-de-lucro",
+    "delivery-proprio-sem-comissao",
+    "cardapio-digital-para-pizzaria"
+  ]
+}

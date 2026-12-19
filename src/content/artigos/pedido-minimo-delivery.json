@@ -1,0 +1,442 @@
+{
+  "slug": "pedido-minimo-delivery",
+  "title": "Pedido mínimo no delivery: quanto colocar sem perder venda",
+  "h1": "Pedido mínimo no delivery: quanto colocar, o que diz a Justiça e como mostrar sem perder venda",
+  "description": "Pedido mínimo no delivery sem perder cliente: a conta do custo de cada entrega, o teste com seus pedidos, o que dizem Procon e Justiça e como mostrar o valor.",
+  "excerpt": "Como definir o pedido mínimo do delivery: a conta do custo fixo de cada entrega, o teste com os pedidos do mês, o que Procon e tribunais já decidiram e avisos prontos para o cliente.",
+  "date": "2026-12-19",
+  "readMinutes": 10,
+  "category": "Delivery e pedidos",
+  "keywords": [
+    "pedido mínimo delivery",
+    "valor mínimo do pedido delivery",
+    "quanto colocar de pedido mínimo",
+    "pedido mínimo é permitido",
+    "pedido mínimo é venda casada",
+    "pedido mínimo e frete grátis"
+  ],
+  "image": "/images/guias/pedido-minimo-delivery.jpg",
+  "imageAlt": "Dona de uma lanchonete confere no celular um pedido de delivery no balcão, ao lado de um saquinho pequeno, um saco maior e a bolsa térmica do entregador, cena para explicar o pedido mínimo no delivery",
+  "audio": {
+    "src": "/audio/guias/pedido-minimo-delivery.mp3",
+    "duration": 668.6,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 48.27,
+        "target": "s1"
+      },
+      {
+        "t": 111.94,
+        "target": "s2"
+      },
+      {
+        "t": 215.97,
+        "target": "s3"
+      },
+      {
+        "t": 318.17,
+        "target": "s4"
+      },
+      {
+        "t": 420.36,
+        "target": "s5"
+      },
+      {
+        "t": 484.59,
+        "target": "s6"
+      },
+      {
+        "t": 553.42,
+        "target": "s7"
+      },
+      {
+        "t": 615.93,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "O **pedido mínimo no delivery** deve cobrir o custo fixo de cada entrega (embalagem e a parte do entregador que a taxa não paga) sem passar do valor que um cliente sozinho gasta numa refeição normal. Na prática: divida esse custo fixo pela sua margem, confira quantos pedidos do mês ficariam abaixo e mostre o valor antes de o cliente montar o carrinho.",
+    "Este guia traz a conta com números, um teste simples com os seus pedidos, o que Procon e tribunais já disseram sobre valor mínimo, avisos prontos para copiar e o passo a passo para configurar no Mostralo."
+  ],
+  "sections": [
+    {
+      "h2": "Para que serve o pedido mínimo no delivery",
+      "blocks": [
+        {
+          "p": "Todo pedido de entrega tem um custo que não muda com o valor: a embalagem, os sachês, o tempo de quem monta e a saída do entregador. Num pedido de R$ 12,00 esse custo come quase tudo o que sobraria. O pedido mínimo existe para que nenhum pedido saia no prejuízo."
+        },
+        {
+          "p": "Ele costuma ser confundido com outras duas ferramentas. Cada uma resolve uma coisa:"
+        },
+        {
+          "table": {
+            "head": [
+              "Ferramenta",
+              "O que resolve",
+              "Quando usar"
+            ],
+            "rows": [
+              [
+                "Pedido mínimo",
+                "Pedido pequeno demais que não paga a embalagem e a entrega",
+                "Sempre que existir pedido muito baixo"
+              ],
+              [
+                "Taxa de entrega por zona",
+                "Endereço longe que custa mais gasolina e tempo",
+                "Quando a distância muda o custo"
+              ],
+              [
+                "Frete grátis acima de um valor",
+                "Aumentar o valor do pedido de quem já compra",
+                "Quando a margem aguenta pagar a entrega"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "As três andam juntas: o mínimo segura o piso, a taxa cobre a distância e o frete grátis puxa o pedido para cima. A conta da taxa está no guia de [como calcular taxa de entrega](/guia/como-calcular-taxa-de-entrega) e a do frete grátis em [frete grátis a partir de um valor](/guia/frete-gratis-a-partir-de-um-valor). Aqui o foco é o piso."
+        }
+      ]
+    },
+    {
+      "h2": "A conta do pedido mínimo: o custo fixo de cada entrega",
+      "blocks": [
+        {
+          "p": "Você precisa de dois números. O **custo fixo por pedido** é o que sai em todo pedido, grande ou pequeno. A **margem** é quanto sobra de cada real vendido depois dos ingredientes e da taxa do cartão (o guia de [como calcular margem de lucro](/guia/como-calcular-margem-de-lucro) mostra como achar a sua). Aluguel e salários não entram aqui: eles são pagos pelo conjunto dos pedidos do mês."
+        },
+        {
+          "p": "Exemplo: uma lanchonete gasta R$ 2,50 de embalagem, sachês e guardanapo por pedido. O entregador custa R$ 9,00 por entrega e a taxa média cobrada do cliente é R$ 6,00, então faltam R$ 3,00. O custo fixo é **R$ 5,50 por pedido**, e a margem dos lanches é de 40%."
+        },
+        {
+          "ul": [
+            "Pedido que só empata: 5,50 ÷ 0,40 = **R$ 13,75**",
+            "Pedido que deixa R$ 4,00 para você: (5,50 + 4,00) ÷ 0,40 = **R$ 23,75**"
+          ]
+        },
+        {
+          "table": {
+            "head": [
+              "Pedido de",
+              "Sobra dos produtos (40%)",
+              "Custo fixo",
+              "Fica para você"
+            ],
+            "rows": [
+              [
+                "R$ 12,00",
+                "R$ 4,80",
+                "R$ 5,50",
+                "prejuízo de R$ 0,70"
+              ],
+              [
+                "R$ 15,00",
+                "R$ 6,00",
+                "R$ 5,50",
+                "R$ 0,50"
+              ],
+              [
+                "R$ 20,00",
+                "R$ 8,00",
+                "R$ 5,50",
+                "R$ 2,50"
+              ],
+              [
+                "R$ 25,00",
+                "R$ 10,00",
+                "R$ 5,50",
+                "R$ 4,50"
+              ],
+              [
+                "R$ 35,00",
+                "R$ 14,00",
+                "R$ 5,50",
+                "R$ 8,50"
+              ]
+            ]
+          }
+        },
+        {
+          "img": "/images/guias/pedido-minimo-delivery-2.jpg",
+          "alt": "Diagrama do pedido mínimo no delivery: custo fixo de R$ 5,50 dividido pela margem de 40% dá R$ 13,75 para empatar e R$ 23,75 com lucro; nos 300 pedidos do mês, um mínimo de R$ 20 barra 7% e um de R$ 25 barra 16%",
+          "caption": "Pedido mínimo no delivery: a conta dá a faixa (de R$ 13,75 a R$ 23,75) e os pedidos do mês mostram quanto cada valor barra."
+        },
+        {
+          "p": "A conta não dá um número só: dá uma faixa. Abaixo de R$ 13,75 todo pedido é prejuízo. Acima de R$ 23,75 você já ganha o que queria. O valor final sai do teste da próxima parte."
+        }
+      ]
+    },
+    {
+      "h2": "Quanto colocar: o teste com os pedidos do mês",
+      "blocks": [
+        {
+          "p": "Mínimo alto demais espanta quem pede sozinho, e esse cliente vai para outra loja sem avisar. Antes de escolher, passe o valor por três perguntas (regra prática deste guia):"
+        },
+        {
+          "ol": [
+            "**Cobre o custo fixo?** O mínimo precisa ficar acima do pedido que só empata (R$ 13,75 no exemplo).",
+            "**Um cliente sozinho chega lá?** Some o lanche mais vendido com uma bebida. Se essa refeição normal não alcança o mínimo, o valor está alto.",
+            "**Quantos pedidos do mês ficariam abaixo?** Se passar de 1 em cada 10, comece mais baixo e suba depois."
+          ]
+        },
+        {
+          "p": "Exemplo: a mesma lanchonete teve 300 pedidos de delivery no mês. Separando pelo valor dos produtos:"
+        },
+        {
+          "table": {
+            "head": [
+              "Valor dos produtos",
+              "Pedidos",
+              "Parte do mês"
+            ],
+            "rows": [
+              [
+                "Abaixo de R$ 20,00",
+                "21",
+                "7%"
+              ],
+              [
+                "De R$ 20,00 a R$ 24,99",
+                "27",
+                "9%"
+              ],
+              [
+                "De R$ 25,00 a R$ 34,99",
+                "96",
+                "32%"
+              ],
+              [
+                "R$ 35,00 ou mais",
+                "156",
+                "52%"
+              ],
+              [
+                "Total",
+                "300",
+                "100%"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Com mínimo de R$ 20,00, 21 pedidos (7%) teriam de crescer. Com R$ 25,00, seriam 48 (16%). Com R$ 35,00, quase metade. A decisão aqui: **R$ 20,00 agora**, que já deixa R$ 2,50 por pedido, e um frete grátis ou um combo puxando quem está entre R$ 20,00 e R$ 25,00. Depois de um mês, se quase ninguém reclamou, dá para testar R$ 25,00."
+        },
+        {
+          "tip": "No Mostralo, o relatório em CSV (Relatórios, histórico de vendas) traz o tipo de cada pedido (Delivery ou Retirada) e o total. O total já inclui a taxa de entrega: tire a taxa antes de separar as faixas. O guia de [relatório de vendas](/guia/relatorio-de-vendas-pequeno-negocio) mostra como exportar."
+        }
+      ]
+    },
+    {
+      "h2": "Pedido mínimo é permitido? O que dizem Procon e Justiça",
+      "blocks": [
+        {
+          "p": "Não há uma lei que fale de pedido mínimo em delivery. A discussão é se ele vira venda casada, que o art. 39, I, do Código de Defesa do Consumidor proíbe. O mesmo artigo também proíbe impor limites de quantidade **sem justa causa**, e é aí que entra o custo da entrega. O tema ainda não está pacificado:"
+        },
+        {
+          "table": {
+            "head": [
+              "Quem",
+              "Quando",
+              "O que decidiu"
+            ],
+            "rows": [
+              [
+                "Procon-MPMG (Minas Gerais)",
+                "Outubro de 2025",
+                "Multou o iFood em R$ 1.505.000,00 por exigir valor mínimo, como venda casada; disse que informar o valor não torna a exigência lícita"
+              ],
+              [
+                "TJ-SC, 1ª Câmara de Direito Público (processo 5120252-63.2022.8.24.0023)",
+                "Outubro de 2025",
+                "Anulou a multa do Procon de Florianópolis: o valor é definido pelo restaurante e ninguém é obrigado a ter prejuízo"
+              ],
+              [
+                "TJ-GO, 7ª Câmara Cível (processo 5228186.13.2022.8.09.0051, ação do MP-GO)",
+                "Março de 2026",
+                "Reformou a sentença que proibia o valor mínimo: não é venda casada, o cliente pode escolher outros itens ou outra loja, e o custo da entrega é justa causa"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Os casos envolvem o aplicativo, não a loja que vende no próprio link, mas o argumento é o mesmo. Os cuidados que ajudam em qualquer cenário:"
+        },
+        {
+          "ul": [
+            "Ligue o valor ao custo da entrega e guarde a conta que você fez",
+            "Mostre o mínimo antes de o cliente montar o carrinho, não só no fim",
+            "Deixe o cliente escolher qualquer produto para chegar ao valor, sem empurrar um item específico",
+            "Mantenha um valor que uma refeição normal alcança"
+          ]
+        },
+        {
+          "tip": "Este guia é informativo e não substitui a orientação de um advogado. O Procon da sua cidade pode ter entendimento diferente: o de Goiás, por exemplo, disse em março de 2026 que a exigência pode ser abusiva."
+        }
+      ]
+    },
+    {
+      "h2": "Como mostrar o pedido mínimo sem perder a venda",
+      "blocks": [
+        {
+          "p": "O cliente que descobre o mínimo só na hora de pagar se sente enganado. Quem vê o valor logo de cara monta o pedido já pensando nele. No Mostralo, o aviso aparece em dois lugares sem você fazer nada:"
+        },
+        {
+          "ul": [
+            "No topo da loja: \"Pedido mínimo: R$ 20,00\"",
+            "No carrinho, enquanto falta: \"Faltam R$ 4,50 para o pedido mínimo de R$ 20,00\", com o botão de finalizar travado até chegar lá"
+          ]
+        },
+        {
+          "p": "Ajuda muito ter, perto do mínimo, itens baratos que completam a conta: bebida, sobremesa, porção pequena. O guia de [combo para hamburgueria](/guia/combo-para-hamburgueria) mostra como montar combos que já passam do valor. Para quem pergunta pelo WhatsApp ou pelo Instagram, use os textos abaixo."
+        },
+        {
+          "templates": [
+            {
+              "title": "Bio ou destaque do Instagram",
+              "text": "Delivery de [dia] a [dia], das [hora] às [hora]. Pedido mínimo de R$ [valor] para entrega. Peça pelo link: [link da loja]"
+            },
+            {
+              "title": "Resposta para quem quer pedir menos que o mínimo",
+              "text": "Oi, [nome]! Para entrega, o pedido mínimo é R$ [valor], porque abaixo disso a embalagem e o entregador custam mais que o pedido. Faltam R$ [diferença]: uma bebida ou uma sobremesa já completa. Se preferir, pode retirar aqui na loja."
+            },
+            {
+              "title": "Aviso de mudança no valor",
+              "text": "A partir de [data], o pedido mínimo para entrega passa a ser R$ [valor]. Os preços dos lanches continuam os mesmos. Qualquer dúvida, é só chamar aqui."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Retirada, cupom e taxa: o que entra na conta do mínimo",
+      "blocks": [
+        {
+          "p": "Antes de escolher o valor, saiba como o Mostralo compara o carrinho com o mínimo:"
+        },
+        {
+          "table": {
+            "head": [
+              "Situação",
+              "Como funciona no Mostralo"
+            ],
+            "rows": [
+              [
+                "Taxa de entrega",
+                "Não entra: o mínimo olha só os produtos"
+              ],
+              [
+                "Adicionais e variações",
+                "Entram, pelo preço de cada item no carrinho"
+              ],
+              [
+                "Cupom ou desconto no carrinho",
+                "O mínimo olha o valor antes desse desconto; produto em oferta entra pelo preço da oferta"
+              ],
+              [
+                "Retirada no balcão",
+                "O mesmo mínimo vale, porque o carrinho confere antes da escolha entre entrega e retirada"
+              ],
+              [
+                "Pedido agendado",
+                "O mesmo mínimo vale"
+              ],
+              [
+                "Venda no PDV, comanda ou pedido criado no painel",
+                "Não tem mínimo"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "O ponto de atenção é a retirada. O valor é um só para a loja, então um mínimo alto também barra quem viria buscar um lanche só. Se a sua loja tem muita [retirada no balcão](/guia/pedido-para-retirada-no-balcao), mantenha o mínimo perto do piso e deixe a distância por conta da taxa por zona: o bairro longe paga mais de entrega, e o vizinho que retira não sente o mínimo."
+        }
+      ]
+    },
+    {
+      "h2": "Como configurar o pedido mínimo no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "No painel, abra **Minha Loja** e clique em **Configurar**.",
+            "Vá até a etapa **Pagamento**.",
+            "No campo \"Qual valor de pedido mínimo?\", digite o valor da sua conta (ex.: 20,00). Zero quer dizer sem mínimo.",
+            "Clique em **Salvar Pagamento**.",
+            "Abra o link da loja num celular e confira o aviso no topo.",
+            "Ponha um item barato no carrinho e veja a frase \"Faltam R$ X para o pedido mínimo\" e o botão travado.",
+            "Se quiser puxar o pedido para cima, crie também um frete grátis acima de um valor maior que o mínimo (ex.: R$ 40,00); o carrinho mostra os dois avisos.",
+            "Depois de um mês, exporte o relatório e refaça o teste das três perguntas."
+          ]
+        },
+        {
+          "tip": "Lojas que trabalham só com agendamento ou orçamento devem deixar o campo em zero. Pedidos que chegam por telefone podem ser lançados em Pedidos, Criar Pedido, que não passa pelo mínimo. Veja tudo o que dá para configurar em [funcionalidades](/funcionalidades) e mais guias de [delivery e pedidos](/conteudos/categoria/delivery-e-pedidos)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: pedido mínimo, taxa e frete grátis no mesmo carrinho",
+    "p": [
+      "Com o Mostralo, o pedido mínimo aparece no topo da loja e no carrinho, com quanto falta, antes de o cliente pagar. A taxa sai pelo endereço e o frete grátis puxa o pedido para cima. Os pedidos do seu link não pagam comissão por pedido (receber online pelo Mostralo tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Pedido mínimo com aviso de quanto falta no carrinho",
+      "Taxa de entrega por zona, raio ou área no mapa",
+      "Frete grátis acima de um valor, com dias e horário",
+      "Relatório em PDF e CSV com o valor de cada pedido"
+    ]
+  },
+  "faq": [
+    [
+      "Quanto colocar de pedido mínimo no delivery?",
+      "Divida o custo fixo de cada pedido (embalagem e a parte da entrega que a taxa não cobre) pela sua margem. No exemplo do guia, R$ 5,50 ÷ 0,40 = R$ 13,75 para empatar. Depois confira se um cliente sozinho chega ao valor e se no máximo 1 em cada 10 pedidos do mês ficaria abaixo."
+    ],
+    [
+      "Pedido mínimo no delivery é permitido?",
+      "Não há lei específica e o tema não está pacificado. O Procon-MPMG multou o iFood em 2025 por venda casada, mas o TJ-SC (2025) e o TJ-GO (2026) entenderam que o valor mínimo não é venda casada quando cobre o custo da entrega. Mostre o valor antes e ligue-o ao custo. O guia é informativo e não substitui um advogado."
+    ],
+    [
+      "A taxa de entrega conta para o pedido mínimo?",
+      "No Mostralo, não. O mínimo compara só o valor dos produtos no carrinho, com adicionais e variações, antes do desconto de cupom no carrinho (produto em oferta entra pelo preço da oferta)."
+    ],
+    [
+      "O pedido mínimo vale para retirada no balcão?",
+      "No Mostralo, sim: o valor é um só para a loja e o carrinho confere antes da escolha entre entrega e retirada. Se você tem muita retirada, mantenha o mínimo baixo e cobre a distância pela taxa por zona."
+    ],
+    [
+      "Qual a diferença entre pedido mínimo e frete grátis acima de um valor?",
+      "O pedido mínimo é o piso: abaixo dele o pedido não fecha. O frete grátis é um prêmio: acima de um valor maior, o cliente não paga a entrega. Usar os dois juntos segura o prejuízo e aumenta o valor médio."
+    ]
+  ],
+  "sources": [
+    [
+      "Código de Defesa do Consumidor, Lei 8.078/1990 (art. 39, I)",
+      "https://planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+    ],
+    [
+      "MPMG: Procon-MPMG multa iFood em R$ 1,5 milhão por impor valor mínimo em pedidos (01/10/2025)",
+      "https://www.mpmg.mp.br/portal/menu/comunicacao/noticias/procon-mpmg-multa-ifood-em-r-1-5-milhao-por-impor-valor-minimo-em-pedidos.shtml"
+    ],
+    [
+      "Migalhas: TJ/SC anula multa ao iFood e nega venda casada no pedido mínimo (31/10/2025)",
+      "https://www.migalhas.com.br/quentes/443531/tj-sc-anula-multa-ao-ifood-e-nega-venda-casada-no-pedido-minimo"
+    ],
+    [
+      "Migalhas: TJ/GO valida cobrança de pedido mínimo por restaurantes no iFood (12/03/2026)",
+      "https://www.migalhas.com.br/quentes/451729/tjgo-valida-cobranca-de-pedido-minimo-por-restaurantes-no-ifood"
+    ]
+  ],
+  "related": [
+    "frete-gratis-a-partir-de-um-valor",
+    "como-calcular-taxa-de-entrega",
+    "como-calcular-margem-de-lucro",
+    "combo-para-hamburgueria",
+    "pedido-para-retirada-no-balcao",
+    "taxa-de-entrega-noturna"
+  ]
+}

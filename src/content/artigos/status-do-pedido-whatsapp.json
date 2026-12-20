@@ -1,0 +1,359 @@
+{
+  "slug": "status-do-pedido-whatsapp",
+  "title": "Status do pedido no WhatsApp: avise o cliente sozinho",
+  "h1": "Status do pedido no WhatsApp: como avisar o cliente em cada etapa sem parar a cozinha",
+  "description": "Status do pedido no WhatsApp: quais etapas avisar, quanto tempo o cadê meu pedido custa, modelos prontos, regras do WhatsApp e LGPD e passo a passo.",
+  "excerpt": "Pedido recebido, confirmado, saiu para entrega, pronto para retirada: quais avisos de status do pedido no WhatsApp ligar, a conta do tempo que você ganha e textos prontos para copiar.",
+  "date": "2026-12-20",
+  "readMinutes": 8,
+  "category": "Delivery e pedidos",
+  "keywords": [
+    "status do pedido no WhatsApp",
+    "avisar cliente status do pedido whatsapp",
+    "mensagem de pedido saiu para entrega",
+    "mensagem automática de pedido confirmado",
+    "mensagem de pedido pronto para retirada",
+    "notificação de pedido pelo whatsapp delivery"
+  ],
+  "image": "/images/guias/status-do-pedido-whatsapp.jpg",
+  "imageAlt": "Dona de uma cozinha de delivery confere o celular no balcão ao lado de um saco de pedido fechado enquanto o cozinheiro trabalha na chapa, cena para explicar o status do pedido no WhatsApp",
+  "audio": {
+    "src": "/audio/guias/status-do-pedido-whatsapp.mp3",
+    "duration": 610.8,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 41.71,
+        "target": "s1"
+      },
+      {
+        "t": 114.51,
+        "target": "s2"
+      },
+      {
+        "t": 184.74,
+        "target": "s3"
+      },
+      {
+        "t": 264.21,
+        "target": "s4"
+      },
+      {
+        "t": 335.12,
+        "target": "s5"
+      },
+      {
+        "t": 391.83,
+        "target": "s6"
+      },
+      {
+        "t": 475.7,
+        "target": "s7"
+      },
+      {
+        "t": 553.37,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Avisar o **status do pedido no WhatsApp** é mandar uma mensagem curta ao cliente quando o pedido muda de etapa: recebido, confirmado com o tempo estimado, saiu para entrega ou pronto para retirada. Com 3 avisos bem escritos, a maior parte das mensagens de \"cadê meu pedido?\" some, e a cozinha para menos para responder.",
+    "Este guia mostra quais avisos ligar para delivery, retirada e encomenda, a conta do tempo que o atendimento gasta sem eles, textos prontos para copiar, o cuidado com as regras do WhatsApp e da LGPD e o passo a passo para os avisos saírem sozinhos no Mostralo."
+  ],
+  "sections": [
+    {
+      "h2": "Por que avisar o status do pedido pelo WhatsApp",
+      "blocks": [
+        {
+          "p": "Quem pede comida ou uma encomenda quer saber três coisas: se a loja recebeu, quanto vai demorar e quando sai. Se ninguém avisa, o cliente pergunta. E a pergunta chega justo na hora de maior movimento, quando quem responde é a mesma pessoa que monta o pedido ou fecha o caixa."
+        },
+        {
+          "p": "O aviso também é a forma mais simples de cumprir o que o Código de Defesa do Consumidor pede: informação clara sobre o que foi contratado (art. 6º, III). E é o canal que o cliente já usa: num estudo da YouGov encomendado pela Meta com 18.727 consumidores (dezembro de 2024), 43% disseram acompanhar por mensagem as compras de fim de ano."
+        },
+        {
+          "ul": [
+            "Evita a mensagem de \"chegou meu pedido?\" e a ligação no meio do pico.",
+            "Dá o tempo estimado por escrito, logo quando você aceita o pedido.",
+            "Avisa a retirada na hora certa, sem o cliente chegar cedo e ficar esperando no balcão.",
+            "Deixa registrado no WhatsApp o número do pedido, o valor e o link para acompanhar."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Quanto tempo o \"cadê meu pedido?\" custa por mês",
+      "blocks": [
+        {
+          "p": "Faça a conta com os seus números. Exemplo: um delivery com 60 pedidos por noite em que 1 de cada 3 clientes manda mensagem perguntando do pedido. Cada resposta leva cerca de 1 minuto e meio: parar, achar o pedido, ver a etapa e responder."
+        },
+        {
+          "table": {
+            "head": [
+              "Situação",
+              "Perguntas por noite",
+              "Minutos por noite",
+              "Horas no mês (26 noites)"
+            ],
+            "rows": [
+              [
+                "Sem aviso de status",
+                "20 (1 em cada 3)",
+                "30",
+                "13 h"
+              ],
+              [
+                "Com 3 avisos (recebido, confirmado, saiu)",
+                "6 (1 em cada 10)",
+                "9",
+                "3 h 54 min"
+              ],
+              [
+                "Diferença",
+                "14 a menos",
+                "21",
+                "9 h 06 min"
+              ]
+            ]
+          }
+        },
+        {
+          "img": "/images/guias/status-do-pedido-whatsapp-2.jpg",
+          "alt": "Diagrama do status do pedido no WhatsApp: pedido recebido, confirmado com o tempo estimado, saiu para entrega ou pronto para retirada e concluído; no exemplo, as perguntas de cadê meu pedido caem de 13 horas para 3 horas e 54 minutos por mês",
+          "caption": "Status do pedido no WhatsApp: cada etapa vira um aviso, e o tempo gasto respondendo \"cadê meu pedido?\" cai de 13 h para 3 h 54 min por mês no exemplo."
+        },
+        {
+          "p": "Os números são um exemplo. Para saber os seus, conte por uma semana quantas mensagens perguntam do pedido e divida pelo número de pedidos. Essas 9 horas por mês costumam cair no pior momento: sexta e sábado à noite, com fila na chapa."
+        }
+      ]
+    },
+    {
+      "h2": "Os 6 avisos de status do pedido e quando cada um sai",
+      "blocks": [
+        {
+          "p": "No Mostralo, cada etapa do pedido tem o seu aviso. Ele sai quando você muda a etapa do pedido na tela de Pedidos, sem copiar e colar nada."
+        },
+        {
+          "table": {
+            "head": [
+              "Aviso",
+              "Quando sai",
+              "Para quem",
+              "Ligar?"
+            ],
+            "rows": [
+              [
+                "Pedido Recebido",
+                "O pedido entra pelo link da loja ou por Pedidos > Criar Pedido",
+                "Todos",
+                "Sim"
+              ],
+              [
+                "Pedido Confirmado",
+                "Você aceita o pedido (vai para Em preparo ou Confirmado)",
+                "Todos",
+                "Sim, com o tempo estimado"
+              ],
+              [
+                "Pronto para Retirada",
+                "O pedido passa para Aguarda Retirada",
+                "Retirada no balcão",
+                "Sim"
+              ],
+              [
+                "Saiu para Entrega",
+                "O pedido passa para Em trânsito",
+                "Delivery",
+                "Sim"
+              ],
+              [
+                "Pedido Concluído",
+                "O pedido é concluído",
+                "Todos",
+                "Opcional, para agradecer"
+              ],
+              [
+                "Pedido Cancelado",
+                "O pedido é cancelado",
+                "Todos",
+                "Sim, com o contato da loja"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Cada aviso sai **uma vez por pedido**: se você voltar uma etapa e avançar de novo, o cliente não recebe a mesma mensagem duas vezes. Venda feita no PDV não gera aviso, porque não tem telefone do cliente. Na encomenda com data, se os avisos de encomenda estiverem ligados, a confirmação sai por eles e não se repete aqui."
+        }
+      ]
+    },
+    {
+      "h2": "Quais avisos ligar no delivery, na retirada e na encomenda",
+      "blocks": [
+        {
+          "p": "Mais mensagem não é melhor atendimento. O cliente quer o que muda a vida dele: saber que a loja recebeu, quanto tempo falta e quando sair de casa ou abrir o portão."
+        },
+        {
+          "ul": [
+            "**Delivery:** Pedido Recebido, Pedido Confirmado (com o tempo) e Saiu para Entrega. O Concluído só se o texto agradecer, sem repetir \"entregue\".",
+            "**Retirada no balcão:** Pedido Recebido e Pronto para Retirada. O cliente sai de casa na hora certa e não fica esperando na loja.",
+            "**Encomenda com data:** Pedido Recebido e Pronto para Retirada (ou Saiu para Entrega). A data limite aparece no lugar do tempo, por exemplo \"até qui. 03/12\".",
+            "**Sempre:** Pedido Cancelado, com o WhatsApp da loja para o cliente falar com alguém."
+          ]
+        },
+        {
+          "tip": "Ao aceitar o pedido, o Mostralo pede o tempo estimado. É esse tempo que vai no aviso de confirmado, no lugar de {tempo_estimado}. Escolha um tempo que você cumpre na sexta à noite, não o da terça à tarde: o cliente cobra o que leu."
+        },
+        {
+          "p": "Veja também como organizar a [retirada no balcão](/guia/pedido-para-retirada-no-balcao) e a [impressão automática dos pedidos](/guia/impressora-termica-para-pedidos), que andam junto com os avisos."
+        }
+      ]
+    },
+    {
+      "h2": "Modelos de mensagem de status do pedido para copiar",
+      "blocks": [
+        {
+          "p": "As palavras entre chaves são trocadas sozinhas pelos dados do pedido: {primeiro_nome}, {numero_pedido}, {valor_total}, {tempo_estimado}, {link_pedido}, {endereco_entrega}, {loja}, {link_loja} e {whatsapp_loja}. Mensagem curta, com o número do pedido logo no começo, é a que o cliente lê."
+        },
+        {
+          "templates": [
+            {
+              "title": "Pedido Recebido",
+              "text": "Oi, {primeiro_nome}! Recebemos seu pedido nº {numero_pedido} na {loja}, no valor de R$ {valor_total}. Já já confirmamos o tempo de preparo por aqui."
+            },
+            {
+              "title": "Pedido Confirmado (com o tempo)",
+              "text": "Pedido nº {numero_pedido} confirmado e já em preparo. Tempo estimado: {tempo_estimado}. Acompanhe por aqui: {link_pedido}"
+            },
+            {
+              "title": "Saiu para Entrega",
+              "text": "{primeiro_nome}, seu pedido nº {numero_pedido} saiu para entrega agora. Endereço: {endereco_entrega}. Deixe o celular por perto para o entregador."
+            },
+            {
+              "title": "Pronto para Retirada",
+              "text": "Seu pedido nº {numero_pedido} está pronto para retirada na {loja}. É só falar o número do pedido no balcão."
+            },
+            {
+              "title": "Pedido Concluído",
+              "text": "Obrigado pelo pedido, {primeiro_nome}! Se algo não saiu como você esperava, responda esta mensagem que a gente resolve. Próximo pedido: {link_loja}"
+            },
+            {
+              "title": "Pedido Cancelado",
+              "text": "{primeiro_nome}, o pedido nº {numero_pedido} foi cancelado. Se você não pediu o cancelamento ou já pagou, fale com a gente neste número: {whatsapp_loja}"
+            }
+          ]
+        },
+        {
+          "p": "Os textos que já vêm na tela trazem emojis. Pode manter, mas confira cada um com o botão Enviar Teste antes de ligar: o que fica bonito na tela pode ficar estranho no celular do cliente."
+        }
+      ]
+    },
+    {
+      "h2": "Número da loja, LGPD e regras do WhatsApp",
+      "blocks": [
+        {
+          "p": "O aviso sai do **WhatsApp da própria loja**, conectado ao Mostralo, para o telefone que o cliente digitou no pedido. Se o cliente responder, a resposta chega no WhatsApp da loja, como qualquer conversa."
+        },
+        {
+          "p": "Usar o telefone do pedido para falar do próprio pedido tem base na LGPD: o tratamento de dados é permitido quando necessário para a execução do contrato de que o cliente é parte (Lei 13.709/2018, art. 7º, V). Já a política do WhatsApp Business pede que as pessoas esperem as mensagens que recebem e que a empresa respeite quem pede para não receber mais."
+        },
+        {
+          "ul": [
+            "No aviso de status, só o pedido: nada de promoção, cupom ou campanha no mesmo texto.",
+            "Quem pedir para não receber mensagens da loja não entra em campanha nem em promoção.",
+            "Poucos avisos e úteis: cada mensagem que o cliente não esperava aumenta a chance de ele bloquear ou denunciar o número da loja.",
+            "Telefone errado no pedido é aviso perdido: confira o número quando o cliente liga ou pede no balcão."
+          ]
+        },
+        {
+          "tip": "Este guia é informativo e não substitui a orientação de um advogado. Para mensagens de divulgação, use campanha só para quem aceitou receber."
+        }
+      ]
+    },
+    {
+      "h2": "Como ligar os avisos de status do pedido no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "No painel, abra **WhatsApp > Conexão WhatsApp** e leia o código com o celular do WhatsApp da loja.",
+            "Abra **WhatsApp > Mensagens Automáticas** e ligue o Sistema de Mensagens Automáticas.",
+            "Em Modo de Teste, coloque o seu próprio número e clique em Salvar Tudo.",
+            "Em Status do Pedido, escreva cada aviso (Pedido Recebido, Pedido Confirmado, Pronto para Retirada, Saiu para Entrega, Pedido Concluído, Pedido Cancelado) usando as Variáveis Disponíveis e clique em Salvar no cartão.",
+            "Clique em Enviar Teste em cada cartão e confira no celular como a mensagem chega.",
+            "Ligue só os avisos que você vai usar e clique em Salvar Tudo.",
+            "Faça um pedido de teste pelo link da loja com o seu número e avance as etapas em Pedidos: aceitar (com o tempo), saiu para entrega ou aguarda retirada e concluir.",
+            "No dia a dia, mude a etapa na hora em que ela acontece: o aviso sai quando você muda, não antes."
+          ]
+        },
+        {
+          "tip": "Limites de hoje: o aviso só sai com o WhatsApp da loja conectado (desconectou, o aviso daquela etapa não é reenviado depois); a venda no PDV não avisa; não há como tirar um cliente só dos avisos; e a variável {link_maps}, que aparece na lista, não é preenchida nesses avisos, então não use."
+        },
+        {
+          "p": "Os mesmos avisos valem para o delivery próprio sem comissão por pedido, explicado em [delivery próprio sem comissão](/guia/delivery-proprio-sem-comissao), e para quem tem agenda: os lembretes de horário estão em [lembrete de agendamento pelo WhatsApp](/guia/lembrete-de-agendamento-whatsapp). Veja tudo em [funcionalidades](/funcionalidades) e os outros guias em [Delivery e pedidos](/conteudos/categoria/delivery-e-pedidos)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: o pedido entra, muda de etapa e o cliente fica sabendo",
+    "p": [
+      "Com o Mostralo, o pedido chega pelo seu link, cai na tela de Pedidos e cada mudança de etapa avisa o cliente pelo WhatsApp da sua loja, com o número do pedido, o tempo estimado e o link para acompanhar. Os pedidos do seu link não pagam comissão por pedido (receber online pelo Mostralo tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Avisos de recebido, confirmado, saiu para entrega, pronto, concluído e cancelado",
+      "Textos da loja com nome, número do pedido, valor, tempo e link",
+      "Tempo estimado escolhido na hora de aceitar o pedido",
+      "Link de acompanhamento do pedido para o cliente"
+    ]
+  },
+  "faq": [
+    [
+      "Como avisar o cliente do status do pedido pelo WhatsApp?",
+      "Mande uma mensagem curta em cada mudança de etapa: recebido, confirmado com o tempo estimado, saiu para entrega ou pronto para retirada. No Mostralo, os avisos saem sozinhos pelo WhatsApp da loja quando você muda a etapa do pedido."
+    ],
+    [
+      "Quais status do pedido vale a pena avisar?",
+      "No delivery, recebido, confirmado com o tempo e saiu para entrega. Na retirada, recebido e pronto para retirada. O cancelado sempre, com o contato da loja. Mais que isso costuma incomodar."
+    ],
+    [
+      "Preciso pedir autorização para mandar o status do pedido no WhatsApp?",
+      "O aviso sobre o próprio pedido usa o telefone para cumprir a compra, o que a LGPD permite (art. 7º, V). Promoção e campanha são outra coisa: só para quem aceitou receber. O guia é informativo e não substitui um advogado."
+    ],
+    [
+      "O aviso sai do número do Mostralo ou da minha loja?",
+      "Do WhatsApp da sua loja, conectado ao Mostralo pela leitura do código. A resposta do cliente chega no WhatsApp da loja."
+    ],
+    [
+      "E se eu mudar a etapa duas vezes, o cliente recebe dois avisos?",
+      "Não. Cada aviso sai uma vez por pedido. Se você voltar uma etapa e avançar de novo, a mensagem não se repete."
+    ]
+  ],
+  "sources": [
+    [
+      "Política de Mensagens do WhatsApp Business",
+      "https://whatsappbusiness.com/pt-br/policy/"
+    ],
+    [
+      "WhatsApp Business: mensagens de status do pedido (estudo YouGov para a Meta, dez/2024)",
+      "https://whatsappbusiness.com/pt-br/blog/order-status-messages-whatsapp-automation-seasonal-sales/"
+    ],
+    [
+      "Lei 13.709/2018 (LGPD), art. 7º",
+      "https://www.legjur.com/legislacao/art/LEI_00137092018-7"
+    ],
+    [
+      "Código de Defesa do Consumidor, Lei 8.078/1990 (art. 6º, III)",
+      "https://planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+    ]
+  ],
+  "related": [
+    "pedido-para-retirada-no-balcao",
+    "impressora-termica-para-pedidos",
+    "delivery-proprio-sem-comissao",
+    "lembrete-de-agendamento-whatsapp",
+    "pedido-minimo-delivery",
+    "taxa-de-entrega-noturna"
+  ]
+}

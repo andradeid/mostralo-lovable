@@ -1,0 +1,340 @@
+{
+  "slug": "cardapio-digital-para-food-truck",
+  "title": "Cardápio digital para food truck: ponto do dia e fila",
+  "h1": "Cardápio digital para food truck: cardápio curto, ponto do dia no mapa e pedido sem fila",
+  "description": "Cardápio digital para food truck: quantos itens ter, como trocar endereço e horário do dia, avisar o ponto, tirar a fila do caixa e o que a prefeitura exige.",
+  "excerpt": "O food truck muda de lugar, de horário e de cardápio. Veja como montar um cardápio digital curto, atualizar o ponto do dia no mapa, avisar os clientes e tirar a fila do caixa.",
+  "date": "2026-12-21",
+  "readMinutes": 7,
+  "category": "Por segmento",
+  "keywords": [
+    "cardápio digital para food truck",
+    "sistema para food truck",
+    "qr code food truck",
+    "como divulgar food truck",
+    "localização do food truck",
+    "licença para food truck"
+  ],
+  "image": "/images/guias/cardapio-digital-para-food-truck.jpg",
+  "imageAlt": "Dono de food truck confere o celular no balcão do caminhão antes de abrir o atendimento, cena para explicar o cardápio digital para food truck",
+  "audio": {
+    "src": "/audio/guias/cardapio-digital-para-food-truck.mp3",
+    "duration": 618.5,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 47.07,
+        "target": "s1"
+      },
+      {
+        "t": 118.62,
+        "target": "s2"
+      },
+      {
+        "t": 198.25,
+        "target": "s3"
+      },
+      {
+        "t": 273.64,
+        "target": "s4"
+      },
+      {
+        "t": 326.23,
+        "target": "s5"
+      },
+      {
+        "t": 399.22,
+        "target": "s6"
+      },
+      {
+        "t": 482.69,
+        "target": "s7"
+      },
+      {
+        "t": 564.88,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Um **cardápio digital para food truck** precisa fazer três coisas que o cardápio impresso não faz: mostrar onde você está hoje, mudar na hora quando um item acaba e deixar o cliente pedir pelo celular enquanto a fila anda. Se ele só abre uma foto do cardápio, resolve metade do problema.",
+    "Neste guia você vê quantos itens colocar, como trocar o endereço e o horário do dia sem confundir o cliente, como avisar o ponto, quanto tempo o caixa ganha com o pedido pelo QR Code e o que a prefeitura costuma exigir de quem vende na rua."
+  ],
+  "sections": [
+    {
+      "h2": "Por que o food truck precisa de um cardápio digital diferente",
+      "blocks": [
+        {
+          "p": "O restaurante tem endereço fixo. O food truck, não: num dia está na praça, no outro numa feira, no fim de semana num evento. O cliente que gostou do lanche precisa saber onde você vai estar, e o cardápio é o primeiro lugar onde ele procura."
+        },
+        {
+          "p": "É um mercado grande e de gente pequena. Pelo Censo Empresarial citado pela Central do Varejo (outubro de 2026), eram 216.434 empresas ativas em serviços ambulantes de alimentação em agosto de 2026, 89% delas MEI. A conta inclui carrinhos e barracas, não só caminhões, mas mostra o tamanho da concorrência por atenção."
+        },
+        {
+          "ul": [
+            "O endereço e o horário mudam, e o cliente precisa ver isso no mesmo link de sempre.",
+            "O estoque é pequeno: quando o pão acaba, o item sai do cardápio na hora.",
+            "O espaço é apertado: uma pessoa anota, cobra e entrega ao mesmo tempo.",
+            "O sinal é de celular: o sistema tem que funcionar no 4G, sem computador."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Cardápio curto: quantos itens colocar no food truck",
+      "blocks": [
+        {
+          "p": "No food truck, cada item a mais é mais um insumo na geladeira pequena e mais um tempo de decisão no balcão. A regra prática é montar o cardápio em volta de poucos ingredientes que se repetem. Veja um exemplo de truck de hambúrguer com sete itens:"
+        },
+        {
+          "table": {
+            "head": [
+              "Item",
+              "O que leva",
+              "Ingredientes novos"
+            ],
+            "rows": [
+              [
+                "Lanche clássico",
+                "pão, carne, queijo, molho",
+                "a base de tudo"
+              ],
+              [
+                "Lanche com bacon",
+                "a base + bacon",
+                "bacon"
+              ],
+              [
+                "Lanche de frango",
+                "pão, frango, queijo, molho",
+                "frango"
+              ],
+              [
+                "Batata",
+                "batata frita",
+                "batata"
+              ],
+              [
+                "Combo",
+                "lanche clássico + batata + refrigerante",
+                "nenhum"
+              ],
+              [
+                "Refrigerante lata",
+                "pronto",
+                "nenhum"
+              ],
+              [
+                "Água",
+                "pronto",
+                "nenhum"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Sete itens e só três ingredientes a mais além da base. O combo não pede compra nova e ainda sobe o valor de cada pedido. Para variar, use adicionais (bacon extra, queijo extra) em vez de criar lanches novos: o cliente monta o dele e a geladeira continua a mesma."
+        },
+        {
+          "tip": "Acabou um item no meio do evento? Não apague o produto. Desligue e ligue de novo no dia seguinte. Assim a foto, o preço e os adicionais continuam prontos."
+        }
+      ]
+    },
+    {
+      "h2": "Onde estou hoje: endereço, mapa e horário do dia",
+      "blocks": [
+        {
+          "p": "O cliente abre o seu link e vê o endereço no menu da loja (o botão de três tracinhos no topo) e no rodapé, com os botões para abrir o caminho no Google Maps, no Waze ou no Uber. Por isso o endereço precisa estar certo antes de você ligar a chapa."
+        },
+        {
+          "img": "/images/guias/cardapio-digital-para-food-truck-2.jpg",
+          "alt": "Diagrama do cardápio digital para food truck em 4 passos: endereço e pino no mapa na véspera, horário especial no dia do evento, QR Code no balcão e desligar no app o item que acabou, com o tempo do caixa caindo de 60 para 36 minutos por hora",
+          "caption": "Cardápio digital para food truck: o ponto, o horário e o cardápio do dia no mesmo link (exemplo de tempo de caixa)."
+        },
+        {
+          "ul": [
+            "**Endereço do dia:** troque o texto do endereço e mova o pino no mapa. Os botões de rota usam o pino, então trocar só o texto deixa o cliente indo para o ponto de ontem.",
+            "**Horário do dia:** cadastre o dia do evento como dia especial, com a data e o horário daquele dia. Ele vale só naquela data e depois a semana volta ao normal.",
+            "**Dia sem trabalhar:** marque o dia especial como fechado. O link continua no ar, mas não recebe pedido para aquele dia.",
+            "**Parou antes da hora:** feche a loja com um toque no painel ou no app. Para reabrir, outro toque."
+          ]
+        },
+        {
+          "p": "Um cuidado: o horário cadastrado vai até 23h59. Em evento que entra na madrugada, os pedidos pelo link param à meia-noite. O que você vende no caixa continua normal."
+        }
+      ]
+    },
+    {
+      "h2": "Como avisar o ponto do dia sem virar spam",
+      "blocks": [
+        {
+          "p": "Um aviso por dia, no mesmo horário, com o link do cardápio, funciona melhor que cinco mensagens soltas. Use o status do WhatsApp, os stories do Instagram e o link na bio, que é o mesmo link do cardápio. Mande mensagem direta só para quem pediu para receber."
+        },
+        {
+          "templates": [
+            {
+              "title": "Ponto do dia",
+              "text": "Hoje o [nome do truck] está na [local], das [hora de abertura] às [hora de fechamento]. Peça pelo link e retire sem fila: [link do cardápio]"
+            },
+            {
+              "title": "Evento",
+              "text": "Neste [dia] estamos no [nome do evento], em [endereço]. O cardápio do evento já está no link e dá para pedir pelo celular quando chegar: [link do cardápio]"
+            },
+            {
+              "title": "Encerrando",
+              "text": "O [item] acabou por hoje. Ainda temos [itens] até as [hora]. Amanhã estamos na [local]."
+            }
+          ]
+        },
+        {
+          "p": "Para o Instagram virar pedido, e não só curtida, veja como usar o mesmo link no perfil no guia de [link na bio com cardápio digital](/guia/link-na-bio-cardapio-digital). Outros nichos de comida estão em [Por segmento](/conteudos/categoria/por-segmento)."
+        }
+      ]
+    },
+    {
+      "h2": "Fila no evento: QR Code no balcão e pedido para retirada",
+      "blocks": [
+        {
+          "p": "No evento, a fila nasce no caixa, não na chapa: a mesma pessoa explica o cardápio, anota, cobra e dá troco. Cole um cartaz com o QR Code na lateral do truck. Quem está na fila abre o cardápio, escolhe, pede como retirada e acompanha pelo celular até aparecer que está pronto. Os detalhes de chamar pelo nome estão no guia de [pedido para retirada no balcão](/guia/pedido-para-retirada-no-balcao)."
+        },
+        {
+          "p": "Veja a conta num exemplo: um evento de 4 horas, 40 pedidos por hora e um minuto e meio de caixa para cada pedido feito no balcão."
+        },
+        {
+          "table": {
+            "head": [
+              "Cenário (exemplo)",
+              "Pedidos no caixa por hora",
+              "Tempo de caixa por hora",
+              "Tempo livre no evento"
+            ],
+            "rows": [
+              [
+                "Todo mundo pede no balcão",
+                "40",
+                "60 min",
+                "nenhum"
+              ],
+              [
+                "4 em cada 10 pedem pelo QR Code",
+                "24",
+                "36 min",
+                "1 h 36 min"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Com 4 em cada 10 pedindo pelo celular, sobram 24 minutos por hora para quem estava no caixa ajudar a montar e entregar. Em 4 horas, são 1 hora e 36 minutos. Leve um chip com boa cobertura: o pedido pelo link e o caixa precisam de internet. Mais saídas para a fila estão em [como reduzir fila na lanchonete](/guia/como-reduzir-fila-na-lanchonete)."
+        }
+      ]
+    },
+    {
+      "h2": "Ponto na rua: o que a prefeitura exige (o exemplo de São Paulo)",
+      "blocks": [
+        {
+          "p": "Cada cidade tem a sua regra, e vale conferir na prefeitura antes de escolher o ponto. A de São Paulo, a Lei 15.947/2013, mostra o que costuma ser cobrado de quem vende comida na rua:"
+        },
+        {
+          "ul": [
+            "O food truck entra na categoria A: equipamento em veículo, recolhido no fim do expediente, com até 6,30 metros (art. 3º).",
+            "Para ficar na rua é preciso o Termo de Permissão de Uso, dado pela Subprefeitura, com endereço, dias e períodos, de 4 a 12 horas por dia (arts. 11, 23 e 36).",
+            "É proibido montar fora do local autorizado (art. 46), e a mesma empresa não pode ter mais de um termo (art. 18).",
+            "Em evento, o organizador pede um alvará único que cobre todos os trucks (art. 25).",
+            "Desde a Lei 17.087/2019, o empresário ou um dos sócios precisa estar no local durante todo o período (art. 42)."
+          ]
+        },
+        {
+          "p": "Na prática, o ponto da rua é fixo. Quem roda a cidade faz isso em eventos, áreas privadas e food parks, e é aí que o endereço do dia no cardápio faz mais diferença."
+        },
+        {
+          "tip": "Este guia é informativo e não substitui a orientação da prefeitura, da vigilância sanitária da sua cidade ou de um contador."
+        }
+      ]
+    },
+    {
+      "h2": "Passo a passo: o cardápio digital do food truck no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Cadastre os produtos com foto e preço e use adicionais para as variações, em vez de criar itens novos.",
+            "Monte o combo como um produto, com o lanche, a batata e a bebida.",
+            "Em Minha Loja, Configurar, etapa Entrega, marque que permite retirada no local e, se não entrega, que não faz entregas.",
+            "Na mesma etapa, escreva o endereço do dia, use o botão Mapa para colocar o pino no lugar certo e clique em Salvar Entrega.",
+            "No horário de funcionamento, adicione o dia do evento como dia especial, com a data e o horário daquele dia.",
+            "Imprima o QR Code do seu link e cole na lateral do truck e no balcão.",
+            "No app Mostralo (Android), use a aba Produtos para desligar o que acabou e para abrir ou fechar a loja.",
+            "No fim do dia, veja em Relatórios os produtos que mais saíram e ajuste a compra do próximo evento."
+          ]
+        },
+        {
+          "tip": "Troque o endereço e o pino na véspera, logo depois de fechar. Quem abrir o link à noite para ver onde você vai estar já encontra o ponto certo."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: o cardápio do food truck que acompanha o caminhão",
+    "p": [
+      "Com o Mostralo, o seu food truck tem um link só para o cardápio, o endereço do dia com rota no mapa, o pedido para retirada e o caixa no celular. Os pedidos do seu link não pagam comissão por pedido (receber online pelo Mostralo tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Cardápio digital com QR Code, foto, combos e adicionais",
+      "Endereço, pino no mapa e horário especial para cada dia de evento",
+      "Pedido para retirada com acompanhamento pelo celular do cliente",
+      "App no celular para desligar o que acabou e abrir ou fechar a loja"
+    ]
+  },
+  "faq": [
+    [
+      "Qual o melhor cardápio digital para food truck?",
+      "O que deixa o cliente pedir pelo celular, mostra o endereço do dia com rota no mapa e deixa você desligar um item que acabou na hora. Um cardápio em foto ou PDF só mostra os preços."
+    ],
+    [
+      "Como mostrar a localização do food truck no cardápio?",
+      "Troque o endereço e o pino do mapa antes de abrir. No Mostralo isso fica em Minha Loja, Configurar, etapa Entrega, e o cliente vê o endereço com os botões de rota no menu e no rodapé da loja."
+    ],
+    [
+      "Quantos itens deve ter o cardápio de um food truck?",
+      "Poucos e com ingredientes que se repetem. Um exemplo de truck de hambúrguer funciona com sete itens: três lanches, batata, um combo e duas bebidas, e as variações ficam nos adicionais."
+    ],
+    [
+      "O cardápio digital funciona sem Wi-Fi no evento?",
+      "Funciona com o 4G do celular. O pedido pelo link e o caixa precisam de internet, então leve um chip com boa cobertura no local."
+    ],
+    [
+      "Precisa de licença para vender com food truck na rua?",
+      "Sim, e a regra é da prefeitura de cada cidade. Em São Paulo, por exemplo, é preciso o Termo de Permissão de Uso da Subprefeitura, que fixa endereço, dias e horários."
+    ]
+  ],
+  "sources": [
+    [
+      "Lei 15.947/2013 de São Paulo (comida de rua) - Câmara Municipal de São Paulo",
+      "https://www.saopaulo.sp.leg.br/iah/fulltext/leis/L15947.pdf"
+    ],
+    [
+      "Lei 17.087/2019 de São Paulo (altera a lei da comida de rua) - Normas Brasil",
+      "https://www.normasbrasil.com.br/norma/lei-17087-2019-sao-paulo_377687.html"
+    ],
+    [
+      "Food truck no Brasil: mercado e tendências em 2026 - Central do Varejo",
+      "https://centraldovarejo.com.br/food-truck-no-brasil-mercado-e-tendencias-em-2026/"
+    ],
+    [
+      "Food Truck: comece seu negócio - Sebrae/PR",
+      "https://sebraepr.com.br/wp-content/uploads/2024/09/Food-Truck-Comece-seu-negocio.pdf"
+    ]
+  ],
+  "related": [
+    "pedido-para-retirada-no-balcao",
+    "como-reduzir-fila-na-lanchonete",
+    "cardapio-qr-code-na-mesa",
+    "sistema-para-lanchonete",
+    "link-na-bio-cardapio-digital",
+    "combo-para-hamburgueria"
+  ]
+}

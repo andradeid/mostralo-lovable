@@ -1,0 +1,402 @@
+{
+  "slug": "loja-virtual-de-cosmeticos",
+  "title": "Loja virtual de cosméticos: tons, kits e entrega no bairro",
+  "h1": "Loja virtual de cosméticos: como vender maquiagem, perfume e cuidados com a pele sem errar o estoque",
+  "description": "Loja virtual de cosméticos: como cadastrar tons e tamanhos, a conta do kit que dá lucro, validade, o que a Anvisa exige de quem revende e a entrega no bairro.",
+  "excerpt": "Como montar a loja virtual de cosméticos de uma loja de bairro: tom de batom com estoque próprio, perfume por tamanho, a conta do kit, validade, regras da Anvisa e entrega ou retirada.",
+  "date": "2026-12-22",
+  "readMinutes": 8,
+  "category": "Por segmento",
+  "keywords": [
+    "loja virtual de cosméticos",
+    "como vender cosméticos online",
+    "loja de cosméticos online",
+    "kit de cosméticos para vender",
+    "vender perfume online",
+    "estoque de maquiagem por cor"
+  ],
+  "image": "/images/guias/loja-virtual-de-cosmeticos.jpg",
+  "imageAlt": "Dona de loja de cosméticos e perfumaria no balcão, entre perfumes, batons e um kit de presente, olhando no celular um pedido da loja virtual de cosméticos enquanto embala a sacola",
+  "audio": {
+    "src": "/audio/guias/loja-virtual-de-cosmeticos.mp3",
+    "duration": 678.5,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0,
+        "target": "intro"
+      },
+      {
+        "t": 60.31,
+        "target": "s1"
+      },
+      {
+        "t": 123.9,
+        "target": "s2"
+      },
+      {
+        "t": 213.17,
+        "target": "s3"
+      },
+      {
+        "t": 307.73,
+        "target": "s4"
+      },
+      {
+        "t": 386.52,
+        "target": "s5"
+      },
+      {
+        "t": 474.87,
+        "target": "s6"
+      },
+      {
+        "t": 540.15,
+        "target": "s7"
+      },
+      {
+        "t": 617.06,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Uma loja virtual de cosméticos que funciona tem três coisas: cada tom e cada tamanho com o seu estoque, kits que dão lucro de verdade e só produto regularizado na Anvisa, com retirada na loja ou entrega no bairro. O resto é foto boa e descrição clara.",
+    "O mercado é grande: higiene pessoal, perfumaria e cosméticos venderam 175 bilhões de reais no Brasil em 2025, segundo a ABIHPEC. E a maior parte ainda compra na loja física: numa pesquisa de agosto de 2026, 58% preferem a loja e 27% o digital. Por isso a loja de bairro leva vantagem quando põe o estoque no link: a cliente escolhe o tom em casa, paga e busca no mesmo dia. Este guia mostra como montar isso sem bagunçar o estoque nem cair em problema com a vigilância sanitária."
+  ],
+  "sections": [
+    {
+      "h2": "O que uma loja virtual de cosméticos precisa ter",
+      "blocks": [
+        {
+          "p": "Quem compra maquiagem e perfume pela internet tem três medos: errar o tom, receber produto falso e esperar demais. A loja resolve os três antes de a cliente precisar perguntar."
+        },
+        {
+          "table": {
+            "head": [
+              "O que a cliente precisa",
+              "Como a loja resolve"
+            ],
+            "rows": [
+              [
+                "Ver o tom certo",
+                "Foto de cada tom e bolinha de cor na hora de escolher"
+              ],
+              [
+                "Saber se tem",
+                "Tom esgotado aparece riscado, e não some da página"
+              ],
+              [
+                "Confiar no produto",
+                "Marca, volume, modo de uso e número de regularização na descrição"
+              ],
+              [
+                "Ganhar um presente pronto",
+                "Kits com preço fechado e embalagem"
+              ],
+              [
+                "Receber rápido",
+                "Retirada na loja ou entrega no bairro, com a taxa à vista"
+              ],
+              [
+                "Pagar sem enrolação",
+                "Pix ou cartão no próprio pedido"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Se a sua loja também atende muito pelo WhatsApp, o link resolve a parte do catálogo e a conversa fica só para dúvida de tom e presente. Para a parte de atendimento com IA, vale ler o guia de [WhatsApp para loja de cosméticos](https://siva.ia.br/guia/whatsapp-para-loja-de-cosmeticos) do SIVA."
+        }
+      ]
+    },
+    {
+      "h2": "Como cadastrar tons, tamanhos e fragrâncias sem bagunçar o estoque",
+      "blocks": [
+        {
+          "p": "O erro mais comum é cadastrar o batom como um produto só, com estoque total de 40 unidades. A cliente compra o tom vermelho, que acabou ontem, e você descobre na hora de separar. A regra é simples: cada coisa que tem estoque próprio precisa de um lugar próprio no cadastro."
+        },
+        {
+          "table": {
+            "head": [
+              "Produto",
+              "O que muda",
+              "Como cadastrar"
+            ],
+            "rows": [
+              [
+                "Batom, base, esmalte, sombra",
+                "Só o tom, preço igual",
+                "Um produto com grade de cor: estoque e código por tom"
+              ],
+              [
+                "Perfume 30, 50 e 100 ml",
+                "Tamanho e preço",
+                "Um produto para cada tamanho, cada um com o seu estoque"
+              ],
+              [
+                "Shampoo 300 ml e 1 litro",
+                "Tamanho e preço",
+                "Um produto para cada tamanho"
+              ],
+              [
+                "Creme com 3 fragrâncias, mesmo preço",
+                "Só a fragrância",
+                "Um produto com grade de fragrância"
+              ],
+              [
+                "Kit de presente",
+                "Vários itens juntos",
+                "Um produto próprio, com o estoque dos kits montados"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Na grade, cada tom tem quantidade e código de barras, e o pedido baixa exatamente o tom vendido. É o mesmo jeito que uma loja de roupas controla cor e tamanho; o passo a passo completo está em [grade de estoque por cor e tamanho](/guia/grade-de-estoque-cor-e-tamanho). Como a grade tem preço único, tamanhos com preços diferentes ficam como produtos separados."
+        },
+        {
+          "p": "Na descrição de cada produto, escreva marca, volume, para que serve, modo de uso, cuidados e o número de regularização que está no rótulo. Isso responde a dúvida antes da conversa e mostra que o produto é original."
+        }
+      ]
+    },
+    {
+      "h2": "Kit de cosméticos para vender: a conta que mostra se dá lucro",
+      "blocks": [
+        {
+          "p": "Kit vende bem em datas como Natal, Dia das Mães e Dia dos Namorados, mas o desconto sai da sua margem. Faça a conta antes. Exemplo com valores ilustrativos: um kit de hidratação com shampoo, condicionador e máscara."
+        },
+        {
+          "table": {
+            "head": [
+              "Item",
+              "Preço avulso",
+              "Custo"
+            ],
+            "rows": [
+              [
+                "Shampoo 300 ml",
+                "R$ 39,90",
+                "R$ 20,00"
+              ],
+              [
+                "Condicionador 300 ml",
+                "R$ 39,90",
+                "R$ 20,00"
+              ],
+              [
+                "Máscara 250 g",
+                "R$ 49,90",
+                "R$ 25,00"
+              ],
+              [
+                "Necessaire e laço",
+                "não",
+                "R$ 6,00"
+              ],
+              [
+                "Total separado",
+                "R$ 129,70 (sobra R$ 64,70)",
+                "R$ 65,00"
+              ],
+              [
+                "Kit por R$ 119,90",
+                "sobra R$ 48,90",
+                "R$ 71,00"
+              ]
+            ]
+          }
+        },
+        {
+          "img": "/images/guias/loja-virtual-de-cosmeticos-2.jpg",
+          "alt": "Diagrama da loja virtual de cosméticos: como cadastrar tom, tamanho e kit, e a conta do kit de hidratação que mostra quando o desconto dá lucro",
+          "caption": "Loja virtual de cosméticos: cada tom e cada tamanho com estoque próprio, e o kit só dá lucro quando atrai quem levaria um item só."
+        },
+        {
+          "p": "Quem já levaria os três itens deixa R$ 15,80 a menos no kit. Quem levaria só o shampoo, que deixaria R$ 19,90, passa a deixar R$ 48,90: R$ 29,00 a mais. O empate fica perto de 35%. Se de cada 10 kits, 4 ou mais forem para quem levaria um item só, o kit rende mais do que vender separado. Se quase todo kit vai para cliente que já comprava tudo, o desconto é prejuízo."
+        },
+        {
+          "ul": [
+            "Monte o kit com um item que gira muito e um que gira pouco.",
+            "Defina quantos kits vai montar e cadastre só essa quantidade.",
+            "Ao montar 10 kits, tire 10 de cada item no estoque. O kit não baixa os itens sozinho.",
+            "Desmontou kit que sobrou? Devolva os itens ao estoque no mesmo dia."
+          ]
+        },
+        {
+          "p": "Se a ideia é girar um produto parado, às vezes uma [promoção leve 3 pague 2](/guia/promocao-leve-x-pague-y) ou um [brinde acima de um valor](/guia/promocao-com-brinde) funciona melhor que o kit. A conta da margem de cada item está em [como calcular margem de lucro](/guia/como-calcular-margem-de-lucro)."
+        }
+      ]
+    },
+    {
+      "h2": "Validade: como não perder dinheiro com produto vencendo",
+      "blocks": [
+        {
+          "p": "Cosmético vence. Na loja física, você vê a caixa empoeirada; na loja virtual, o produto continua lindo na foto. Faça uma rotina de validade uma vez por mês, com três faixas."
+        },
+        {
+          "table": {
+            "head": [
+              "Faixa",
+              "O que fazer"
+            ],
+            "rows": [
+              [
+                "Mais de 6 meses",
+                "Venda normal"
+              ],
+              [
+                "De 3 a 6 meses",
+                "Destaque na loja, sugestão junto com outro produto, entra em kit"
+              ],
+              [
+                "Menos de 3 meses",
+                "Preço de oferta ou leve 2, e aviso da validade na descrição"
+              ],
+              [
+                "Vencido",
+                "Sai da loja e da prateleira na hora. Não vende, nem com desconto"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Exemplo: 6 cremes que custaram R$ 22,00 cada vencem em 60 dias. Se vencerem, você perde R$ 132,00. Em oferta a R$ 34,90 (o normal é R$ 45,90), ainda sobram R$ 12,90 por unidade: R$ 77,40 se os 6 forem vendidos, em vez de prejuízo."
+        },
+        {
+          "tip": "Na compra, confira a validade antes de dar entrada. Lote que chega com pouco prazo vira problema seu, não do fornecedor."
+        }
+      ]
+    },
+    {
+      "h2": "O que a Anvisa exige de quem revende cosmético",
+      "blocks": [
+        {
+          "p": "Quem só revende não precisa registrar produto. Mas responde pelo que vende. Em julho de 2026, a Anvisa proibiu a venda de vários cosméticos irregulares, entre eles um perfume de fabricante desconhecido e um produto vendido em marketplace com rótulo diferente do original. Cinco cuidados evitam a maior parte dos problemas."
+        },
+        {
+          "ol": [
+            "Compre de fornecedor com nota fiscal e guarde as notas.",
+            "Confira o produto na consulta da Anvisa: com a situação ativa, ele pode ser vendido.",
+            "Fuja de produto sem rótulo em português ou sem fabricante identificado, mesmo que o preço seja ótimo.",
+            "Não divida perfume em frascos menores para vender (o chamado decant). Isso é fracionamento, uma atividade com exigências sanitárias próprias, como área separada e manual de boas práticas.",
+            "Na descrição, nada de promessa de tratamento: cosmético limpa, perfuma, hidrata e embeleza. Palavras como cura, trata queda ou elimina celulite ficam de fora."
+          ]
+        },
+        {
+          "p": "Além disso, a loja segue a licença da vigilância sanitária da sua cidade, que varia de prefeitura para prefeitura."
+        },
+        {
+          "tip": "Este guia é informativo e não substitui a orientação da vigilância sanitária da sua cidade nem de um advogado."
+        }
+      ]
+    },
+    {
+      "h2": "Entrega no bairro, retirada, pagamento e troca",
+      "blocks": [
+        {
+          "p": "Loja de cosméticos de bairro ganha na velocidade: a cliente pede de manhã e busca à tarde. Deixe as duas opções no pedido, com a taxa por região à vista e, se quiser, [frete grátis a partir de um valor](/guia/frete-gratis-a-partir-de-um-valor). Pix na chave da loja não tem taxa; Pix e cartão online têm taxa à parte de quem processa o pagamento."
+        },
+        {
+          "p": "Na troca, a compra pela internet tem 7 dias para a cliente desistir, contados do recebimento (artigo 49 do Código de Defesa do Consumidor), e a lei não traz exceção para cosmético. Para defeito, o prazo de reclamação de produto não durável é de 30 dias (artigo 26). Combine por escrito na descrição da loja como a devolução funciona e trate os casos com bom senso."
+        },
+        {
+          "templates": [
+            {
+              "title": "Pedido pronto para retirada",
+              "text": "Oi, [nome]! Seu pedido [número] já está separado. Pode retirar hoje até as [horário] na [endereço]. É só dizer o seu nome no balcão."
+            },
+            {
+              "title": "Tom esgotado depois do pedido",
+              "text": "Oi, [nome]! O tom [tom] acabou de esgotar. Tenho o [tom parecido], que fica bem próximo. Quer trocar por ele ou prefere o valor de volta?"
+            },
+            {
+              "title": "Kit de presente",
+              "text": "Oi, [nome]! Seu kit vai embalado para presente. Quer que eu coloque um cartão? Me diga o nome de quem vai receber e uma frase curta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Passo a passo para montar a loja virtual de cosméticos no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Em Produtos, cadastre as categorias (Maquiagem, Perfumaria, Cabelos, Pele, Kits) e as fotos de cada item.",
+            "Nos itens com tom ou fragrância de mesmo preço, ligue a grade de cor: estoque e código por tom.",
+            "Nos itens simples, ligue o controle de estoque e o alerta de estoque baixo, que aparece no painel.",
+            "Cadastre os kits como produtos próprios e informe o custo de cada um para ver a margem.",
+            "Use o preço de oferta para produto perto da validade e as promoções para leve 3 pague 2, brinde ou frete grátis.",
+            "Em Entrega, desenhe as regiões com a taxa de cada uma e ligue a retirada na loja.",
+            "Em Pagamento, escolha Pix na chave, Pix online ou Mercado Pago.",
+            "Faça um pedido de teste e confira se o tom vendido baixou do estoque."
+          ]
+        },
+        {
+          "p": "Para aparecer no Google com foto e preço, veja também [produtos no Google Shopping](/guia/produtos-no-google-shopping). Outras lojas e negócios do mesmo tipo estão na categoria [Por segmento](/conteudos/categoria/por-segmento), e a lista de recursos completa em [funcionalidades](/funcionalidades)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: sua loja de cosméticos com estoque por tom, kits e entrega no bairro",
+    "p": [
+      "Com o Mostralo, sua loja de cosméticos ganha uma loja virtual com o seu endereço, onde a cliente vê a foto de cada tom, sabe o que tem em estoque, monta o pedido e paga no Pix ou no cartão. O pedido chega no painel com o tom certo, o estoque baixa sozinho e você escolhe entre retirada e entrega por região. Sem comissão por pedido (o pagamento online tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias."
+    ],
+    "bullets": [
+      "Grade de cor com estoque e código para cada tom",
+      "Kits, preço de oferta, leve 3 pague 2 e brinde",
+      "Retirada na loja ou entrega com taxa por região",
+      "Alerta de estoque baixo e margem de cada produto no painel"
+    ]
+  },
+  "faq": [
+    [
+      "Preciso de autorização da Anvisa para ter uma loja virtual de cosméticos?",
+      "Quem só revende não registra produto na Anvisa, mas deve vender só produto regularizado e seguir a licença da vigilância sanitária da sua cidade. Confira cada produto na consulta da Anvisa e guarde as notas fiscais."
+    ],
+    [
+      "Posso vender perfume em decant?",
+      "Dividir perfume em frascos menores é fracionamento, uma atividade com exigências sanitárias próprias. Quem só revende deve vender o frasco original lacrado."
+    ],
+    [
+      "Como controlar o estoque de batom por cor?",
+      "Cadastre o batom com grade de cor. Cada tom tem a sua quantidade e o seu código, e o pedido baixa exatamente o tom vendido. Tom esgotado aparece riscado na loja."
+    ],
+    [
+      "Kit de cosméticos com desconto dá lucro?",
+      "Dá quando atrai quem levaria só um item. No exemplo do guia, o empate fica perto de 35%: se 4 ou mais de cada 10 kits forem para quem levaria um item só, o kit rende mais do que vender separado."
+    ],
+    [
+      "A cliente pode devolver cosmético comprado pela internet?",
+      "Na compra pela internet, há 7 dias para desistir, contados do recebimento, e a lei não traz exceção para cosmético. Combine por escrito como a devolução funciona. Para defeito, o prazo de reclamação é de 30 dias."
+    ]
+  ],
+  "sources": [
+    [
+      "O Hoje: Brasil bate R$ 175 bilhões no mercado de beleza (ABIHPEC, 10/08/2026)",
+      "https://ohoje.com/2026/08/10/brasil-bate-r-175-bilhoes-no-mercado-de-beleza-e-setor-mira-novas-tendencias/"
+    ],
+    [
+      "Mercado&Consumo: seis em cada dez brasileiros gastam mais de R$ 100 por mês com beleza (07/10/2026)",
+      "https://mercadoeconsumo.com.br/07/10/2026/noticias-varejo/seis-em-cada-dez-brasileiros-gastam-mais-de-r-100-por-mes-com-beleza/"
+    ],
+    [
+      "Agência Gov: Anvisa proíbe fabricação e venda de cosméticos irregulares (24/07/2026)",
+      "https://agenciagov.ebc.com.br/noticias/202607/anvisa-proibe-fabricacao-e-venda-de-cosmeticos-irregulares"
+    ],
+    [
+      "Anvisa: saiba como consultar um produto de higiene pessoal, perfume ou cosmético",
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2023/saiba-como-consultar-um-produto-de-higiene-pessoal-perfume-ou-cosmetico"
+    ]
+  ],
+  "related": [
+    "grade-de-estoque-cor-e-tamanho",
+    "loja-virtual-de-roupas",
+    "promocao-leve-x-pague-y",
+    "promocao-com-brinde",
+    "produtos-no-google-shopping",
+    "frete-gratis-a-partir-de-um-valor"
+  ]
+}

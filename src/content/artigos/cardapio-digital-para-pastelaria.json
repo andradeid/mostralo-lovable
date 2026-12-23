@@ -1,0 +1,353 @@
+{
+  "slug": "cardapio-digital-para-pastelaria",
+  "title": "Cardápio digital para pastelaria: sabores, combos e almoço",
+  "h1": "Cardápio digital para pastelaria: sabores, tamanhos, combo com bebida e o pedido do almoço sem correria",
+  "description": "Cardápio digital para pastelaria: como organizar sabores e tamanhos, montar o combo com caldo de cana sem perder margem e receber o almoço antes do pico.",
+  "excerpt": "Muitos sabores, dois tamanhos, combo com caldo de cana e um pico curto na hora do almoço. Veja como montar o cardápio digital da pastelaria, fazer a conta do combo e tirar a correria do meio-dia.",
+  "date": "2026-12-23",
+  "readMinutes": 7,
+  "category": "Por segmento",
+  "keywords": [
+    "cardápio digital para pastelaria",
+    "sistema para pastelaria",
+    "delivery de pastel",
+    "combo de pastel e caldo de cana",
+    "como montar cardápio de pastelaria",
+    "pedido antecipado no almoço"
+  ],
+  "image": "/images/guias/cardapio-digital-para-pastelaria.jpg",
+  "imageAlt": "Dono de pastelaria confere os pedidos no celular no balcão, com pastéis fritos, copo de caldo de cana e sacos de entrega, cena para explicar o cardápio digital para pastelaria",
+  "audio": {
+    "src": "/audio/guias/cardapio-digital-para-pastelaria.mp3",
+    "duration": 718.7,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 42.79,
+        "target": "s1"
+      },
+      {
+        "t": 130.34,
+        "target": "s2"
+      },
+      {
+        "t": 214.97,
+        "target": "s3"
+      },
+      {
+        "t": 292.0,
+        "target": "s4"
+      },
+      {
+        "t": 399.03,
+        "target": "s5"
+      },
+      {
+        "t": 485.62,
+        "target": "s6"
+      },
+      {
+        "t": 565.69,
+        "target": "s7"
+      },
+      {
+        "t": 665.09,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Um **cardápio digital para pastelaria** precisa resolver três coisas: mostrar muitos sabores sem virar uma lista cansativa, deixar o cliente escolher tamanho, adicional e bebida sem erro de anotação, e espalhar os pedidos do almoço para a fritadeira não travar ao meio-dia. Se ele é só uma foto do cardápio impresso, resolve apenas a primeira.",
+    "Neste guia você vê como organizar sabores e tamanhos, quanto desconto o combo com bebida aguenta, como receber o pedido do almoço antes do pico, os cuidados com o óleo que a Anvisa recomenda e o passo a passo para montar tudo no Mostralo."
+  ],
+  "sections": [
+    {
+      "h2": "O que o cardápio digital da pastelaria precisa ter",
+      "blocks": [
+        {
+          "p": "A pastelaria tem um cardápio largo e uma operação curta: muitos recheios, poucos minutos de fritura e um pico concentrado. O cardápio digital precisa acompanhar esse ritmo. Esta é a lista do que faz diferença no dia a dia:"
+        },
+        {
+          "table": {
+            "head": [
+              "O que precisa",
+              "Por que importa",
+              "Como fica no Mostralo"
+            ],
+            "rows": [
+              [
+                "Sabores separados por grupo",
+                "O cliente acha o recheio em segundos",
+                "Categorias: tradicionais, especiais, doces, combos e bebidas"
+              ],
+              [
+                "Tamanho com preço próprio",
+                "Médio e grande sem conta de cabeça",
+                "Variações do produto, cada uma com o preço cheio"
+              ],
+              [
+                "Adicionais e tirar ingrediente",
+                "Queijo extra, ovo, sem cebola, tudo escrito",
+                "Grupos de adicionais com mínimo, máximo e preço"
+              ],
+              [
+                "Combo com bebida",
+                "Bebida em quase todo pedido",
+                "Produto combo com escolhas obrigatórias"
+              ],
+              [
+                "Sabor que acabou some na hora",
+                "Ninguém pede o que não tem",
+                "Botão Ativo no painel ou no app"
+              ],
+              [
+                "Pedido do almoço com horário",
+                "A fritadeira trabalha antes do pico",
+                "Pedidos agendados com limite por horário"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "O que não muda é o que você já sabe fazer: massa boa, recheio generoso e óleo limpo. O cardápio só tira o erro e a espera do caminho. Para o balcão, a mesa e o delivery na mesma fila da cozinha, veja o guia de [sistema para lanchonete](/guia/sistema-para-lanchonete), que trata a operação inteira."
+        }
+      ]
+    },
+    {
+      "h2": "Quantos sabores colocar e como organizar",
+      "blocks": [
+        {
+          "p": "Pastelaria costuma ter mais sabores do que qualquer outra lanchonete, e isso é parte do charme. O problema é a lista: trinta sabores em ordem de cadastro fazem o cliente desistir ou pedir sempre o mesmo. Organize assim:"
+        },
+        {
+          "ul": [
+            "**Tradicionais primeiro:** carne, queijo, frango, pizza, palmito. São os mais pedidos e devem aparecer no topo.",
+            "**Especiais depois:** os recheios premium, que o Sebrae aponta como tendência junto com minipastéis e montagem pelo cliente.",
+            "**Doces num grupo só:** banana com canela, chocolate, romeu e julieta.",
+            "**Nome que diz o recheio:** \"Carne com queijo e azeitona\" vende mais do que \"Especial da casa\", porque o cliente não precisa perguntar.",
+            "**Foto do pastel aberto:** mostra o recheio, que é o que o cliente quer ver."
+          ]
+        },
+        {
+          "p": "Sabor do dia ou de estação entra como produto normal e fica desligado quando não tem. Desligar é melhor do que apagar: no dia em que voltar, é um toque."
+        },
+        {
+          "tip": "Se um sabor quase não sai, tire do cardápio por um mês e veja se alguém sente falta. Cada recheio a menos é um pote a menos na geladeira e menos sobra no fim do dia."
+        }
+      ]
+    },
+    {
+      "h2": "Tamanhos, adicionais e pastel de dois sabores",
+      "blocks": [
+        {
+          "p": "Tamanho é **variação do produto**: o pastel de carne tem Médio e Grande, cada um com o próprio preço cheio. O cliente escolhe na página do produto e o carrinho já mostra o valor certo."
+        },
+        {
+          "p": "Adicionais ficam em grupos. Um grupo \"Turbine seu pastel\" com queijo extra, ovo, bacon e catupiry, cada um com preço. Outro grupo \"Tirar ingrediente\" com opções de preço zero, como sem cebola e sem azeitona, para o pedido chegar escrito na cozinha em vez de ir numa observação solta."
+        },
+        {
+          "ul": [
+            "**Preço do adicional:** no Mostralo, o adicional custa o mesmo em qualquer tamanho. Se o queijo extra do pastel grande precisa custar mais, cadastre o grande como produto separado, com o próprio grupo de adicionais.",
+            "**Pastel de dois sabores:** crie um produto \"Pastel 2 sabores\" com um grupo obrigatório \"Escolha os 2 sabores\", mínimo 2 e máximo 2. A opção de meio a meio da categoria foi feita para pizza e aparece como pizza na loja, então não use para pastel.",
+            "**Limite de adicionais:** coloque um máximo no grupo para o pastel não estourar na fritura."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "A conta do combo pastel e caldo de cana",
+      "blocks": [
+        {
+          "p": "O combo coloca bebida no pedido de quem viria só pelo pastel. Mas cada real de desconto sai da sobra de quem já levava os dois. A conta abaixo usa um exemplo; troque pelos seus custos (o guia de [margem de lucro](/guia/como-calcular-margem-de-lucro) ajuda a chegar neles)."
+        },
+        {
+          "p": "Exemplo: pastel de carne a R$ 12,00 com custo de R$ 4,20 (massa, recheio, óleo e embalagem) sobra R$ 7,80. Caldo de cana de 300 ml a R$ 8,00 com custo de R$ 2,40 sobra R$ 5,60. Separados, os dois custam R$ 20,00 e sobram R$ 13,40."
+        },
+        {
+          "table": {
+            "head": [
+              "Preço do combo",
+              "Sobra do combo",
+              "Perde com quem já levava os dois",
+              "Ganha com quem passa a levar",
+              "Quantos precisam aderir"
+            ],
+            "rows": [
+              [
+                "R$ 18,00",
+                "R$ 11,40",
+                "R$ 2,00 cada",
+                "R$ 3,60 cada",
+                "23 de 60 (38%)"
+              ],
+              [
+                "R$ 18,90",
+                "R$ 12,30",
+                "R$ 1,10 cada",
+                "R$ 4,50 cada",
+                "10 de 60 (1 em 6)"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "A conta da tabela: em 100 pedidos de almoço, 40 já levam pastel e caldo e 60 levam só o pastel. Com o combo a R$ 18,00, você deixa de ganhar R$ 80,00 nos 40 primeiros e precisa que 23 dos outros 60 passem a levar o combo para empatar. A R$ 18,90, a perda cai para R$ 44,00 e bastam 10. **Desconto pequeno empata rápido; desconto grande pede muita gente nova.**"
+        },
+        {
+          "img": "/images/guias/cardapio-digital-para-pastelaria-2.jpg",
+          "alt": "Diagrama do cardápio digital para pastelaria: o caminho do pedido do almoço e a conta do combo pastel e caldo de cana em dois preços",
+          "caption": "Cardápio digital para pastelaria: do sabor ao horário agendado, e quantos clientes o combo precisa ganhar para empatar."
+        },
+        {
+          "p": "Outro jeito de vender a bebida sem desconto é a sugestão no carrinho: quando o cliente adiciona o pastel, o cardápio mostra o caldo e o refrigerante. Para mais ideias de combo, veja o guia de [combo para hamburgueria](/guia/combo-para-hamburgueria)."
+        },
+        {
+          "tip": "Reveja o custo do recheio todo mês. Em novembro de 2026, segundo o IBGE, as carnes subiram 3,54%, a cebola 18,40% e o tomate 43,36% no mês. Um combo que fechava em outubro pode não fechar hoje."
+        }
+      ]
+    },
+    {
+      "h2": "Almoço: o pedido que chega antes do pico",
+      "blocks": [
+        {
+          "p": "O almoço da pastelaria é curto: muita gente pede entre onze e meia e uma e meia, quase ao mesmo tempo. A fritadeira tem um limite de pastéis por vez, e o que passa disso vira espera. Segundo o iFood, os pedidos de almoço cresceram 12,2% em 2025, mesmo com o jantar ainda sendo o maior momento do delivery."
+        },
+        {
+          "p": "A saída é deixar o cliente escolher o horário com antecedência. Com os pedidos agendados ligados no modo Normal mais Agendado, quem quer agora pede agora, e quem já sabe que almoça ao meio-dia marca o horário de manhã."
+        },
+        {
+          "p": "Exemplo: com intervalo de 15 minutos e limite de 6 pedidos por horário, das 11h30 às 13h15 são 8 horários, ou 48 pedidos agendados espalhados em vez de amontoados. O limite conta só os pedidos agendados; os pedidos para agora continuam entrando."
+        },
+        {
+          "p": "Na cozinha, o monitor mostra cada pedido com o tempo de espera mudando de cor aos 5, 10 e 15 minutos, e a [impressora térmica](/guia/impressora-termica-para-pedidos) solta a comanda com sabores e adicionais escritos. Para o balcão, veja também como [reduzir a fila na lanchonete](/guia/como-reduzir-fila-na-lanchonete)."
+        },
+        {
+          "templates": [
+            {
+              "title": "Sabor do dia",
+              "text": "Hoje tem pastel de [sabor] por R$ [preço], só até acabar. Peça pelo link e escolha o horário: [link do cardápio]"
+            },
+            {
+              "title": "Combo do almoço",
+              "text": "Combo do almoço: pastel médio de qualquer sabor tradicional e caldo de cana de 300 ml por R$ [preço]. Peça pelo link: [link do cardápio]"
+            },
+            {
+              "title": "Pedido do escritório",
+              "text": "Vai pedir para a equipe? Faça o pedido de manhã, escolha o horário do almoço e a gente entrega tudo junto, com o nome de cada um nas observações: [link do cardápio]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Óleo e fritura: o que a Anvisa recomenda",
+      "blocks": [
+        {
+          "p": "Pastel crocante depende de óleo bom. O Informe Técnico nº 11 de 2004 da Anvisa traz as recomendações para óleos e gorduras de fritura, e elas servem como rotina da pastelaria:"
+        },
+        {
+          "ul": [
+            "**Temperatura máxima de 180 graus**, controlada pelo termostato da fritadeira.",
+            "**Não completar óleo usado com óleo novo:** o óleo novo se degrada mais rápido misturado ao velho.",
+            "**Filtrar ao fim de cada uso** e retirar os resíduos de massa e recheio.",
+            "**Descartar quando houver espuma e fumaça, escurecimento forte ou cheiro e gosto diferentes.**",
+            "**Não jogar no esgoto:** o comércio deve entregar o óleo usado a empresa licenciada pelo órgão ambiental."
+          ]
+        },
+        {
+          "p": "No delivery, faça um teste simples antes de abrir as entregas: frite, embale como vai para o cliente, espere o tempo da sua entrega mais longa e abra. Se murchou, troque a embalagem antes de trocar o recheio."
+        },
+        {
+          "tip": "Este guia é informativo. Licença, alvará e regras de manipulação de alimentos são definidos pela vigilância sanitária do seu município; confirme com ela o que vale para a sua pastelaria."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar o cardápio da pastelaria no Mostralo",
+      "blocks": [
+        {
+          "p": "O passo a passo abaixo deixa o cardápio pronto para balcão, retirada e delivery. Se preferir, a gente deixa tudo pronto para você."
+        },
+        {
+          "ol": [
+            "Em **Categorias**, crie Pastéis tradicionais, Especiais, Doces, Combos e Bebidas, na ordem em que devem aparecer.",
+            "Em **Produtos**, cadastre cada sabor com foto e descrição do recheio. Em Variações, crie Médio e Grande com o preço cheio de cada um.",
+            "Em **Categorias de Adicionais**, crie \"Turbine seu pastel\" (opcional, com preço e máximo) e \"Tirar ingrediente\" (opções de preço zero). Ligue os grupos aos sabores.",
+            "Para o pastel de dois sabores, crie o produto e um grupo obrigatório \"Escolha os 2 sabores\" com mínimo 2 e máximo 2.",
+            "Para o combo, crie o produto na categoria Combos com os grupos \"Escolha o pastel\" e \"Escolha a bebida\", cada um com mínimo 1 e máximo 1, e deixe sem controle de estoque.",
+            "No produto do pastel, use a seção **Upsell** para sugerir o caldo de cana e o refrigerante quando o cliente adicionar o pastel ao carrinho.",
+            "Em Configurações da loja, etapa **Entrega**, ligue os pedidos agendados no modo Normal mais Agendado, escolha a antecedência mínima e o intervalo, e coloque o Limite por horário que a sua fritadeira aguenta.",
+            "Ainda na etapa Entrega, desenhe as zonas de entrega e ligue a retirada no local. No dia a dia, desligue pelo botão Ativo, no painel ou no app, o sabor que acabou."
+          ]
+        },
+        {
+          "p": "Antes de divulgar, faça um pedido de teste com tamanho, adicional e combo para conferir o que chega na cozinha. Veja todos os recursos na página para [pastelarias](/nicho-pastelarias), as [funcionalidades](/funcionalidades) e outros guias [por segmento](/conteudos/categoria/por-segmento)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: o cardápio da pastelaria que acompanha o pico do almoço",
+    "p": [
+      "Com o Mostralo, a sua pastelaria tem cardápio digital com sabores, tamanhos, adicionais e combos, pedido agendado para o almoço, delivery próprio e retirada no balcão. Os pedidos do seu link não pagam comissão por pedido (receber online pelo Mostralo tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Cardápio digital com foto, tamanhos, adicionais e combos com bebida",
+      "Sugestão de bebida no carrinho e pastel de dois sabores sem erro",
+      "Pedidos agendados com limite por horário para espalhar o almoço",
+      "Monitor da cozinha, impressão do pedido e app para desligar o que acabou"
+    ]
+  },
+  "faq": [
+    [
+      "Qual o melhor cardápio digital para pastelaria?",
+      "O que deixa o cliente escolher sabor, tamanho, adicionais e bebida sozinho, mostra o preço certo e manda o pedido escrito para a cozinha. Um cardápio em foto ou PDF só mostra os preços e deixa a anotação com você."
+    ],
+    [
+      "Como cadastrar pastel médio e grande no cardápio digital?",
+      "Como variações do mesmo produto, cada uma com o preço cheio. Se os adicionais precisam custar mais no grande, cadastre o grande como produto separado, porque no Mostralo o adicional tem um preço só."
+    ],
+    [
+      "Quanto de desconto dar no combo de pastel e caldo de cana?",
+      "Pouco. No exemplo do guia, um combo R$ 1,10 abaixo dos dois separados empata quando 1 em cada 6 clientes que levavam só o pastel passa a levar o combo; com R$ 2,00 de desconto, precisa de quase 4 em cada 10. Faça a conta com os seus custos."
+    ],
+    [
+      "Como evitar a correria do almoço na pastelaria?",
+      "Ligue os pedidos agendados para o cliente escolher o horário com antecedência e coloque um limite de pedidos por horário do tamanho da sua fritadeira. Os pedidos para agora continuam entrando."
+    ],
+    [
+      "De quanto em quanto tempo trocar o óleo da fritura?",
+      "A Anvisa não fixa um número de horas: recomenda fritar a no máximo 180 graus, filtrar ao fim de cada uso, não completar com óleo novo e descartar quando aparecerem espuma, fumaça, escurecimento forte ou cheiro diferente."
+    ]
+  ],
+  "sources": [
+    [
+      "Anvisa: Informe Técnico nº 11, de 5 de outubro de 2004 (óleos e gorduras de fritura)",
+      "https://www.gov.br/anvisa/pt-br/assuntos/alimentos/informes/copy_of_11de2004"
+    ],
+    [
+      "Agência Sebrae: clássico brasileiro, pastel ganha novas versões sem perder a tradição (23/09/2026)",
+      "https://agenciasebrae.com.br/cultura-empreendedora/classico-brasileiro-pastel-ganha-novas-versoes-sem-perder-a-tradicao/"
+    ],
+    [
+      "Central do Varejo: hábitos de consumo no delivery mudam no Brasil, aponta iFood (28/08/2026)",
+      "https://centraldovarejo.com.br/habitos-de-consumo-no-delivery-mudam-no-brasil-aponta-ifood/"
+    ],
+    [
+      "Brasil de Fato: inflação oficial fica em 0,36% em novembro, puxada por alimentos (11/12/2026)",
+      "https://www.brasildefato.com.br/2026/12/11/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos/"
+    ]
+  ],
+  "related": [
+    "sistema-para-lanchonete",
+    "combo-para-hamburgueria",
+    "como-reduzir-fila-na-lanchonete",
+    "como-calcular-margem-de-lucro",
+    "impressora-termica-para-pedidos",
+    "delivery-proprio-sem-comissao"
+  ]
+}

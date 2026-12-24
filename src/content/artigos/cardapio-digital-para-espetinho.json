@@ -1,0 +1,355 @@
+{
+  "slug": "cardapio-digital-para-espetinho",
+  "title": "Cardápio digital para espetinho: jantinha e pedido da noite",
+  "h1": "Cardápio digital para espetinho: ponto da carne, jantinha montada e o pedido da noite sem fila na churrasqueira",
+  "description": "Cardápio digital para espetinho: como cadastrar espetos, ponto e jantinha, fazer a conta do espeto e receber o pedido da noite sem lotar a churrasqueira.",
+  "excerpt": "Espeto que sai em minutos, jantinha com quatro acompanhamentos e movimento que começa com a brasa. Veja como montar o cardápio do espetinho, fazer a conta do espeto e espalhar os pedidos da noite.",
+  "date": "2026-12-24",
+  "readMinutes": 7,
+  "category": "Por segmento",
+  "keywords": [
+    "cardápio digital para espetinho",
+    "sistema para espetinho",
+    "delivery de espetinho",
+    "cardápio de espetinho e jantinha",
+    "pedido de churrasquinho online",
+    "como vender espetinho pelo whatsapp"
+  ],
+  "image": "/images/guias/cardapio-digital-para-espetinho.jpg",
+  "imageAlt": "Dono de espetinho confere os pedidos no celular ao lado da churrasqueira com espetos na brasa, à noite, cena para explicar o cardápio digital para espetinho",
+  "audio": {
+    "src": "/audio/guias/cardapio-digital-para-espetinho.mp3",
+    "duration": 787.4,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 53.39,
+        "target": "s1"
+      },
+      {
+        "t": 138.22,
+        "target": "s2"
+      },
+      {
+        "t": 233.13,
+        "target": "s3"
+      },
+      {
+        "t": 355.47,
+        "target": "s4"
+      },
+      {
+        "t": 471.37,
+        "target": "s5"
+      },
+      {
+        "t": 537.6,
+        "target": "s6"
+      },
+      {
+        "t": 626.92,
+        "target": "s7"
+      },
+      {
+        "t": 728.23,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Um **cardápio digital para espetinho** precisa fazer três coisas: deixar o cliente escolher o espeto, o ponto da carne e os acompanhamentos sem erro de anotação, mostrar o que ainda tem na brasa e espalhar os pedidos da noite para a churrasqueira não travar às oito horas. Uma foto do cardápio no WhatsApp resolve só a primeira parte, e mal.",
+    "Neste guia você vê como organizar espetos e jantinha, a conta que mostra quanto sobra em cada espeto quando a carne sobe, como receber o pedido da noite com horário marcado, o que a Anvisa pede no cuidado com a carne e o passo a passo para montar tudo no Mostralo."
+  ],
+  "sections": [
+    {
+      "h2": "O que o cardápio digital do espetinho precisa ter",
+      "blocks": [
+        {
+          "p": "O espetinho tem cardápio curto e operação rápida: poucos itens, muita repetição e quase todo o movimento concentrado entre o fim da tarde e a noite. O cardápio digital precisa acompanhar esse ritmo. Esta é a lista do que faz diferença:"
+        },
+        {
+          "table": {
+            "head": [
+              "O que precisa",
+              "Por que importa",
+              "Como fica no Mostralo"
+            ],
+            "rows": [
+              [
+                "Espetos separados por grupo",
+                "O cliente acha o espeto em segundos",
+                "Categorias: espetos de carne, frango e linguiça, especiais, jantinhas e bebidas"
+              ],
+              [
+                "Ponto da carne obrigatório",
+                "Ninguém precisa ligar para perguntar",
+                "Grupo de adicionais com mínimo 1, máximo 1 e preço zero"
+              ],
+              [
+                "Jantinha montada pelo cliente",
+                "Espeto e acompanhamentos chegam escritos na comanda",
+                "Produto com grupos de escolha, cada um com mínimo e máximo"
+              ],
+              [
+                "Espeto que acabou some na hora",
+                "Ninguém pede o que já saiu da brasa",
+                "Botão Ativo no painel ou no app"
+              ],
+              [
+                "Pedido da noite com horário",
+                "A churrasqueira trabalha sem fila acumulada",
+                "Pedidos agendados com limite por horário"
+              ],
+              [
+                "Retirada e entrega",
+                "Quem passa no caminho busca, quem está em casa recebe",
+                "Retirada no local e zonas de entrega com taxa"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "O que não muda é o que você já faz bem: carne bem temperada, brasa no ponto e farofa boa. O cardápio só tira o erro e a espera do caminho. Se o seu espetinho também atende mesa e balcão com bebida, veja o guia de [comanda digital para bar](/guia/comanda-digital-para-bar)."
+        }
+      ]
+    },
+    {
+      "h2": "Espetos, ponto da carne e jantinha: como cadastrar",
+      "blocks": [
+        {
+          "p": "Cada espeto é um produto, com foto do espeto pronto e o corte no nome: \"Espeto de alcatra\" vende mais do que \"Espeto de carne\", porque o cliente sabe o que vai receber. Coloque os mais pedidos no topo e os especiais, como queijo coalho com melaço ou kafta, logo depois."
+        },
+        {
+          "ul": [
+            "**Ponto da carne:** crie um grupo \"Ponto da carne\" com as opções mal passado, ao ponto e bem passado, preço zero, mínimo 1 e máximo 1. Ligue só aos espetos de carne bovina. O pedido não fecha sem a escolha, e ela chega escrita na comanda.",
+            "**Jantinha:** crie o produto \"Jantinha\" com um grupo obrigatório \"Escolha o espeto\" (mínimo 1, máximo 1) e um grupo \"Acompanhamentos\" com arroz, feijão tropeiro, mandioca e vinagrete, preço zero e máximo 4. Espeto mais caro, como picanha, entra na mesma lista com a diferença de preço.",
+            "**Turbinar:** um grupo opcional com farofa extra, molho da casa e pão de alho, cada um com preço.",
+            "**Acabou, desligou:** espeto que acabou é desligado no botão Ativo, sem apagar. No dia seguinte, é um toque para voltar."
+          ]
+        },
+        {
+          "tip": "Não cadastre a jantinha com cada espeto como produto separado. Com um produto só e o grupo de escolha, o cardápio fica curto, o cliente monta em segundos e você muda o preço num lugar só."
+        }
+      ]
+    },
+    {
+      "h2": "A conta do espeto e da jantinha",
+      "blocks": [
+        {
+          "p": "No espetinho, quase todo o custo é a carne. Quando o quilo sobe, a sobra de cada espeto cai, e quem não refaz a conta só percebe no fim do mês. O exemplo abaixo usa um espeto com 120 gramas de carne, mais R$ 0,60 de espeto de bambu, tempero e carvão, vendido a R$ 12,00. Troque pelos seus números (o guia de [margem de lucro](/guia/como-calcular-margem-de-lucro) ajuda a chegar neles)."
+        },
+        {
+          "table": {
+            "head": [
+              "Quilo da carne",
+              "Custo do espeto",
+              "Sobra a R$ 12,00",
+              "Sobra em %"
+            ],
+            "rows": [
+              [
+                "R$ 40,00",
+                "R$ 5,40",
+                "R$ 6,60",
+                "55%"
+              ],
+              [
+                "R$ 45,00",
+                "R$ 6,00",
+                "R$ 6,00",
+                "50%"
+              ],
+              [
+                "R$ 50,00",
+                "R$ 6,60",
+                "R$ 5,40",
+                "45%"
+              ],
+              [
+                "R$ 55,00",
+                "R$ 7,20",
+                "R$ 4,80",
+                "40%"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "A regra que sai da tabela: **com 120 gramas por espeto, cada R$ 5,00 a mais no quilo tira R$ 0,60 da sobra de cada espeto.** Em uma noite de 200 espetos, são R$ 120,00 a menos."
+        },
+        {
+          "p": "A jantinha muda a conta a seu favor. Exemplo: o espeto da tabela com carne a R$ 40,00 custa R$ 5,40; arroz, feijão tropeiro, mandioca e vinagrete somam R$ 3,60; embalagem e talher, R$ 1,20. A jantinha a R$ 25,00 custa R$ 10,20 e sobra R$ 14,80, mais de duas vezes o que sobra no espeto avulso."
+        },
+        {
+          "img": "/images/guias/cardapio-digital-para-espetinho-2.jpg",
+          "alt": "Diagrama do cardápio digital para espetinho: o caminho do pedido da noite com horário marcado e quanto sobra em cada espeto conforme o preço do quilo da carne",
+          "caption": "Cardápio digital para espetinho: do pedido agendado à brasa, e quanto sobra em cada espeto quando a carne sobe."
+        },
+        {
+          "tip": "Reveja o preço da carne todo mês. Em novembro de 2026, segundo o IBGE, as carnes subiram 3,54% no mês. No exemplo, o quilo de R$ 50,00 iria para R$ 51,77, e o espeto ficaria R$ 0,21 mais caro."
+        }
+      ]
+    },
+    {
+      "h2": "O pedido da noite: horário marcado e limite da churrasqueira",
+      "blocks": [
+        {
+          "p": "O jantar é o maior momento do delivery: segundo o iFood, foram 43,7% dos pedidos em 2026. No espetinho, isso vira um problema conhecido: às oito da noite chegam vinte pedidos juntos, e a churrasqueira tem lugar para um número fixo de espetos por vez."
+        },
+        {
+          "p": "A saída é deixar o cliente marcar o horário. Com os pedidos agendados ligados no modo Normal mais Agendado, quem quer agora pede agora, e quem já sabe a hora da janta escolhe o horário. Com a loja fechada de tarde, o link continua aceitando pedido, mas só com horário marcado: o cliente faz o pedido às três da tarde para as oito da noite."
+        },
+        {
+          "p": "O limite por horário vem da sua churrasqueira. Exemplo: uma churrasqueira com lugar para 24 espetos, com cada leva cerca de 12 minutos na brasa, faz umas 24 unidades a cada 15 minutos. Com média de 3 espetos por pedido, são 8 pedidos. Deixe metade para o balcão e os pedidos para agora e coloque **limite de 4 pedidos agendados por horário**: das 19h às 22h45, são 16 horários, ou 64 pedidos agendados espalhados em vez de amontoados."
+        },
+        {
+          "p": "Um cuidado com o horário: no Mostralo, o horário de cada dia abre e fecha no mesmo dia, até 23h59. Se o seu espetinho vai até depois da meia-noite, o link mostra a loja fechada nesse trecho, e o balcão segue pelo caixa. Para cobrar mais na entrega da noite, veja o guia de [taxa de entrega noturna](/guia/taxa-de-entrega-noturna)."
+        },
+        {
+          "templates": [
+            {
+              "title": "Sextou no espetinho",
+              "text": "Sexta tem espetinho na brasa a partir das [horário]. Peça pelo link, escolha o horário e retire sem fila ou receba em casa: [link do cardápio]"
+            },
+            {
+              "title": "Jantinha com hora marcada",
+              "text": "Já sabe a hora da janta? Faça o pedido agora, escolha o horário e a sua jantinha sai da brasa na hora marcada: [link do cardápio]"
+            },
+            {
+              "title": "Acabou um espeto",
+              "text": "Hoje já acabou o espeto de [corte]. Ainda temos [espetos disponíveis] até as [horário]. Peça pelo link: [link do cardápio]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Da brasa ao cliente: comanda, retirada e entrega",
+      "blocks": [
+        {
+          "p": "Pedido certo não adianta se ele se perde entre a churrasqueira e o balcão. No Mostralo, cada pedido aparece no monitor da cozinha com o tempo de espera mudando de cor aos 5, 10 e 15 minutos, e a [impressora térmica](/guia/impressora-termica-para-pedidos) solta a comanda com o espeto, o ponto e os acompanhamentos escritos."
+        },
+        {
+          "ul": [
+            "**Retirada no balcão:** quem passa no caminho de casa pede pelo link, escolhe retirar e só busca. Veja como organizar no guia de [pedido para retirada no balcão](/guia/pedido-para-retirada-no-balcao).",
+            "**Entrega por zona:** taxa diferente por bairro, para a entrega longe não comer a sobra da jantinha.",
+            "**Pagamento:** Pix, cartão na entrega ou dinheiro com troco, escolhidos no pedido.",
+            "**Embalagem:** farofa e vinagrete em potes separados, para o arroz e a carne não chegarem encharcados."
+          ]
+        },
+        {
+          "p": "Se o seu espetinho é sobre rodas e muda de ponto, o guia de [cardápio digital para food truck](/guia/cardapio-digital-para-food-truck) mostra como trocar o endereço do dia sem mandar o cliente para o lugar errado."
+        }
+      ]
+    },
+    {
+      "h2": "Carne segura: o que a Anvisa pede",
+      "blocks": [
+        {
+          "p": "A Resolução RDC 216 de 2004 da Anvisa traz as boas práticas para serviços de alimentação, como lanchonetes e restaurantes. Para o espetinho, os pontos que mais importam são estes:"
+        },
+        {
+          "ul": [
+            "**Assar até o centro:** todas as partes do alimento precisam chegar a no mínimo 70 graus. Espeto grosso por fora e cru por dentro não passa.",
+            "**Descongelar na geladeira,** abaixo de 5 graus, e não congelar de novo o que já descongelou.",
+            "**Acompanhamento quente acima de 60 graus,** por no máximo 6 horas. Arroz, tropeiro e mandioca que esfriaram no balcão não voltam para a jantinha.",
+            "**Preparado na geladeira:** alimento já pronto, guardado a 4 graus ou menos, vale por no máximo 5 dias."
+          ]
+        },
+        {
+          "p": "No delivery, faça um teste antes de abrir as entregas: monte a jantinha, embale como vai para o cliente, espere o tempo da sua entrega mais longa e abra. Se chegou fria ou murcha, ajuste a embalagem ou a zona de entrega."
+        },
+        {
+          "tip": "Este guia é informativo. Alvará, licença sanitária e uso da calçada são definidos pela prefeitura e pela vigilância sanitária do seu município; confirme com elas o que vale para o seu espetinho."
+        }
+      ]
+    },
+    {
+      "h2": "Como montar o cardápio do espetinho no Mostralo",
+      "blocks": [
+        {
+          "p": "O passo a passo abaixo deixa o cardápio pronto para balcão, retirada e entrega. Se preferir, a gente deixa tudo pronto para você."
+        },
+        {
+          "ol": [
+            "Em **Categorias**, crie Espetos de carne, Frango e linguiça, Especiais, Jantinhas e Bebidas, na ordem em que devem aparecer.",
+            "Em **Produtos**, cadastre cada espeto com foto, o corte no nome e o preço.",
+            "Em **Categorias de Adicionais**, crie \"Ponto da carne\" (preço zero, mínimo 1 e máximo 1) e ligue aos espetos de carne bovina. Crie também o grupo opcional para turbinar, com preço.",
+            "Para a jantinha, crie o produto com os grupos \"Escolha o espeto\" (mínimo 1, máximo 1) e \"Acompanhamentos\" (preço zero, máximo 4).",
+            "Em **Minha Loja**, cadastre o horário de cada dia, lembrando que ele vai até 23h59, e use o Dia Especial para feriado ou evento.",
+            "Na etapa **Entrega**, ligue a retirada no local e crie as zonas de entrega com a taxa de cada bairro.",
+            "Em **Pedidos agendados**, escolha Normal mais Agendado, a antecedência mínima, o intervalo de 15 minutos e o limite por horário que a sua churrasqueira aguenta.",
+            "Faça um pedido de teste com espeto, ponto e jantinha, confira a comanda na cozinha e só então divulgue o link."
+          ]
+        },
+        {
+          "p": "Veja todos os recursos na página para [churrasquinhos](/nicho-churrasquinhos), as [funcionalidades](/funcionalidades) e outros guias [por segmento](/conteudos/categoria/por-segmento)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: o cardápio do espetinho que acompanha a brasa",
+    "p": [
+      "Com o Mostralo, o seu espetinho tem cardápio digital com espetos, ponto da carne e jantinha montada pelo cliente, pedido agendado para a noite, delivery próprio e retirada no balcão. Os pedidos do seu link não pagam comissão por pedido (receber online pelo Mostralo tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias. [Começar no Mostralo](/signup) ou saiba mais em mostralo.com.br."
+    ],
+    "bullets": [
+      "Cardápio digital com foto, ponto da carne obrigatório e jantinha com acompanhamentos",
+      "Pedidos agendados com limite por horário para a churrasqueira não travar",
+      "Monitor da cozinha e comanda impressa com espeto, ponto e acompanhamentos",
+      "Retirada no balcão, entrega por zona e app para desligar o espeto que acabou"
+    ]
+  },
+  "faq": [
+    [
+      "Qual o melhor cardápio digital para espetinho?",
+      "O que deixa o cliente escolher o espeto, o ponto da carne e os acompanhamentos sozinho, mostra o preço certo e manda o pedido escrito para a churrasqueira. Um cardápio em foto ou PDF só mostra os preços e deixa a anotação com você."
+    ],
+    [
+      "Como cadastrar a jantinha no cardápio digital?",
+      "Como um produto só, com um grupo obrigatório para escolher o espeto e outro para os acompanhamentos, cada um com mínimo e máximo. Espeto mais caro entra com a diferença de preço na própria lista."
+    ],
+    [
+      "Quanto sobra em cada espetinho?",
+      "Depende do peso e do preço da carne. No exemplo do guia, um espeto de 120 gramas vendido a R$ 12,00 sobra R$ 6,60 com a carne a R$ 40,00 o quilo e R$ 4,80 com a carne a R$ 55,00. A cada R$ 5,00 no quilo, a sobra cai R$ 0,60."
+    ],
+    [
+      "Como evitar fila de pedidos na churrasqueira à noite?",
+      "Ligue os pedidos agendados e coloque um limite por horário do tamanho da sua churrasqueira. Quem já sabe a hora da janta marca o horário, inclusive de tarde, e os pedidos chegam espalhados."
+    ],
+    [
+      "O Mostralo aceita horário de espetinho que passa da meia-noite?",
+      "Hoje não. O horário de cada dia vai até 23h59. Depois disso, o link mostra a loja fechada, e o atendimento de balcão segue pelo caixa."
+    ]
+  ],
+  "sources": [
+    [
+      "Anvisa: Resolução RDC nº 216, de 15 de setembro de 2004 (boas práticas para serviços de alimentação)",
+      "https://rondonia.ro.gov.br/wp-content/uploads/2024/12/RESOLUCAO-No-216-DE-SETEMBRO-DE-2004.pdf"
+    ],
+    [
+      "Blog Cielo: como montar um negócio de espetinho (02/06/2026)",
+      "https://blog.cielo.com.br/empreender/como-montar-negocio-de-espetinho/"
+    ],
+    [
+      "Central do Varejo: hábitos de consumo no delivery mudam no Brasil, aponta iFood (28/08/2026)",
+      "https://centraldovarejo.com.br/habitos-de-consumo-no-delivery-mudam-no-brasil-aponta-ifood/"
+    ],
+    [
+      "Brasil de Fato: inflação oficial fica em 0,36% em novembro, puxada por alimentos (11/12/2026)",
+      "https://www.brasildefato.com.br/2026/12/11/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos/"
+    ]
+  ],
+  "related": [
+    "cardapio-digital-para-food-truck",
+    "taxa-de-entrega-noturna",
+    "pedido-para-retirada-no-balcao",
+    "comanda-digital-para-bar",
+    "como-calcular-margem-de-lucro",
+    "cardapio-digital-para-pastelaria"
+  ]
+}

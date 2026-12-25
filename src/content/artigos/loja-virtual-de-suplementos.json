@@ -1,0 +1,421 @@
+{
+  "slug": "loja-virtual-de-suplementos",
+  "title": "Loja virtual de suplementos: sabores, recompra e regras",
+  "h1": "Loja virtual de suplementos: como vender whey, creatina e vitaminas com estoque certo e sem problema com a Anvisa",
+  "description": "Loja virtual de suplementos: como cadastrar sabores e tamanhos, o que pode escrever na descrição, como conferir se o produto é regular e a conta da recompra.",
+  "excerpt": "Como montar a loja virtual de suplementos de uma loja de bairro: estoque por sabor, descrição sem promessa proibida, produto notificado na Anvisa, a data de lembrar o cliente e entrega no bairro.",
+  "date": "2026-12-25",
+  "readMinutes": 9,
+  "category": "Por segmento",
+  "keywords": [
+    "loja virtual de suplementos",
+    "como vender suplementos online",
+    "loja de suplementos online",
+    "pode vender suplemento pela internet",
+    "o que escrever na descrição de suplemento",
+    "recompra de whey"
+  ],
+  "image": "/images/guias/loja-virtual-de-suplementos.jpg",
+  "imageAlt": "Dono de loja de suplementos no balcão, entre potes de whey e creatina, olhando no celular um pedido da loja virtual de suplementos enquanto embala a sacola de entrega",
+  "audio": {
+    "src": "/audio/guias/loja-virtual-de-suplementos.mp3",
+    "duration": 803.6,
+    "voice": "Puck",
+    "segments": [
+      {
+        "t": 0.0,
+        "target": "intro"
+      },
+      {
+        "t": 63.43,
+        "target": "s1"
+      },
+      {
+        "t": 134.3,
+        "target": "s2"
+      },
+      {
+        "t": 223.9,
+        "target": "s3"
+      },
+      {
+        "t": 355.4,
+        "target": "s4"
+      },
+      {
+        "t": 460.47,
+        "target": "s5"
+      },
+      {
+        "t": 601.45,
+        "target": "s6"
+      },
+      {
+        "t": 673.6,
+        "target": "s7"
+      },
+      {
+        "t": 743.75,
+        "target": "mostralo"
+      }
+    ]
+  },
+  "intro": [
+    "Uma loja virtual de suplementos que vende bem tem quatro coisas: cada sabor com o seu estoque, descrição que só usa as frases permitidas pela Anvisa, só produto notificado e um jeito simples de lembrar o cliente quando o pote vai acabar. Entrega no bairro e Pix no próprio pedido fecham a conta.",
+    "O mercado cresce rápido: suplementos faturaram cerca de 7,6 bilhões de reais no Brasil em 2025, alta de 15%, segundo a BRASNUTRI com dados da Euromonitor. A loja de bairro leva vantagem quando põe o estoque no link: o cliente escolhe o sabor em casa, paga e recebe no mesmo dia, sem esperar a transportadora. Este guia mostra como montar isso e como transformar a compra de hoje na recompra do mês que vem."
+  ],
+  "sections": [
+    {
+      "h2": "O que uma loja virtual de suplementos precisa ter",
+      "blocks": [
+        {
+          "p": "Quem compra suplemento pela internet quer três coisas: o sabor que gosta, confiança de que o produto é original e receber antes do treino de amanhã. A loja responde isso antes de o cliente perguntar."
+        },
+        {
+          "table": {
+            "head": [
+              "O que o cliente precisa",
+              "Como a loja resolve"
+            ],
+            "rows": [
+              [
+                "Achar o sabor certo",
+                "Cada sabor com foto e estoque próprio; o que acabou aparece riscado"
+              ],
+              [
+                "Saber o tamanho e a porção",
+                "Peso do pote, número de porções e porção indicada na descrição"
+              ],
+              [
+                "Confiar no produto",
+                "Marca, nota do fornecedor e o número de notificação na Anvisa"
+              ],
+              [
+                "Levar o acessório junto",
+                "Coqueteleira e garrafa sugeridas quando o pote entra no carrinho"
+              ],
+              [
+                "Receber rápido",
+                "Retirada na loja ou entrega no bairro, com a taxa à vista"
+              ],
+              [
+                "Pagar sem enrolação",
+                "Pix ou cartão no próprio pedido"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "O que a loja de bairro tem e o site grande não tem é a proximidade: o cliente que treina na academia da esquina recebe em uma hora. É isso que o link precisa mostrar logo no começo."
+        }
+      ]
+    },
+    {
+      "h2": "Sabor, tamanho e kit: como cadastrar sem errar o estoque",
+      "blocks": [
+        {
+          "p": "O erro mais comum é cadastrar o whey como um produto só, com estoque total de 30 potes. O cliente compra o de morango, que acabou ontem, e você descobre na hora de separar. A regra: tudo o que tem estoque próprio precisa de um lugar próprio no cadastro."
+        },
+        {
+          "table": {
+            "head": [
+              "Produto",
+              "O que muda",
+              "Como cadastrar"
+            ],
+            "rows": [
+              [
+                "Whey 900 g em 4 sabores",
+                "Só o sabor, preço igual",
+                "Um produto com grade de sabor: estoque e código por sabor"
+              ],
+              [
+                "Whey 900 g e refil de 1,8 kg",
+                "Tamanho e preço",
+                "Um produto para cada tamanho, cada um com a sua grade de sabor"
+              ],
+              [
+                "Creatina 300 g",
+                "Nada",
+                "Produto simples, com controle de estoque"
+              ],
+              [
+                "Pré-treino em 3 sabores",
+                "Só o sabor",
+                "Um produto com grade de sabor"
+              ],
+              [
+                "Kit whey e creatina",
+                "Vários itens juntos",
+                "Um produto próprio, com o estoque dos kits montados"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Na grade, cada sabor tem quantidade e código de barras, e o pedido baixa exatamente o sabor vendido, no link e no caixa. O passo a passo completo está em [grade de estoque por cor e tamanho](/guia/grade-de-estoque-cor-e-tamanho), que funciona igual para sabor. Como a grade tem um preço só, tamanhos com preços diferentes ficam como produtos separados, o mesmo raciocínio da [loja virtual de cosméticos](/guia/loja-virtual-de-cosmeticos)."
+        },
+        {
+          "p": "O kit não baixa sozinho os potes que estão dentro dele: quando montar 5 kits, tire 5 whey e 5 creatinas do estoque avulso e coloque 5 no kit. Antes de fechar o preço do kit, faça a conta de [margem de lucro](/guia/como-calcular-margem-de-lucro) de cada item."
+        }
+      ]
+    },
+    {
+      "h2": "O que pode e o que não pode escrever na descrição do suplemento",
+      "blocks": [
+        {
+          "p": "Suplemento é alimento, não remédio. A RDC 243/2018 da Anvisa define suplemento como produto para complementar a alimentação de pessoas saudáveis e só aceita as alegações de benefício que estão na lista oficial (Anexo V da Instrução Normativa 28/2018). A regra vale para o rótulo e é o caminho mais seguro também para a descrição da loja, o Instagram e o WhatsApp."
+        },
+        {
+          "table": {
+            "head": [
+              "Evite escrever",
+              "Por quê",
+              "Escreva no lugar"
+            ],
+            "rows": [
+              [
+                "Queima gordura, seca a barriga",
+                "Promessa que não está na lista oficial",
+                "A frase de benefício que está no rótulo, palavra por palavra"
+              ],
+              [
+                "Trata, cura ou previne doença",
+                "Suplemento não pode sugerir finalidade terapêutica",
+                "Nada sobre doença"
+              ],
+              [
+                "Substitui a refeição, melhor que comida",
+                "A norma proíbe dizer que a comida não dá conta",
+                "Complementa a alimentação"
+              ],
+              [
+                "Aprovado pela Anvisa",
+                "Suplemento é notificado, não aprovado",
+                "O número de notificação que está no rótulo"
+              ],
+              [
+                "Pode tomar à vontade",
+                "O rótulo traz o limite de consumo diário",
+                "Porção indicada e não exceder a recomendação do rótulo"
+              ],
+              [
+                "Foto de antes e depois de cliente",
+                "Sugere resultado garantido",
+                "Foto do pote e da tabela nutricional"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "O rótulo de todo suplemento traz, em destaque, três avisos: que o produto não é um medicamento, que não se deve passar da recomendação diária e que deve ficar fora do alcance de crianças. Repita os três no fim da descrição. Dúvida de quanto tomar, por quanto tempo ou se combina com remédio, o cliente resolve com o nutricionista ou o médico dele, não com o vendedor."
+        },
+        {
+          "tip": "Este guia é informativo e não substitui a orientação da vigilância sanitária da sua cidade nem de um advogado. As regras de alimentos mudam: confira as normas atuais no site da Anvisa antes de montar as descrições."
+        }
+      ]
+    },
+    {
+      "h2": "Pode vender suplemento pela internet? Como conferir se o produto é regular",
+      "blocks": [
+        {
+          "p": "Pode. Quem só revende não registra nem notifica produto: isso é obrigação do fabricante ou do importador. Desde a RDC 843/2024, em vigor desde setembro de 2024, suplemento passou a ser notificado na Anvisa, e o prazo para os produtos antigos se adequarem terminou em 1º de setembro de 2025. O rótulo passa a trazer a frase \"Alimento notificado na Anvisa\" seguida do número do processo. O que a loja precisa fazer é vender só produto regular e guardar a prova disso."
+        },
+        {
+          "ol": [
+            "Compre de fornecedor com CNPJ e nota fiscal, e guarde as notas.",
+            "Confira no rótulo o nome do fabricante, o número de notificação, o lote e a validade.",
+            "Consulte o produto no site da Anvisa antes de pôr na loja.",
+            "Acompanhe as resoluções da Anvisa: produto proibido sai da loja no mesmo dia, mesmo com estoque.",
+            "Tenha a licença sanitária da sua cidade ou do seu estado; quem só vende suplemento não precisa da autorização de funcionamento da Anvisa, que é para remédios e outros produtos."
+          ]
+        },
+        {
+          "p": "Não é exagero. Em agosto de 2026, a Anvisa proibiu a venda de um whey sem a declaração de alergênico no rótulo e mandou apreender cápsulas que traziam remédios não declarados, como sibutramina e fluoxetina. Quem tinha esses produtos na prateleira teve de tirar tudo do ar."
+        }
+      ]
+    },
+    {
+      "h2": "Recompra de whey e creatina: a conta de quando o pote acaba",
+      "blocks": [
+        {
+          "p": "O lucro da loja de suplementos está na volta do cliente. E dá para saber quando ele vai precisar de novo: basta dividir as porções do pote pelo que ele toma por dia. Avise uns 5 dias antes de acabar, que é quando ele ainda tem tempo de pedir sem ficar sem."
+        },
+        {
+          "table": {
+            "head": [
+              "Produto (exemplo)",
+              "Porções",
+              "Uso",
+              "Acaba em",
+              "Lembrar no dia"
+            ],
+            "rows": [
+              [
+                "Whey 900 g, porção de 30 g",
+                "30",
+                "1 por dia",
+                "30 dias",
+                "25"
+              ],
+              [
+                "Whey 900 g, porção de 30 g",
+                "30",
+                "2 por dia",
+                "15 dias",
+                "10"
+              ],
+              [
+                "Pré-treino 300 g, porção de 10 g",
+                "30",
+                "4 treinos por semana",
+                "52 dias",
+                "47"
+              ],
+              [
+                "Multivitamínico 60 cápsulas",
+                "60",
+                "1 por dia",
+                "60 dias",
+                "55"
+              ],
+              [
+                "Creatina 300 g, porção de 3 g",
+                "100",
+                "1 por dia",
+                "100 dias",
+                "95"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "As porções da tabela são de exemplo: confira no rótulo do produto que você vende. Agora a conta do dinheiro. Exemplo: uma loja vende 100 potes de whey por mês, a 130 reais, com custo de 88; sobram 42 reais por pote. Se 40 desses clientes voltam sozinhos, são 1.680 reais de sobra no mês seguinte. Se uma mensagem no dia certo trouxer de volta mais 15, são 55 clientes e 2.310 reais: 630 reais a mais por mês, com uns 100 minutos de mensagens."
+        },
+        {
+          "img": "/images/guias/loja-virtual-de-suplementos-2.jpg",
+          "alt": "Diagrama da recompra na loja virtual de suplementos: do pedido ao lembrete no dia 25 e barras com 1.680 reais sem lembrete e 2.310 reais com lembrete",
+          "caption": "Na loja virtual de suplementos, o lembrete no dia certo transforma a compra de hoje na recompra do mês que vem (exemplo)."
+        },
+        {
+          "p": "No Mostralo, a rotina fica assim: ao separar o pedido, dê ao cliente uma etiqueta com a quinzena de lembrar, como \"Recompra 1ª quinzena fev\". Toda segunda, filtre os clientes por essa etiqueta, veja no cartão a data do último pedido e mande a mensagem. Como usar etiquetas para separar clientes está em [etiquetas de clientes](/guia/etiquetas-de-clientes)."
+        },
+        {
+          "templates": [
+            {
+              "title": "Lembrete de recompra",
+              "text": "Oi, [nome]! Aqui é da [loja]. Pela data do seu pedido, o seu [produto] deve acabar nos próximos dias. Quer que eu separe outro do mesmo sabor? Você pode pedir pelo link [link da loja] e recebe hoje mesmo no bairro."
+            },
+            {
+              "title": "Sabor esgotado",
+              "text": "Oi, [nome]! O [produto] sabor [sabor] acabou e chega na [dia]. Tenho o mesmo produto nos sabores [sabores]. Prefere trocar o sabor ou esperar a reposição?"
+            },
+            {
+              "title": "Dúvida de quanto tomar",
+              "text": "Oi, [nome]! A porção indicada está no rótulo: [porção]. Para saber quanto tomar no seu caso, por quanto tempo ou se combina com algum remédio, o certo é conversar com o seu nutricionista ou médico. Qualquer outra dúvida do produto, estou aqui."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Validade, entrega e pagamento",
+      "blocks": [
+        {
+          "p": "Suplemento vencido não pode ser vendido: o Código de Defesa do Consumidor trata produto com prazo de validade vencido como impróprio. Separe o estoque por validade, venda primeiro o que vence antes e confira os potes uma vez por mês."
+        },
+        {
+          "p": "Exemplo: 5 potes de whey vencem em 60 dias e custaram 88 reais cada. Se vencerem, são 440 reais de perda. Com preço de oferta de 109 reais, cada um ainda deixa 21 reais, ou 105 reais no total. Ofertar antes de vencer é sempre melhor que jogar fora."
+        },
+        {
+          "ul": [
+            "Entrega: zonas no mapa com a taxa de cada região, e retirada na loja para quem passa na volta do treino.",
+            "Frete grátis acima de um valor ajuda a levar o pote e a creatina juntos; a conta está em [frete grátis a partir de um valor](/guia/frete-gratis-a-partir-de-um-valor).",
+            "Pagamento: dinheiro, cartão na entrega, Pix com a chave da loja ou Pix e cartão online pelo [Mercado Pago da loja](/guia/mercado-pago-no-cardapio-digital).",
+            "Troca: o cliente que compra pela internet tem 7 dias para desistir (CDC, art. 49). Deixe isso escrito na descrição da loja."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Passo a passo para montar a loja virtual de suplementos no Mostralo",
+      "blocks": [
+        {
+          "ol": [
+            "Cadastre a loja: nome, endereço, horário, WhatsApp e Instagram.",
+            "Crie as categorias: Proteínas, Creatina, Pré-treino, Vitaminas, Kits e Acessórios.",
+            "Cadastre cada produto com foto, peso, porções, a frase de benefício do rótulo, os três avisos e o número de notificação.",
+            "Ligue a grade de sabor nos produtos com vários sabores e lance o estoque de cada um.",
+            "Crie os kits como produtos próprios e ligue a sugestão de coqueteleira nos potes de proteína.",
+            "Ligue o alerta de estoque baixo e o preço de custo para ver a margem de cada produto.",
+            "Configure as zonas de entrega, a retirada e as formas de pagamento.",
+            "Coloque o link na bio do Instagram e combine a rotina das etiquetas de recompra com quem atende."
+          ]
+        },
+        {
+          "p": "Outros negócios do mesmo jeito estão em [Por segmento](/conteudos/categoria/por-segmento), e tudo o que o sistema faz está em [funcionalidades](/funcionalidades)."
+        }
+      ]
+    }
+  ],
+  "produto": {
+    "h2": "Mostralo: sua loja de suplementos com estoque por sabor, kits e entrega no bairro",
+    "p": [
+      "Com o Mostralo, sua loja de suplementos ganha uma loja virtual com o seu endereço, onde o cliente vê cada sabor, sabe o que tem em estoque, monta o pedido e paga no Pix ou no cartão. O pedido chega no painel com o sabor certo, o estoque baixa sozinho e você escolhe entre retirada e entrega por região. Sem comissão por pedido (o pagamento online tem taxa à parte). A gente deixa tudo pronto para você, com garantia de 7 dias."
+    ],
+    "bullets": [
+      "Grade de sabor com estoque e código para cada sabor",
+      "Kits, preço de oferta e sugestão de acessório no carrinho",
+      "Retirada na loja ou entrega com taxa por região",
+      "Etiquetas de clientes e data do último pedido para a recompra"
+    ]
+  },
+  "faq": [
+    [
+      "Preciso de autorização da Anvisa para ter uma loja virtual de suplementos?",
+      "Quem só revende não notifica produto na Anvisa nem precisa da autorização de funcionamento dela. Precisa da licença sanitária da cidade ou do estado e deve vender só produto notificado, com nota fiscal do fornecedor."
+    ],
+    [
+      "Posso escrever que o whey ajuda a ganhar massa muscular?",
+      "Use só a frase de benefício que está no rótulo, que vem da lista oficial da Anvisa. Promessas como ganhar massa rápido, queimar gordura ou tratar doença não podem ser usadas."
+    ],
+    [
+      "Como cadastrar o mesmo whey em vários sabores?",
+      "Faça um produto com grade de sabor: cada sabor tem o seu estoque e o seu código, e o pedido baixa o sabor vendido. Tamanhos com preços diferentes ficam como produtos separados."
+    ],
+    [
+      "Quando lembrar o cliente de comprar de novo?",
+      "Divida as porções do pote pelo que ele toma por dia e avise uns 5 dias antes de acabar. Um whey de 30 porções tomado uma vez por dia acaba em 30 dias: o lembrete vai no dia 25."
+    ],
+    [
+      "O Mostralo manda o lembrete de recompra sozinho?",
+      "Hoje a rotina é feita com etiquetas: o cliente recebe a etiqueta da quinzena de lembrar e, toda semana, você filtra essa etiqueta, vê a data do último pedido e manda a mensagem pronta."
+    ]
+  ],
+  "sources": [
+    [
+      "O Hoje: suplementos viram febre no Brasil (BRASNUTRI e Euromonitor, 31/07/2026)",
+      "https://ohoje.com/2026/07/31/suplementos-viram-febre-no-brasil-mas-acende-alerta-para-uso-indiscriminado/"
+    ],
+    [
+      "Anvisa: RDC 243/2018, requisitos dos suplementos alimentares",
+      "https://www.gov.br/anvisa/en/rules-and-regulations/arquivos/rdc-243_2018.pdf"
+    ],
+    [
+      "Anvisa: RDC 843/2024, regularização de alimentos",
+      "https://www.gov.br/anvisa/en/rules-and-regulations/arquivos/rdc-843-2024-e.pdf"
+    ],
+    [
+      "O Povo: whey protein de duas marcas sai do mercado após fiscalização (20/08/2026)",
+      "https://opovo.com.br/trends/whey-protein-de-duas-marcas-sai-do-mercado-apos-fiscalizacao-encontrar-irregularidades-e-ate-substancias-nao-declaradas/"
+    ]
+  ],
+  "related": [
+    "loja-virtual-de-cosmeticos",
+    "grade-de-estoque-cor-e-tamanho",
+    "etiquetas-de-clientes",
+    "como-calcular-margem-de-lucro",
+    "frete-gratis-a-partir-de-um-valor",
+    "mercado-pago-no-cardapio-digital"
+  ]
+}
